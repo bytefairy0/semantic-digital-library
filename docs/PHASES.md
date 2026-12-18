@@ -1,0 +1,65 @@
+# Project Phases — Semantic Digital Library
+
+M2 (proposal) is done. Phases 0–3 → **M3 submission**. Phases 4–7 → **M4 final**.
+We go one step at a time; tick boxes as each is reviewed.
+
+---
+
+## Phase 0 — Environment setup ✅
+- [x] Folder structure (`data/ ontology/ scripts/ rdf/ queries/ app/ report/`)
+- [x] Python venv `.venv` + `requirements.txt` (pandas, rdflib, owlready2, SPARQLWrapper, kaggle, streamlit)
+- [x] `.gitignore`, `instructions.md` / `CLAUDE.md`, no-push rule in `.claude/settings.json`
+- [x] `scripts/00_download.sh` for the Kaggle dataset
+- [ ] Install by hand: **Protégé** desktop, **GraphDB Free** (each team member)
+
+## Phase 1 — Data preparation (M3) ✅
+Goal: `data/clean/books_clean.csv` (~500–1,000 rows) + `pilot_50.csv`. → **Done: 800 rows, see `report/notes.md`.**
+- [ ] (optional) Review `data/clean/contributors.csv` — promote real co-authors to verified
+- [x] 1.1 Download & inspect `books.csv` (row count, columns, bad lines skipped)
+- [x] 1.2 Choose a meaningful subset (ratings_count ≥ 100, mixed languages, famous authors, page-length spread)
+- [x] 1.3 Clean fields: ISBNs as strings, ISO dates, typed numbers, normalised language codes, publisher names
+- [x] 1.4 Split authors on `/`, review illustrators/translators for linked authors
+- [x] 1.5 Duplicates: drop duplicate bookIDs, flag shared ISBN-13s
+- [x] 1.6 Save clean CSV + 50-row pilot; record counts/decisions in `report/notes.md`
+
+## Phase 2 — Ontology in Protégé (M3)
+Goal: consistent ontology meeting every brief rule.
+- [ ] 2.1 Generate a starter `library.owl` (21 classes, 10 object props, 11 datatype props, all axioms) — can be scripted, then opened/refined in Protégé
+- [ ] 2.2 Rule checklist: enumeration, cardinality, range, union, intersection, complement, functional, inverse-functional
+- [ ] 2.3 Run HermiT in Protégé → consistent
+- [ ] 2.4 `test_individuals.owl` with ≥10 hand individuals triggering each derived class
+- [ ] 2.5 Reasoner screenshots (inferred classes) + OntoGraf/WebVOWL images
+- [ ] 2.6 `library_with_data.owl`
+
+## Phase 3 — CSV → RDF with Python (M3)
+Goal: `rdf/books.ttl` from a re-runnable script.
+- [ ] 3.1 `02_convert_to_rdf.py` on the 50-row pilot
+- [ ] 3.2 Validate: triple/edition/author counts, spot-check 5 books, reasoner stays consistent
+- [ ] 3.3 Run on full clean subset
+- [ ] 3.4 Write modelling-decisions section (edition vs work, ISBN nodes, RatingSummary, author split)
+- [ ] **M3 package ready** (ontology files, test individuals, books.ttl, script, write-up)
+
+## Phase 4 — Wikidata linking + GraphDB (M4)
+- [ ] 4.1 Export distinct authors; `03_link_wikidata.py` candidate QIDs via `wbsearchentities`
+- [ ] 4.2 Manual verification CSV (author_uri, qid, checked_by) for 30–50 authors
+- [ ] 4.3 `rdf/links_wikidata.ttl` (authors + languages)
+- [ ] 4.4 GraphDB repo `semantic-library` (OWL2-RL), import ontology → data → links
+- [ ] 4.5 Endpoint + visual-graph screenshots
+
+## Phase 5 — SPARQL for all 12 CQs (M4)
+- [ ] 5.1 Expected answers written first (from CSV)
+- [ ] 5.2 `queries/cq01–cq05, cq09` local
+- [ ] 5.3 `cq06–cq08` reasoning (inferred on/off screenshots)
+- [ ] 5.4 `cq10–cq12` federated (Wikidata SERVICE)
+- [ ] 5.5 `04_queries.py` runs all via SPARQLWrapper/RDFLib; results table (CQ, file, expected, actual, pass/fail)
+
+## Phase 6 — Reasoning in Python + visualisation (M4)
+- [ ] 6.1 `05_reasoning.py` with owlready2 + HermiT: inferred members per class, before/after table
+- [ ] 6.2 Reasoning scenarios: classification, intersection, inverse-functional identity, inconsistency
+- [ ] 6.3 Bonus SWRL rule (AcclaimedAuthor)
+- [ ] 6.4 Charts (editions per language, avg rating per publisher) + ontology/data visualisations
+
+## Phase 7 — Bonus app, report, viva (M4)
+- [ ] 7.1 Streamlit app (`app/app.py`) on GraphDB endpoint
+- [ ] 7.2 Final report (10 sections per workflow guide)
+- [ ] 7.3 Slides + demo rehearsal + viva prep (open world, sameAs, inference, federation)

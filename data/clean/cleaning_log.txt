@@ -1,0 +1,22 @@
+Raw data rows (excluding header): 11123
+Malformed rows skipped (extra comma in authors): 4 -> bookIDs ['12224', '16914', '22128', '34889']
+Loaded rows: 11119
+Publisher names normalised: 2280 -> 2162 distinct (full data)
+Invalid publication dates (dropped): ['11/31/2000', '6/31/1982']
+Invalid ISBN-10 (blanked, edition kept): 4
+Invalid ISBN-13 (row dropped): 3
+After dropping invalid dates / ISBN-13: 11114 (-5)
+Manually excluded bookID 44012: 'Shield of Thunder' (David Gemmell, English novel) is tagged 'ale' (Aleut)
+Duplicate bookIDs removed: 0
+Editions sharing an ISBN-13 in full data: 0
+Base pool (pages > 0, ratings_count >= 100, language != mul): 8371
+Selected anchor-author editions: 445 (30 authors, cap 15 each)
+Selected verified co-authored editions: 6; non-English editions: 182
+Random fill (seed 42): 200  ->  final subset: 800
+Contributor rows: 1478; verified authors: 806; unverified secondary contributors (to review): 672
+Editions with >= 2 verified authors: 6
+Page bands: short (<200) 188, medium (200-499) 461, long (>=500) 151
+Highly rated (>=4.0): 398; popular (>=1000 ratings): 525; both: 276
+Languages: {'en': 618, 'es': 91, 'fr': 48, 'de': 16, 'ja': 8, 'pt': 7, 'enm': 3, 'grc': 2, 'it': 2, 'ar': 1, 'la': 1, 'ru': 1, 'sv': 1, 'tr': 1}
+Distinct primary authors: 284; distinct publishers: 300
+Pilot rows: 50

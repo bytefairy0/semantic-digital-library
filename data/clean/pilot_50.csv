@@ -1,0 +1,51 @@
+bookID,title,authors,primary_author,verified_authors,average_rating,isbn,isbn13,language_code,language_raw,num_pages,ratings_count,text_reviews_count,publication_date,publisher
+1,Harry Potter and the Half-Blood Prince (Harry Potter #6),J.K. Rowling/Mary GrandPré,J.K. Rowling,J.K. Rowling,4.57,0439785960,9780439785969,en,eng,652,2095690,27591,2006-09-16,Scholastic
+2,Harry Potter and the Order of the Phoenix (Harry Potter #5),J.K. Rowling/Mary GrandPré,J.K. Rowling,J.K. Rowling,4.49,0439358078,9780439358071,en,eng,870,2153167,29221,2004-09-01,Scholastic
+4,Harry Potter and the Chamber of Secrets (Harry Potter #2),J.K. Rowling,J.K. Rowling,J.K. Rowling,4.42,0439554896,9780439554893,en,eng,352,6333,244,2003-11-01,Scholastic
+5,Harry Potter and the Prisoner of Azkaban (Harry Potter #3),J.K. Rowling/Mary GrandPré,J.K. Rowling,J.K. Rowling,4.56,043965548X,9780439655484,en,eng,435,2339585,36325,2004-05-01,Scholastic
+8,Harry Potter Boxed Set Books 1-5 (Harry Potter #1-5),J.K. Rowling/Mary GrandPré,J.K. Rowling,J.K. Rowling,4.78,0439682584,9780439682589,en,eng,2690,41428,164,2004-09-13,Scholastic
+10,Harry Potter Collection (Harry Potter #1-6),J.K. Rowling,J.K. Rowling,J.K. Rowling,4.73,0439827604,9780439827607,en,eng,3342,28242,808,2005-09-12,Scholastic
+656,War and Peace,Leo Tolstoy/Henry Gifford/Aylmer Maude/Louise Maude,Leo Tolstoy,Leo Tolstoy,4.11,0192833987,9780192833983,en,eng,1392,211671,6245,1998-06-25,Oxford University Press
+1202,Freakonomics: A Rogue Economist Explores the Hidden Side of Everything,Steven D. Levitt/Stephen J. Dubner,Steven D. Levitt,Steven D. Levitt/Stephen J. Dubner,3.97,0061234001,9780061234002,en,eng,320,628745,13034,2006-10-17,William Morrow
+1204,Freakonomics: Un economista políticamente incorrecto explora el lado oculto de lo que nos afecta,Steven D. Levitt/Stephen J. Dubner,Steven D. Levitt,Steven D. Levitt/Stephen J. Dubner,3.97,8466625127,9788466625128,es,spa,250,193,23,2006-08-01,Ediciones B
+1424,The Pilgrimage: A Contemporary Quest for Ancient Wisdom,Paulo Coelho/Alan R. Clarke,Paulo Coelho,Paulo Coelho,3.64,006251279X,9780062512796,en,en-US,272,888,92,1995-05-01,HarperOne
+2005,Harry Potter and the Half-Blood Prince (Harry Potter #6),J.K. Rowling,J.K. Rowling,J.K. Rowling,4.57,0747584664,9780747584667,en,eng,768,1213,78,2006-06-23,Bloomsbury
+2155,Jane Austen's Letters,Jane Austen/Deirdre Le Faye,Jane Austen,Jane Austen,4.16,0192832972,9780192832979,en,eng,672,2278,69,1997-04-03,Oxford University Press USA
+2156,Persuasion,Jane Austen/James Kinsley/Anna Massey/Richard S. Hartmetz/Maurgaux Motin/Deidre Shauna Lynch,Jane Austen,Jane Austen,4.14,0192802631,9780192802637,en,eng,249,441462,11308,2004-03-18,Oxford University Press
+2519,The Name of the Rose (Everyman's Library (Cloth)),Umberto Eco,Umberto Eco,Umberto Eco,4.12,0307264890,9780307264893,en,en-US,560,1338,113,2006-09-26,Everyman's Library
+2541,La caverna,José Saramago/Pilar del Río,José Saramago,José Saramago,3.84,846630679X,9788466306799,es,spa,441,842,69,2003-02-01,Punto de Lectura
+3291,The Stories of Eva Luna,Isabel Allende,Isabel Allende,Isabel Allende,3.97,0743217187,9780743217187,en,eng,352,12839,375,2001-11-13,Scribner
+4987,Jailbird,Kurt Vonnegut Jr.,Kurt Vonnegut Jr.,Kurt Vonnegut Jr.,3.82,0385333900,9780385333900,en,eng,310,17881,593,1999-01-12,Dial Press Trade Paperback
+4997,La Jeune fille à la perle,Tracy Chevalier/Marie-Odile Fortier-Masek,Tracy Chevalier,Tracy Chevalier,3.88,2070417948,9782070417940,fr,fre,313,618,38,2002-03-16,Gallimard
+6310,Charlie and the Chocolate Factory (Charlie Bucket #1),Roald Dahl/Quentin Blake,Roald Dahl,Roald Dahl,4.13,0142403881,9780142403884,en,eng,176,558799,7239,2005-06-02,Puffin
+7138,Crime and Punishment,Fyodor Dostoyevsky/Leonard Stanton/James D. Hardy Jr./Sidney Monas/Robin Feuer Miller,Fyodor Dostoyevsky,Fyodor Dostoyevsky,4.21,0451530063,9780451530066,en,en-US,560,2041,183,2006-03-07,Signet
+8698,So Long and Thanks for All the Fish (Hitchhiker's Guide to the Galaxy #4),Douglas Adams,Douglas Adams,Douglas Adams,4.09,0330491237,9780330491235,en,eng,167,93997,1394,2002-03-08,Picador USA
+10055,And I Don't Want to Live This Life: A Mother's Story of Her Daughter's Murder,Deborah Spungen,Deborah Spungen,Deborah Spungen,4.1,0449911411,9780449911419,en,eng,408,4746,298,1996-09-29,Ballantine Books
+10607,Black House (The Talisman #2),Stephen King/Peter Straub,Stephen King,Stephen King/Peter Straub,4.01,034547063X,9780345470638,en,eng,688,46428,1220,2003-09-30,Ballantine Books
+12048,The Sheltering Sky / Let It Come Down / The Spider's House,Paul Bowles/Daniel Halpern,Paul Bowles,Paul Bowles,4.19,1931082197,9781931082198,en,eng,940,264,21,2002-08-26,Library of America
+12854,The Idiot,Fyodor Dostoyevsky/Richard Pevear/Larissa Volokhonsky,Fyodor Dostoyevsky,Fyodor Dostoyevsky,4.18,0375702245,9780375702242,en,eng,633,2710,294,2003-07-08,Vintage Classics
+13006,Julius Caesar,William Shakespeare/Roma Gill,William Shakespeare,William Shakespeare,3.68,0198320272,9780198320272,en,eng,128,138685,2595,2002-10-17,Oxford University Press USA
+13440,Skeleton Crew,Stephen King,Stephen King,Stephen King,3.96,0751504386,9780751504385,en,eng,612,97092,1186,1993-05-13,Warner Books
+13616,Death Note Vol. 4: Love (Death Note #4),Tsugumi Ohba/Alexis Kirsch,Tsugumi Ohba,Tsugumi Ohba,4.39,142150331X,9781421503318,en,eng,204,21653,690,2006-03-07,VIZ Media
+14946,The Complete Shorter Fiction of Virginia Woolf,Virginia Woolf/Susan Dick,Virginia Woolf,Virginia Woolf,4.05,0156212501,9780156212502,en,eng,345,747,36,1989-06-01,Mariner Books
+15975,Blonde,Joyce Carol Oates/Claude Seban,Joyce Carol Oates,Joyce Carol Oates,3.99,2253152854,9782253152859,fr,fre,1110,6903,522,2002-04-30,Le Livre de Poche
+16331,Murder at the Vicarage (Miss Marple #1),Agatha Christie,Agatha Christie,Agatha Christie,4.05,1579126251,9781579126254,en,eng,288,121099,2237,2006-09-01,Black Dog & Leventhal Publishers
+17334,The Complete C.S. Lewis Signature Classics,C.S. Lewis,C.S. Lewis,C.S. Lewis,4.61,0061208493,9780061208492,en,eng,746,925,40,2007-02-06,HarperOne
+18035,Right Ho Jeeves (Jeeves #6),P.G. Wodehouse,P.G. Wodehouse,P.G. Wodehouse,4.32,140690483X,9781406904833,en,eng,224,8193,443,2006-11-03,Hard Press
+19100,1984,George Orwell/Mauricio Molina/Miguel Martínez Sarmiento,George Orwell,George Orwell,4.18,9685270880,9789685270885,es,spa,301,451,42,2002-08-01,Lectorum
+19164,Purgatorio (La Divina Commedia #2),Dante Alighieri/Robert M. Durling,Dante Alighieri,Dante Alighieri,4.02,0195087453,9780195087451,it,ita,704,15675,244,2004-04-08,Oxford University Press USA
+22175,Strange Pilgrims,Gabriel García Márquez,Gabriel García Márquez,Gabriel García Márquez,4.03,1400034698,9781400034697,en,eng,208,6952,422,2006-11-14,Vintage
+23419,The Consolations of Philosophy,Alain de Botton,Alain de Botton,Alain de Botton,4.01,0679779175,9780679779179,en,en-US,265,13499,812,2001-04-03,Vintage
+25772,From the Age of Discovery to a World at War (America: The Last Best Hope #1),William J. Bennett,William J. Bennett,William J. Bennett,4.24,1595550550,9781595550552,en,eng,573,1069,132,2006-05-23,Nelson Current
+25803,Only the Ring Finger Knows: The Ring Finger Falls Silent (Only the Ring Finger Knows #3),Satoru Kannagi/Hotaru Odagiri,Satoru Kannagi,Satoru Kannagi,4.04,1569708843,9781569708842,en,en-US,250,352,12,2006-10-26,Digital Manga Publishing
+26586,The Land of the Dead (Tales from the Odyssey #2),Mary Pope Osborne/Homer/Troy Howell,Mary Pope Osborne,Mary Pope Osborne,3.97,0786809299,9780786809295,en,eng,112,400,32,2003-09-01,Little Brown Books for Young Readers
+27780,Noces,Albert Camus,Albert Camus,Albert Camus,3.65,2070733467,9782070733460,fr,fre,101,184,20,1993-04-07,Gallimard
+30271,Incubus Dreams (Anita Blake Vampire Hunter #12),Laurell K. Hamilton,Laurell K. Hamilton,Laurell K. Hamilton,3.79,0515139750,9780515139754,en,eng,722,41737,831,2005-09-27,Jove
+31694,The History of England,Jane Austen/Cassandra Austen/Deirdre Le Faye/A.S. Byatt,Jane Austen,Jane Austen,3.89,1565120558,9781565120556,en,eng,60,991,88,1993-01-10,Algonquin Books
+32679,Carretera maldita,Richard Bachman/Stephen King/Joseph M. Apfelbäume,Richard Bachman,Richard Bachman,3.6,8401474728,9788401474729,es,spa,362,336,37,1999-02-01,Plaza & Janés
+38664,Pedro Páramo,Juan Rulfo,Juan Rulfo,Juan Rulfo,4.05,8433920707,9788433920706,es,spa,122,504,44,2013-10-31,Anagrama
+38665,Pedro Páramo / El Llano en llamas,Juan Rulfo,Juan Rulfo,Juan Rulfo,4.29,9703705774,9788408066439,es,spa,290,5103,118,2006-04-01,Planeta
+41716,Sahara (Dirk Pitt #11),Clive Cussler,Clive Cussler,Clive Cussler,3.96,030720961X,9780307209610,es,spa,400,51807,724,2005-01-11,Debolsillo
+42953,Alaska,James A. Michener,James A. Michener,James A. Michener,4.12,037576142X,9780375761423,en,eng,868,9330,590,2002-11-12,Dial Press Trade Paperback
+43792,La reina de los condenados (Crónicas Vampíricas #3),Anne Rice,Anne Rice,Anne Rice,3.89,8466617116,9788466617116,es,spa,725,287,19,2007-01-01,Byblos
+45487,El catalejo lacado (La Materia Oscura #3),Philip Pullman,Philip Pullman,Philip Pullman,4.09,8440699476,9788440699473,es,spa,446,565,49,2005-05-01,Ediciones B

@@ -1,0 +1,1479 @@
+bookID,position,name,role
+1,1,J.K. Rowling,author
+1,2,Mary GrandPré,unverified
+2,1,J.K. Rowling,author
+2,2,Mary GrandPré,unverified
+4,1,J.K. Rowling,author
+5,1,J.K. Rowling,author
+5,2,Mary GrandPré,unverified
+8,1,J.K. Rowling,author
+8,2,Mary GrandPré,unverified
+10,1,J.K. Rowling,author
+12,1,Douglas Adams,author
+13,1,Douglas Adams,author
+14,1,Douglas Adams,author
+16,1,Douglas Adams,author
+16,2,Stephen Fry,unverified
+18,1,Douglas Adams,author
+30,1,J.R.R. Tolkien,author
+34,1,J.R.R. Tolkien,author
+71,1,Satyajit Das,author
+80,1,John McPhee,author
+103,1,Frank Herbert,author
+151,1,Leo Tolstoy,author
+151,2,Richard Pevear,unverified
+151,3,Larissa Volokhonsky,unverified
+152,1,Leo Tolstoy,author
+152,2,David Magarshack,unverified
+152,3,Priscilla Meyer,unverified
+153,1,Leo Tolstoy,author
+153,2,Richard Pevear,unverified
+153,3,Larissa Volokhonsky,unverified
+153,4,John Bayley,unverified
+155,1,Leo Tolstoy,author
+155,2,Amy Mandelker,unverified
+155,3,Constance Garnett,unverified
+156,1,Leo Tolstoy,author
+156,2,Louise Maude,unverified
+156,3,Aylmer Maude,unverified
+245,1,Henry Miller,author
+245,2,Thomas H. Moore,unverified
+337,1,Patrick Süskind,author
+357,1,Douglas Adams,author
+359,1,Douglas Adams,author
+382,1,Susan Nanus,author
+382,2,Norton Juster,unverified
+400,1,Don DeLillo,author
+456,1,Paul Auster,author
+655,1,Leo Tolstoy,author
+655,2,Hugh McLean,unverified
+656,1,Leo Tolstoy,author
+656,2,Henry Gifford,unverified
+656,3,Aylmer Maude,unverified
+656,4,Louise Maude,unverified
+658,1,Leo Tolstoy,author
+658,2,Constance Garnett,unverified
+759,1,Gabriel García Márquez,author
+759,2,Gregory Rabassa,unverified
+759,3,J.S. Bernstein,unverified
+762,1,Gabriel García Márquez,author
+763,1,Gabriel García Márquez,author
+764,1,Gabriel García Márquez,author
+766,1,Gabriel García Márquez,author
+864,1,Paulo Coelho,author
+864,2,Alan R. Clarke,unverified
+864,3,James Noel Smith,unverified
+865,1,Paulo Coelho,author
+865,2,Alan R. Clarke,unverified
+865,3,Özdemir İnce,unverified
+872,1,Paulo Coelho,author
+872,2,Alan R. Clarke,unverified
+872,3,Mœbius,unverified
+965,1,Dan Brown,author
+972,1,Dan Brown,author
+972,2,Daniel Roche,unverified
+1202,1,Steven D. Levitt,author
+1202,2,Stephen J. Dubner,author
+1204,1,Steven D. Levitt,author
+1204,2,Stephen J. Dubner,author
+1230,1,Yann Martel,author
+1230,2,Nicole Martel,unverified
+1230,3,Emile Martel,unverified
+1274,1,John Gray,author
+1326,1,Plato,author
+1326,2,Walter Hamilton,unverified
+1420,1,William Shakespeare,author
+1420,2,Harold Bloom,unverified
+1420,3,Rex Gibson,unverified
+1424,1,Paulo Coelho,author
+1424,2,Alan R. Clarke,unverified
+1425,1,Paulo Coelho,author
+1425,2,Alan R. Clarke,unverified
+1426,1,Paulo Coelho,author
+1427,1,Paulo Coelho,author
+1427,2,Margaret Jull Costa,unverified
+1428,1,Paulo Coelho,author
+1428,2,Alan R. Clarke,unverified
+1429,1,Paulo Coelho,author
+1429,2,Clifford E. Landers,unverified
+1431,1,Paulo Coelho,author
+1431,2,Margaret Jull Costa,unverified
+1431,3,Kâmuran Şipal,unverified
+1475,1,Euripides,author
+1475,2,Donald J. Mastronarde,unverified
+1548,1,Sophocles,author
+1548,2,E.F. Watling,unverified
+1549,1,Sophocles,author
+1549,2,Edith Hall,unverified
+1549,3,H.D.F. Kitto,unverified
+1558,1,Sophocles,author
+1558,2,Roger D. Dawe,unverified
+1625,1,William Shakespeare,author
+1642,1,Ricardo Piglia,author
+1643,1,Ricardo Piglia,author
+1646,1,Ricardo Piglia,author
+1654,1,Ricardo Piglia,author
+1667,1,Ernesto Sabato,author
+1685,1,Augustine of Hippo,author
+1685,2,Bruce Harbert,unverified
+1685,3,John E. Rotelle,unverified
+1888,1,Jane Austen,author
+1889,1,Jane Austen,author
+1889,2,Vivien Jones,unverified
+1891,1,Jane Austen,author
+1891,2,George Saintsbury,unverified
+1891,3,Hugh Thomson,unverified
+1893,1,Jane Austen,author
+1893,2,Carol Howard,unverified
+1957,1,Charles Dickens,author
+1957,2,Gillen D'Arcy Wood,unverified
+1984,1,Charles Dickens,author
+1984,2,Mary Gaitskill,unverified
+1984,3,Hablot Knight Browne,unverified
+1990,1,Charles Dickens,author
+1990,2,Patricia Ingham,unverified
+1990,3,Hablot Knight Browne,unverified
+2002,1,J.K. Rowling,author
+2005,1,J.K. Rowling,author
+2100,1,Stephen Hawking,author
+2100,2,Kip S. Thorne,unverified
+2100,3,Igor Novikov,unverified
+2100,4,Timothy Ferris,unverified
+2100,5,Alan Lightman,unverified
+2100,6,Richard Price,unverified
+2155,1,Jane Austen,author
+2155,2,Deirdre Le Faye,unverified
+2156,1,Jane Austen,author
+2156,2,James Kinsley,unverified
+2156,3,Anna Massey,unverified
+2156,4,Richard S. Hartmetz,unverified
+2156,5,Maurgaux Motin,unverified
+2156,6,Deidre Shauna Lynch,unverified
+2166,1,Ernest Hemingway,author
+2166,2,Donald Sutherland,unverified
+2182,1,Gustave Flaubert,author
+2182,2,Roger Whitehouse,unverified
+2182,3,Geoffrey Wall,unverified
+2322,1,Douglas Adams,author
+2322,2,John Lloyd,unverified
+2327,1,J.R.R. Tolkien,author
+2327,2,Humphrey Carpenter,unverified
+2327,3,Christopher Tolkien,unverified
+2333,1,J.R.R. Tolkien,author
+2333,2,Christina Scull,unverified
+2333,3,Wayne G. Hammond,unverified
+2375,1,Paul Yee,author
+2389,1,Herman Melville,author
+2389,2,William Hootkins,unverified
+2390,1,Herman Melville,author
+2390,2,Carl F. Hovde,unverified
+2442,1,Terry Pratchett,author
+2443,1,Mark Twain,author
+2443,2,Grover Gardner,unverified
+2519,1,Umberto Eco,author
+2526,1,José Saramago,author
+2526,2,Giovanni Pontiero,unverified
+2527,1,José Saramago,author
+2527,2,Giovanni Pontiero,unverified
+2528,1,José Saramago,author
+2528,2,Margaret Jull Costa,unverified
+2529,1,José Saramago,author
+2529,2,Peter Sís,unverified
+2529,3,Margaret Jull Costa,unverified
+2530,1,José Saramago,author
+2530,2,Giovanni Pontiero,unverified
+2531,1,José Saramago,author
+2531,2,Margaret Jull Costa,unverified
+2535,1,José Saramago,author
+2535,2,Giovanni Pontiero,unverified
+2536,1,José Saramago,author
+2536,2,Giovanni Pontiero,unverified
+2538,1,José Saramago,author
+2538,2,Pilar del Río,unverified
+2539,1,José Saramago,author
+2539,2,Pilar del Río,unverified
+2541,1,José Saramago,author
+2541,2,Pilar del Río,unverified
+2542,1,José Saramago,author
+2542,2,Giovanni Pontiero,unverified
+2543,1,José Saramago,author
+2543,2,Pilar del Río,unverified
+2619,1,Charles Dickens,author
+2619,2,David Trotter,unverified
+2619,3,Charlotte Mitchell,unverified
+2678,1,Jonathan Swift,author
+2678,2,Jesse Gale,unverified
+2701,1,Geoffrey Chaucer,author
+2701,2,Jill Mann,unverified
+2711,1,Geoffrey Chaucer,author
+2711,2,Larry Dean Benson,unverified
+2711,3,F.N. Robinson,unverified
+2767,1,Howard Zinn,author
+2834,1,Mark Twain,author
+2834,2,David Lionel Smith,unverified
+2834,3,Sherley Anne Williams,unverified
+2883,1,Tite Kubo,author
+2885,1,Tsugumi Ohba,author
+2885,2,Takeshi Obata,unverified
+2885,3,大場 つぐみ,unverified
+2885,4,小畑 健,unverified
+2886,1,Tsugumi Ohba,author
+2886,2,Takeshi Obata,unverified
+2887,1,Tsugumi Ohba,author
+2887,2,Takeshi Obata,unverified
+2896,1,Patrick Süskind,author
+2934,1,Daniel Defoe,author
+2934,2,Michael Shinagel,unverified
+2956,1,Mark Twain,author
+2956,2,Guy Cardwell,unverified
+2956,3,John Seelye,unverified
+2956,4,Walter Trier,unverified
+2960,1,Mark Twain,author
+2960,2,George Saunders,unverified
+2965,1,Mark Twain,author
+2967,1,Mark Twain,author
+2967,2,Lin Salamo,unverified
+2967,3,Victor Fischer,unverified
+2967,4,Michael B. Frank,unverified
+2968,1,Mark Twain,author
+2968,2,Charles Neider,unverified
+2971,1,Mark Twain,author
+2971,2,Charles Neider,unverified
+3291,1,Isabel Allende,author
+3298,1,Isabel Allende,author
+3300,1,Isabel Allende,author
+3300,2,Margaret Sayers Peden,unverified
+3301,1,Isabel Allende,author
+3302,1,Isabel Allende,author
+3303,1,Isabel Allende,author
+3304,1,Isabel Allende,author
+3304,2,Margaret Sayers Peden,unverified
+3357,1,J.K. Rowling,author
+3476,1,Gwyn Hyman Rubio,author
+3711,1,Zadie Smith,author
+3731,1,Herman Melville,author
+3731,2,Warner Berthoff,unverified
+3733,1,Herman Melville,author
+3733,2,G. Thomas Tanselle,unverified
+3734,1,Herman Melville,author
+3734,2,Harrison Hayford,unverified
+3736,1,Herman Melville,author
+3736,2,Harold Beaver,unverified
+3738,1,Herman Melville,author
+3738,2,G. Thomas Tanselle,unverified
+3831,1,P.D. James,author
+3853,1,Ruth Prawer Jhabvala,author
+3875,1,Ernest Hemingway,author
+3875,2,William Hurt,unverified
+3938,1,Dan Simmons,author
+3938,2,Carlos Alberto Gardini,unverified
+3966,1,Dan Simmons,author
+3966,2,Joachim Körber,unverified
+4006,1,Paulo Coelho,author
+4006,2,Alan R. Clarke,unverified
+4008,1,Paulo Coelho,author
+4008,2,Amanda Hopkinson,unverified
+4008,3,Nick Caistor,unverified
+4100,1,Johanna Rothman,author
+4100,2,Esther Derby,unverified
+4250,1,Dan Brown,author
+4250,2,Juanjo Estrella,unverified
+4256,1,J.K. Rowling,author
+4278,1,Ruth Downie,author
+4314,1,Éric-Emmanuel Schmitt,author
+4315,1,Sonallah Ibrahim,author
+4315,2,صنع الله إبراهيم,unverified
+4315,3,Anthony Calderbank,unverified
+4390,1,Gabriel García Márquez,author
+4407,1,Neil Gaiman,author
+4515,1,Carlos Ruiz Zafón,author
+4520,1,Carlos Ruiz Zafón,author
+4605,1,Jane Smiley,author
+4625,1,Ernest Hemingway,author
+4625,2,John Hemingway,unverified
+4625,3,Patrick Hemingway,unverified
+4625,4,Gregory H. Hemingway,unverified
+4625,5,Charles Scribner Jr.,unverified
+4627,1,Ernest Hemingway,author
+4631,1,Ernest Hemingway,author
+4633,1,Ernest Hemingway,author
+4641,1,Ernest Hemingway,author
+4700,1,Noah Gordon,author
+4700,2,Elsa Mateo,unverified
+4929,1,Haruki Murakami,author
+4929,2,Philip Gabriel,unverified
+4934,1,Fyodor Dostoyevsky,author
+4934,2,Fyodor Dostoevsky,unverified
+4934,3,Richard Pevear,unverified
+4934,4,Larissa Volokhonsky,unverified
+4935,1,Fyodor Dostoyevsky,author
+4935,2,David McDuff,unverified
+4978,1,Stephen King,author
+4978,2,Bernie Wrightson,unverified
+4979,1,Kurt Vonnegut Jr.,author
+4979,2,Daniel Simon,unverified
+4981,1,Kurt Vonnegut Jr.,author
+4986,1,Kurt Vonnegut Jr.,author
+4987,1,Kurt Vonnegut Jr.,author
+4988,1,Kurt Vonnegut Jr.,author
+4997,1,Tracy Chevalier,author
+4997,2,Marie-Odile Fortier-Masek,unverified
+5084,1,Julia Child,author
+5084,2,Alex Prud'Homme,unverified
+5094,1,Stephen King,author
+5129,1,Aldous Huxley,author
+5198,1,Toni Morrison,author
+5203,1,Wally Lamb,author
+5207,1,Isabel Allende,author
+5207,2,Margaret Sayers Peden,unverified
+5209,1,Bill Cosby,author
+5209,2,Varnette P. Honeywood,unverified
+5209,3,Varnette Hon Eywood,unverified
+5215,1,Gabriel García Márquez,author
+5215,2,Gregory Rabassa,unverified
+5216,1,Toni Morrison,author
+5219,1,Toni Morrison,author
+5296,1,Oscar Wilde,author
+5327,1,Charles Dickens,author
+5327,2,P.J. Lynch,unverified
+5328,1,Charles Dickens,author
+5338,1,Charles Dickens,author
+5338,2,Michael Slater,unverified
+5342,1,Charles Dickens,author
+5344,1,Charles Dickens,author
+5412,1,Stephen King,author
+5412,2,Joachim Körber,unverified
+5415,1,Stephen King,author
+5471,1,George Orwell,author
+5471,2,Thomas Pynchon,unverified
+5472,1,George Orwell,author
+5472,2,Christopher Hitchens,unverified
+5477,1,George Orwell,author
+5477,2,Erich Fromm,unverified
+5478,1,George Orwell,author
+5558,1,Steve Wozniak,author
+5558,2,Gina Smith,unverified
+5665,1,Richard M. Weaver,author
+5685,1,Leo Tolstoy,author
+5685,2,Richard Pevear,unverified
+5685,3,Larissa Volokhonsky,unverified
+5698,1,Fyodor Dostoyevsky,author
+5698,2,Richard Pevear,unverified
+5698,3,Larissa Volokhonsky,unverified
+5700,1,Fyodor Dostoyevsky,author
+5700,2,Richard Pevear,unverified
+5700,3,Larissa Volokhonsky,unverified
+5794,1,Jorge Luis Borges,author
+5809,1,Thomas Pynchon,author
+5809,2,Carlos Martín Ramírez,unverified
+5907,1,J.R.R. Tolkien,author
+6129,1,Hermann Hesse,author
+6149,1,Toni Morrison,author
+6192,1,J.M. Coetzee,author
+6226,1,Sigrid Undset,author
+6226,2,Sherrill Harbison,unverified
+6226,3,Arthur G. Chater,unverified
+6273,1,Wilfred Owen,author
+6273,2,Cecil Day-Lewis,unverified
+6310,1,Roald Dahl,author
+6310,2,Quentin Blake,unverified
+6332,1,Roald Dahl,author
+6332,2,Quentin Blake,unverified
+6530,1,Patricia Cornwell,author
+6667,1,Roald Dahl,author
+6667,2,Quentin Blake,unverified
+6668,1,Roald Dahl,author
+6668,2,Quentin Blake,unverified
+6670,1,Roald Dahl,author
+6670,2,Quentin Blake,unverified
+6671,1,Roald Dahl,author
+6677,1,Roald Dahl,author
+6677,2,Artists and Writers Guild,unverified
+6677,3,Walt Disney Company,unverified
+6677,4,Leonard Maltin,unverified
+6678,1,Roald Dahl,author
+6678,2,Quentin Blake,unverified
+6689,1,Roald Dahl,author
+6689,2,Quentin Blake,unverified
+6690,1,Roald Dahl,author
+6690,2,Quentin Blake,unverified
+6691,1,Roald Dahl,author
+6693,1,Roald Dahl,author
+6693,2,Quentin Blake,unverified
+6694,1,Roald Dahl,author
+6694,2,Quentin Blake,unverified
+6823,1,William Shakespeare,author
+6823,2,Alan Durband,unverified
+6851,1,Jean Sasson,author
+6969,1,Jane Austen,author
+6969,2,Fiona Stafford,unverified
+6980,1,Sue Monk Kidd,author
+7037,1,Alexander McCall Smith,author
+7037,2,Lisette Lecat,unverified
+7138,1,Fyodor Dostoyevsky,author
+7138,2,Leonard Stanton,unverified
+7138,3,James D. Hardy Jr.,unverified
+7138,4,Sidney Monas,unverified
+7138,5,Robin Feuer Miller,unverified
+7144,1,Fyodor Dostoyevsky,author
+7144,2,David McDuff,unverified
+7331,1,J.R.R. Tolkien,author
+7331,2,Baillie Tolkien,unverified
+7332,1,J.R.R. Tolkien,author
+7332,2,Christopher Tolkien,unverified
+7332,3,Ted Nasmith,unverified
+7337,1,J.R.R. Tolkien,author
+7337,2,Peter S. Beagle,unverified
+7339,1,J.R.R. Tolkien,author
+7339,2,Christopher Tolkien,unverified
+7347,1,J.R.R. Tolkien,author
+7347,2,Christopher Tolkien,unverified
+7360,1,John Berendt,author
+7527,1,Richard Dawkins,author
+7582,1,Mona Lisa Schulz,author
+7582,2,Christiane Northrup,unverified
+7603,1,Azar Nafisi,author
+7606,1,Vladimir Nabokov,author
+7606,2,Alfred Appel,unverified
+7608,1,Vladimir Nabokov,author
+7608,2,Jeremy Irons,unverified
+7613,1,George Orwell,author
+7613,2,Boris Grabnar,unverified
+7613,3,Peter Škerl,unverified
+7677,1,Michael Crichton,author
+7716,1,George Bernard Shaw,author
+7716,2,Dan H. Laurence,unverified
+7716,3,W.J. McCormack,unverified
+7721,1,Franz Kafka,author
+7721,2,Stanley Corngold,unverified
+7723,1,Franz Kafka,author
+7723,2,Jason Baker,unverified
+7723,3,Donna Freed,unverified
+7724,1,Franz Kafka,author
+7724,2,Stanley Appelbaum,unverified
+7805,1,Vladimir Nabokov,author
+7807,1,Vladimir Nabokov,author
+7807,2,Brian Boyd,unverified
+7845,1,Herman Melville,author
+7847,1,Herman Melville,author
+7847,2,Nathaniel Philbrick,unverified
+7848,1,Herman Melville,author
+7848,2,Rockwell Kent,unverified
+7848,3,Elizabeth Hardwick,unverified
+7849,1,Herman Melville,author
+7849,2,Harrison Hayford,unverified
+7849,3,Hershel Parker,unverified
+7914,1,Margaret Sidney,author
+7914,2,Barbara Cooney,unverified
+8146,1,Vladimir Nabokov,author
+8147,1,Vladimir Nabokov,author
+8147,2,Michael Scammell,unverified
+8147,3,Dmitri Nabokov,unverified
+8148,1,Vladimir Nabokov,author
+8148,2,Fredson Bowers,unverified
+8148,3,John Updike,unverified
+8151,1,Vladimir Nabokov,author
+8153,1,Vladimir Nabokov,author
+8153,2,Michael Scammell,unverified
+8244,1,Cynthia Rylant,author
+8244,2,Jim LaMarche,unverified
+8694,1,Douglas Adams,author
+8698,1,Douglas Adams,author
+8703,1,Douglas Adams,author
+8703,2,Martin Freeman,unverified
+8704,1,Terry Jones,author
+8704,2,Marie-Catherine Caillava,unverified
+8706,1,Douglas Adams,author
+8710,1,Douglas Adams,author
+8712,1,Hélène Greven-Borde,author
+8848,1,Antoine de Saint-Exupéry,author
+8852,1,William Shakespeare,author
+8921,1,Arthur Conan Doyle,author
+8921,2,Anne Perry,unverified
+8921,3,Sidney Paget,unverified
+9288,1,Isabel Allende,author
+9327,1,Isabel Allende,author
+9327,2,Magda Botin,unverified
+9420,1,Sophie Kinsella,author
+9529,1,Carlos Ruiz Zafón,author
+9529,2,Lucia Graves,unverified
+9556,1,Haruki Murakami,author
+9556,2,Alfred Birnbaum,unverified
+9556,3,Jay Rubin,unverified
+9557,1,Haruki Murakami,author
+9557,2,Philip Gabriel,unverified
+9590,1,Kurt Vonnegut Jr.,author
+9591,1,Kurt Vonnegut Jr.,author
+9592,1,Kurt Vonnegut Jr.,author
+9593,1,Kurt Vonnegut Jr.,author
+9594,1,Kurt Vonnegut Jr.,author
+9595,1,Kurt Vonnegut Jr.,author
+9599,1,Kurt Vonnegut Jr.,author
+9599,2,Lee Stringer,unverified
+9602,1,Kurt Vonnegut Jr.,author
+9605,1,Kurt Vonnegut Jr.,author
+9639,1,George Orwell,author
+9639,2,John Carey,unverified
+9644,1,George Orwell,author
+9646,1,George Orwell,author
+9646,2,Lionel Trilling,unverified
+9648,1,George Orwell,author
+9652,1,George Orwell,author
+9652,2,Richard H. Rovere,unverified
+9712,1,Gabriel García Márquez,author
+9712,2,Edith Grossman,unverified
+9713,1,Gabriel García Márquez,author
+9723,1,Joy Kogawa,author
+9833,1,Haruki Murakami,author
+9833,2,Philip Gabriel,unverified
+9833,3,Jay Rubin,unverified
+9936,1,Kurt Vonnegut Jr.,author
+9975,1,Hermann Hesse,author
+9987,1,Haruki Murakami,author
+9987,2,Ursula Gräfe,unverified
+10040,1,Sten Nadolny,author
+10055,1,Deborah Spungen,author
+10420,1,Sarah Susanka,author
+10420,2,Kira Obolensky,unverified
+10433,1,Stephen Coonts,author
+10490,1,Umberto Eco,author
+10495,1,Umberto Eco,author
+10503,1,Umberto Eco,author
+10503,2,Geoffrey Brock,unverified
+10505,1,Umberto Eco,author
+10505,2,Girolamo De Michele,unverified
+10505,3,Alastair McEwen,unverified
+10505,4,Agnolo di Cosimo Bronzino,unverified
+10507,1,Umberto Eco,author
+10507,2,William Weaver,unverified
+10507,3,R.C.S. Libri,unverified
+10514,1,Umberto Eco,author
+10514,2,John Radziewicz,unverified
+10514,3,William Weaver,unverified
+10517,1,Umberto Eco,author
+10517,2,William Weaver,unverified
+10518,1,Umberto Eco,author
+10519,1,Umberto Eco,author
+10519,2,Hugh Bredin,unverified
+10525,1,Umberto Eco,author
+10528,1,Umberto Eco,author
+10583,1,Stephen King,author
+10585,1,Stephen King,author
+10585,2,Bettina Blanch Tyroller,unverified
+10603,1,Stephen King,author
+10607,1,Stephen King,author
+10607,2,Peter Straub,author
+10614,1,Stephen King,author
+10620,1,Stephen King,author
+10620,2,María Mir,unverified
+10629,1,Stephen King,author
+10629,2,Marie Milpois,unverified
+10772,1,Fannie Flagg,author
+10772,2,Cassandra Campbell,unverified
+10776,1,Ernest Hemingway,author
+10776,2,Edward Shenton,unverified
+10778,1,Ernest Hemingway,author
+10785,1,Ernest Hemingway,author
+10785,2,William M. White,unverified
+10796,1,Ernest Hemingway,author
+10796,2,John Slattery,unverified
+10797,1,Ernest Hemingway,author
+10920,1,Charles Frazier,author
+11005,1,Jean M. Auel,author
+11005,2,Leonor Tejada Conde-Pelayo,unverified
+11026,1,Charles Dickens,author
+11026,2,John Bowen,unverified
+11026,3,Hablot Knight Browne,unverified
+11027,1,Arturo Pérez-Reverte,author
+11071,1,Roald Dahl,author
+11071,2,Carmelina Payá,unverified
+11071,3,Antonio Samons,unverified
+11136,1,C.S. Lewis,author
+11136,2,Pauline Baynes,unverified
+11137,1,C.S. Lewis,author
+11137,2,Kathleen Norris,unverified
+11138,1,C.S. Lewis,author
+11149,1,C.S. Lewis,author
+11297,1,Haruki Murakami,author
+11297,2,Jay Rubin,unverified
+11298,1,Haruki Murakami,author
+11298,2,Alfred Birnbaum,unverified
+11326,1,Toni Morrison,author
+11333,1,Toni Morrison,author
+11333,2,A.S. Byatt,unverified
+11334,1,Toni Morrison,author
+11337,1,Toni Morrison,author
+11341,1,Toni Morrison,author
+11346,1,Toni Morrison,author
+11347,1,Toni Morrison,author
+11349,1,Toni Morrison,author
+11352,1,Toni Morrison,author
+11359,1,Toni Morrison,author
+11378,1,Sinclair Lewis,author
+11380,1,Arthur Golden,author
+11566,1,Stephen King,author
+11570,1,Stephen King,author
+11570,2,William Olivier Desmond,unverified
+11570,3,Maria Teresa Marenco,unverified
+11588,1,Stephen King,author
+11594,1,Stephen King,author
+11594,2,Verónica Canales,unverified
+11597,1,Stephen King,author
+11608,1,Stephen King,author
+11608,2,Gregorio Vlastelica,unverified
+11608,3,Eduardo Goligorsky,unverified
+11664,1,John Updike,author
+11698,1,Orhan Pamuk,author
+11698,2,Rafael Carpintero,unverified
+11771,1,John Irving,author
+11771,2,Hans Hermann,unverified
+11926,1,Marguerite Duras,author
+11963,1,Marguerite Duras,author
+11980,1,Jean-Paul Sartre,author
+11988,1,Albert Camus,author
+11988,2,Stuart Gilbert,unverified
+11988,3,Justin O'Brien,unverified
+11988,4,David Bellos,unverified
+11990,1,Albert Camus,author
+11990,2,Anthony Bower,unverified
+11990,3,Herbert Read,unverified
+11991,1,Albert Camus,author
+11991,2,Justin O'Brien,unverified
+11993,1,Albert Camus,author
+11993,2,Jacqueline Levi-Valensi,unverified
+11993,3,Arthur Goldhammer,unverified
+11993,4,David Carroll,unverified
+11995,1,Albert Camus,author
+11995,2,Justin O'Brien,unverified
+12013,1,Iain M. Banks,author
+12036,1,Herman Melville,author
+12036,2,Tony Tanner,unverified
+12036,3,John Dugdale,unverified
+12048,1,Paul Bowles,author
+12048,2,Daniel Halpern,unverified
+12070,1,Terry Pratchett,author
+12070,2,Neil Gaiman,author
+12071,1,Terry Pratchett,author
+12071,2,Neil Gaiman,author
+12090,1,Samuel Beckett,author
+12113,1,Luigi Pirandello,author
+12113,2,Mark Musa,unverified
+12137,1,Sam Shepard,author
+12142,1,Sam Shepard,author
+12142,2,Richard Gilman,unverified
+12186,1,Vladimir Nabokov,author
+12187,1,Vladimir Nabokov,author
+12187,2,Fatih Özgüven,unverified
+12188,1,Vladimir Nabokov,author
+12275,1,George Bernard Shaw,author
+12275,2,Susan Moller Okin,unverified
+12419,1,Leo Tolstoy,author
+12419,2,Peter Sekirin,unverified
+12505,1,Fyodor Dostoyevsky,author
+12505,2,Anna Brailovsky,unverified
+12505,3,Joseph Frank,unverified
+12505,4,Constance Garnett,unverified
+12505,5,Alan Myers,unverified
+12682,1,Stephen King,author
+12703,1,Emily Brontë,author
+12703,2,Alice Hoffman,unverified
+12852,1,Fyodor Dostoyevsky,author
+12852,2,David Magarshack,unverified
+12854,1,Fyodor Dostoyevsky,author
+12854,2,Richard Pevear,unverified
+12854,3,Larissa Volokhonsky,unverified
+12923,1,Horace Walpole,author
+12938,1,William Shakespeare,author
+12980,1,William Shakespeare,author
+12980,2,Barbara A. Mowat,unverified
+12980,3,Paul Werstine,unverified
+12996,1,William Shakespeare,author
+13006,1,William Shakespeare,author
+13006,2,Roma Gill,unverified
+13020,1,William Shakespeare,author
+13020,2,David Scott Kastan,unverified
+13203,1,Maya Angelou,author
+13228,1,Emily Brontë,author
+13270,1,Aristotle,author
+13270,2,Malcolm Heath,unverified
+13365,1,Brenda Joyce,author
+13368,1,Stuart Gilbert,author
+13440,1,Stephen King,author
+13444,1,Stephen King,author
+13444,2,Peter Straub,author
+13446,1,Stephen King,author
+13446,2,Bettina Blanch Tyroller,unverified
+13492,1,Hirohiko Araki,author
+13495,1,Hirohiko Araki,author
+13529,1,Geraldine Brooks,author
+13543,1,Hirohiko Araki,author
+13550,1,Kyoko Hikawa,author
+13550,2,Yuko Sawada,unverified
+13550,3,Freeman Wong,unverified
+13589,1,Yumi Hotta,author
+13589,2,Takeshi Obata,unverified
+13593,1,Yumi Hotta,author
+13593,2,Yumi Hotta,unverified
+13596,1,Yumi Hotta,author
+13596,2,Yumi Hotta,unverified
+13600,1,Yumi Hotta,author
+13600,2,Yumi Hotta,unverified
+13602,1,Yumi Hotta,author
+13602,2,Yumi Hotta,unverified
+13609,1,Yumi Hotta,author
+13609,2,Yumi Hotta,unverified
+13616,1,Tsugumi Ohba,author
+13616,2,Alexis Kirsch,unverified
+13629,1,Frederick P. Brooks Jr.,author
+13727,1,Tite Kubo,author
+13747,1,Julie Powell,author
+13829,1,Tamora Pierce,author
+14032,1,Yasunari Kawabata,author
+14032,2,Edward G. Seidensticker,unverified
+14032,3,Yukio Mishima,unverified
+14088,1,Jhumpa Lahiri,author
+14196,1,Susanna Clarke,author
+14196,2,Ana María de la Fuente,unverified
+14243,1,Celeste Bradley,author
+14497,1,Neil Gaiman,author
+14503,1,Neil Gaiman,author
+14605,1,David Weisman,author
+14605,2,Melissa Painter,unverified
+14905,1,Jane Austen,author
+14941,1,Virginia Woolf,author
+14941,2,Mark Hussey,unverified
+14942,1,Virginia Woolf,author
+14942,2,Maureen Howard,unverified
+14945,1,Virginia Woolf,author
+14945,2,Jeanne Schulkind,unverified
+14946,1,Virginia Woolf,author
+14946,2,Susan Dick,unverified
+14948,1,Virginia Woolf,author
+14948,2,Leonard Woolf,unverified
+14964,1,Anita Shreve,author
+15075,1,Donald Spoto,author
+15177,1,Barry Hughart,author
+15211,1,Günter Grass,author
+15241,1,J.R.R. Tolkien,author
+15241,2,Peter S. Beagle,unverified
+15428,1,Piers Anthony,author
+15430,1,Piers Anthony,author
+15611,1,Herman Melville,author
+15611,2,Harrison Hayford,unverified
+15611,3,Merton M. Sealts Jr.,unverified
+15613,1,Herman Melville,author
+15638,1,Edmond Rostand,author
+15638,2,Eteel Lawson,unverified
+15638,3,Lowell Bair,unverified
+15680,1,Albert Camus,author
+15680,2,Carol Cosman,unverified
+15680,3,Orhan Pamuk,unverified
+15682,1,Albert Camus,author
+15682,2,Richard Howard,unverified
+15682,3,Jean Sarocchi,unverified
+15683,1,Albert Camus,author
+15683,2,Ellen Conroy Kennedy,unverified
+15683,3,Philip Thody,unverified
+15688,1,Albert Camus,author
+15692,1,Albert Camus,author
+15692,2,Justin O'Brien,unverified
+15698,1,Albert Camus,author
+15698,2,Pierre-Louis Rey,unverified
+15698,3,P. Morgan,unverified
+15698,4,E.T. Jones,unverified
+15704,1,Albert Camus,author
+15704,2,Philip Thody,unverified
+15704,3,Justin O'Brien,unverified
+15708,1,Albert Camus,author
+15708,2,Robin Buss,unverified
+15714,1,Albert Camus,author
+15719,1,Neil Gaiman,author
+15719,2,Andy Kubert,unverified
+15719,3,Richard Isanove,unverified
+15719,4,Peter Sanderson,unverified
+15719,5,Todd Klein,unverified
+15872,1,J.K. Rowling,author
+15872,2,Gemma Rovira Ortega,unverified
+15876,1,J.K. Rowling,author
+15880,1,J.K. Rowling,author
+15880,2,Peter Needham,unverified
+15881,1,J.K. Rowling,author
+15881,2,Mary GrandPré,unverified
+15937,1,Nicholas Sparks,author
+15975,1,Joyce Carol Oates,author
+15975,2,Claude Seban,unverified
+16005,1,John Milton,author
+16005,2,Gordon Teskey,unverified
+16131,1,Ron Chernow,author
+16297,1,Agatha Christie,author
+16298,1,Agatha Christie,author
+16299,1,Agatha Christie,author
+16304,1,Agatha Christie,author
+16305,1,Agatha Christie,author
+16307,1,Agatha Christie,author
+16315,1,Agatha Christie,author
+16319,1,Agatha Christie,author
+16322,1,Agatha Christie,author
+16328,1,Agatha Christie,author
+16331,1,Agatha Christie,author
+16335,1,Agatha Christie,author
+16342,1,Agatha Christie,author
+16343,1,Agatha Christie,author
+16349,1,Agatha Christie,author
+16527,1,Isabel Allende,author
+16527,2,Margaret Sayers Peden,unverified
+16528,1,Isabel Allende,author
+16530,1,Isabel Allende,author
+16530,2,Robert Shekter,unverified
+16530,3,Panchita Llona,unverified
+16532,1,Isabel Allende,author
+16532,2,Margaret Sayers Peden,unverified
+16556,1,Isabel Allende,author
+16634,1,Hermann Hesse,author
+16634,2,Richard Winston,unverified
+16634,3,Clara Winston,unverified
+16634,4,Theodore Ziolkowski,unverified
+16729,1,Pat Conroy,author
+16788,1,Neil Gaiman,author
+16790,1,Neil Gaiman,author
+16791,1,Neil Gaiman,author
+16791,2,Chris Bachalo,unverified
+16791,3,Mark Buckingham,unverified
+16791,4,Tori Amos,unverified
+16793,1,Neil Gaiman,author
+16963,1,Norton Juster,author
+16963,2,Chris Raschka,unverified
+17061,1,Neil Gaiman,author
+17061,2,Dave McKean,unverified
+17116,1,Albert Camus,author
+17116,2,Stuart Gilbert,unverified
+17255,1,David R. George III,author
+17267,1,C.S. Lewis,author
+17334,1,C.S. Lewis,author
+17341,1,C.S. Lewis,author
+17341,2,Walter Hooper,unverified
+17643,1,Julia Alvarez,author
+17686,1,Franz Kafka,author
+17686,2,Max Brod,unverified
+17686,3,Joseph Kresh,unverified
+17686,4,Martin Greenberg,unverified
+17687,1,Franz Kafka,author
+17688,1,Franz Kafka,author
+17690,1,Franz Kafka,author
+17690,2,Max Brod,unverified
+17690,3,Willa Muir,unverified
+17690,4,Edwin Muir,unverified
+17692,1,Franz Kafka,author
+17692,2,Breon Mitchell,unverified
+17692,3,Arthur H. Samuelson,unverified
+17694,1,Franz Kafka,author
+17694,2,Michael Hofmann,unverified
+17694,3,Geoffrey Brock,unverified
+17694,4,Roberto Calasso,unverified
+17698,1,Leo Tolstoy,author
+17698,2,Peter Constantine,unverified
+17698,3,Cynthia Ozick,unverified
+17707,1,Douglas Adams,author
+17799,1,Haruki Murakami,author
+17799,2,Philip Gabriel,unverified
+17800,1,Haruki Murakami,author
+17803,1,Haruki Murakami,author
+17803,2,Jay Rubin,unverified
+17804,1,Haruki Murakami,author
+17841,1,Umberto Eco,author
+17841,2,William Weaver,unverified
+17863,1,Charles Stross,author
+17876,1,Fyodor Dostoyevsky,author
+17876,2,Andrew R. MacAndrew,unverified
+17876,3,Ben Marcus,unverified
+17877,1,Fyodor Dostoyevsky,author
+17877,2,Ergin Altay,unverified
+17879,1,Fyodor Dostoyevsky,author
+17879,2,Larissa Volokhonsky,unverified
+17879,3,Richard Pevear,unverified
+17881,1,Fyodor Dostoyevsky,author
+17881,2,Jessie Coulson,unverified
+17893,1,Fyodor Dostoyevsky,author
+17893,2,Jane Kentish,unverified
+17944,1,Stephen King,author
+18035,1,P.G. Wodehouse,author
+18055,1,P.G. Wodehouse,author
+18061,1,P.G. Wodehouse,author
+18132,1,C.S. Lewis,author
+18132,2,Pauline Baynes,unverified
+18133,1,Vladimir Nabokov,author
+18133,2,John Ray Jr.,unverified
+18135,1,William Shakespeare,author
+18135,2,Paul Werstine,unverified
+18135,3,Barbara A. Mowat,unverified
+18241,1,Leo Tolstoy,author
+18241,2,Anthony Briggs,unverified
+18241,3,Orlando Figes,unverified
+18243,1,Leo Tolstoy,author
+18243,2,Constance Garnett,unverified
+18243,3,A.N. Wilson,unverified
+18245,1,Leo Tolstoy,author
+18245,2,Orlando Figes,unverified
+18245,3,Anthony Briggs,unverified
+18251,1,Charles Dickens,author
+18255,1,Charles Dickens,author
+18383,1,Charlotte Brontë,author
+18403,1,Matthew Pearl,author
+18403,2,Vicente Villacampa,unverified
+18517,1,Virginia Woolf,author
+18517,2,Eudora Welty,unverified
+18518,1,Virginia Woolf,author
+18518,2,Anne Olivier Bell,unverified
+18518,3,Quentin Bell,unverified
+18521,1,Virginia Woolf,author
+18576,1,Polly Horvath,author
+18753,1,C.S. Lewis,author
+18839,1,Virginia Woolf,author
+18840,1,Virginia Woolf,author
+18840,2,Andrew McNeillie,unverified
+18842,1,Virginia Woolf,author
+18842,2,Mark Hussey,unverified
+18842,3,Susan Gubar,unverified
+18844,1,Virginia Woolf,author
+18844,2,Trekkie Ritchie,unverified
+18850,1,Virginia Woolf,author
+18850,2,Hermione Lee,unverified
+18852,1,Virginia Woolf,author
+18854,1,Virginia Woolf,author
+18854,2,Mark Hussey,unverified
+18854,3,Jane Marcus,unverified
+18964,1,J.R.R. Tolkien,author
+18964,2,Christopher Tolkien,unverified
+19100,1,George Orwell,author
+19100,2,Mauricio Molina,unverified
+19100,3,Miguel Martínez Sarmiento,unverified
+19104,1,Nikolai Gogol,author
+19164,1,Dante Alighieri,author
+19164,2,Robert M. Durling,unverified
+19370,1,Mark Twain,author
+19370,2,Scott McKowen,unverified
+19370,3,Arthur Pober,unverified
+19371,1,Mark Twain,author
+19371,2,Peter Coveney,unverified
+19381,1,Voltaire,author
+19381,2,Robert M. Adams,unverified
+19386,1,Voltaire,author
+19386,2,David Wootton,unverified
+19390,1,Voltaire,author
+19390,2,Theodore Besterman,unverified
+20238,1,Charles Todd,author
+20422,1,Marguerite Duras,author
+21126,1,Simone de Beauvoir,author
+21188,1,Caroline B. Cooney,author
+21315,1,Doreen Cronin,author
+21315,2,Harry Bliss,unverified
+21621,1,Joe Haldeman,author
+22175,1,Gabriel García Márquez,author
+22176,1,Gabriel García Márquez,author
+22298,1,Chuck Palahniuk,author
+22298,2,Javier Calvo,unverified
+22326,1,William Gibson,author
+22331,1,Eileen Gunn,author
+22331,2,Howard Waldrop,unverified
+22331,3,William Gibson,unverified
+22374,1,Grant Morrison,author
+22374,2,Dave McKean,unverified
+22590,1,Philip K. Dick,author
+22590,2,David Alabort,unverified
+22590,3,Manuel Espín,unverified
+22724,1,Marian Keyes,author
+22733,1,Marian Keyes,author
+22861,1,Ai Morinaga,author
+22904,1,Franz Kafka,author
+22904,2,Nahum N. Glatzer,unverified
+22904,3,John Updike,unverified
+22904,4,Willa Muir,unverified
+22904,5,Edwin Muir,unverified
+22904,6,Tania Stern,unverified
+22904,7,James Stern,unverified
+22904,8,Ernst Kaiser,unverified
+22904,9,Eithne Wilkins,unverified
+22911,1,Franz Kafka,author
+22911,2,Willa Muir,unverified
+22911,3,Edwin Muir,unverified
+22911,4,Klaus Mann,unverified
+22911,5,E.L. Doctorow,unverified
+22912,1,Franz Kafka,author
+22912,2,Willa Muir,unverified
+22912,3,Edwin Muir,unverified
+22912,4,Gabriel Josipovici,unverified
+23066,1,Umberto Eco,author
+23066,2,William Weaver,unverified
+23080,1,Umberto Eco,author
+23080,2,Jean-Noël Schifano,unverified
+23300,1,Pierdomenico Baccalario,author
+23300,2,Iacopo Bruno,unverified
+23300,3,Laura Zuccotti,unverified
+23300,4,Leah D. Janeczko,unverified
+23300,5,Beth Dunfey,unverified
+23419,1,Alain de Botton,author
+23603,1,J.R.R. Tolkien,author
+23617,1,J.R.R. Tolkien,author
+23617,2,Christina Scull,unverified
+23617,3,Wayne G. Hammond,unverified
+23640,1,Rose A. Zimbardo,author
+23640,2,Neil D. Isaacs,unverified
+23720,1,Hayao Miyazaki,author
+23720,2,David Lewis,unverified
+23720,3,Toren Smith,unverified
+23720,4,Kaori Inoue,unverified
+23720,5,Joe Yamazaki,unverified
+23720,6,Walden Wong,unverified
+23720,7,Izumi Evers,unverified
+23754,1,Neil Gaiman,author
+23754,2,Sam Kieth,unverified
+23754,3,Mike Dringenberg,unverified
+23754,4,Malcolm Jones III,unverified
+23754,5,Todd Klein,unverified
+23754,6,Karen Berger,unverified
+23875,1,Gabriel García Márquez,author
+23876,1,Gabriel García Márquez,author
+23877,1,Gabriel García Márquez,author
+23878,1,Gabriel García Márquez,author
+23878,2,Gregory Rabassa,unverified
+23882,1,Gabriel García Márquez,author
+23884,1,Gabriel García Márquez,author
+23884,2,Edith Grossman,unverified
+23887,1,Gabriel García Márquez,author
+23887,2,Gregory Rabassa,unverified
+23900,1,Gabriel García Márquez,author
+23955,1,Irvine Welsh,author
+23955,2,Eric Lindor Fall,unverified
+24001,1,Javier Cercas,author
+24580,1,Mark Twain,author
+24580,2,Shelly Fisher Fishkin,unverified
+24581,1,Mark Twain,author
+24581,2,Scott McKowen,unverified
+24583,1,Mark Twain,author
+24583,2,Guy Cardwell,unverified
+24583,3,John Seelye,unverified
+24604,1,Charles Baudelaire,author
+24604,2,Wallace Fowlie,unverified
+24612,1,Voltaire,author
+24612,2,Larousse,unverified
+24783,1,Lloyd Alexander,author
+24796,1,Isabel Allende,author
+24796,2,Margaret Sayers Peden,unverified
+24796,3,محمدعلی مهمان‌نوازان,unverified
+24812,1,Bill Watterson,author
+24858,1,Hermann Hesse,author
+25037,1,Juliette Benzoni,author
+25037,2,Francisco Rodriguez de Lecea,unverified
+25099,1,Neil Gaiman,author
+25099,2,Steve Parkhouse,unverified
+25099,3,Chris Bachalo,unverified
+25099,4,Michael Zulli,unverified
+25099,5,Mike Dringenberg,unverified
+25099,6,Malcolm Jones III,unverified
+25099,7,Todd Klein,unverified
+25099,8,Clive Barker,unverified
+25100,1,Neil Gaiman,author
+25100,2,Kelley Jones,unverified
+25100,3,Charles Vess,unverified
+25100,4,Colleen Doran,unverified
+25100,5,Malcolm Jones III,unverified
+25100,6,Steve Erickson,unverified
+25101,1,Neil Gaiman,author
+25101,2,Matt Wagner,unverified
+25101,3,George Pratt,unverified
+25101,4,Dick Giordano,unverified
+25101,5,Kelley Jones,unverified
+25101,6,P. Craig Russell,unverified
+25101,7,Mike Dringenberg,unverified
+25101,8,Malcolm Jones III,unverified
+25101,9,Todd Klein,unverified
+25101,10,Harlan Ellison,unverified
+25102,1,Neil Gaiman,author
+25102,2,Shawn McManus,unverified
+25102,3,Colleen Doran,unverified
+25102,4,Bryan Talbot,unverified
+25102,5,George Pratt,unverified
+25102,6,Stan Woch,unverified
+25102,7,Dick Giordano,unverified
+25102,8,Todd Klein,unverified
+25104,1,Neil Gaiman,author
+25104,2,Michael Zulli,unverified
+25104,3,Jon J. Muth,unverified
+25104,4,Charles Vess,unverified
+25104,5,Mikal Gilmore,unverified
+25106,1,Neil Gaiman,author
+25106,2,Bryan Talbot,unverified
+25106,3,Stan Woch,unverified
+25106,4,P. Craig Russell,unverified
+25106,5,Shawn McManus,unverified
+25106,6,John Watkiss,unverified
+25106,7,Jill Thompson,unverified
+25106,8,Duncan Eagleson,unverified
+25106,9,Kent Williams,unverified
+25106,10,Todd Klein,unverified
+25154,1,Junji Ito,author
+25154,2,伊藤潤二,unverified
+25348,1,Steven C. Hayes,author
+25348,2,Spencer Smith,unverified
+25350,1,C.S. Lewis,author
+25367,1,Natsuo Kirino,author
+25563,1,Michael Craft,author
+25623,1,Jorge Bucay,author
+25623,2,Silvia Salinas,unverified
+25772,1,William J. Bennett,author
+25803,1,Satoru Kannagi,author
+25803,2,Hotaru Odagiri,unverified
+25932,1,Honoré de Balzac,author
+25932,2,Ellen Marriage,unverified
+25932,3,George Saintsbury,unverified
+26055,1,Nora Roberts,author
+26237,1,Chiho Saito,author
+26237,2,Be-Pas,unverified
+26292,1,Stephen W. Frey,author
+26586,1,Mary Pope Osborne,author
+26586,2,Homer,unverified
+26586,3,Troy Howell,unverified
+27516,1,Bob Woodward,author
+27516,2,Scott Armstrong,unverified
+27533,1,Muhammad Yunus,author
+27533,2,Alan Jolis,unverified
+27543,1,Stuart Russell,author
+27543,2,Peter Norvig,unverified
+27737,1,Eugène Ionesco,author
+27769,1,Albert Camus,author
+27776,1,Albert Camus,author
+27776,2,Manuel de Lope,unverified
+27779,1,Albert Camus,author
+27779,2,Catherine Camus,unverified
+27780,1,Albert Camus,author
+28004,1,Annie Proulx,author
+28004,2,Lew Nichols,unverified
+28336,1,Georges Perec,author
+28348,1,Fyodor Dostoyevsky,author
+28348,2,Richard Pevear,unverified
+28348,3,Larissa Volokhonsky,unverified
+28417,1,Émile Zola,author
+28417,2,Henri Mitterand,unverified
+28463,1,Ivan Turgenev,author
+28463,2,Richard Freeborn,unverified
+28559,1,Jeffery Deaver,author
+28645,1,Dave Eggers,author
+28850,1,J.R.R. Tolkien,author
+28850,2,Rob Inglis,unverified
+28859,1,José Saramago,author
+28859,2,Giovanni Pontiero,unverified
+28865,1,Antoine de Saint-Exupéry,author
+28868,1,C.S. Lewis,author
+28948,1,Isaac Bashevis Singer,author
+28948,2,Saul Bellow,unverified
+28948,3,Allegra Goodman,unverified
+29083,1,Roy McKie,author
+29083,2,P.D. Eastman,unverified
+29565,1,José Saramago,author
+29581,1,Isaac Asimov,author
+29589,1,Cory Doctorow,author
+29718,1,Robert Musil,author
+29718,2,Shaun Whiteside,unverified
+29718,3,J.M. Coetzee,unverified
+29806,1,C.S. Lewis,author
+29806,2,Michael Hague,unverified
+29932,1,Devra Davis,author
+29932,2,Mitchell Gaynor,unverified
+30271,1,Laurell K. Hamilton,author
+30273,1,Laurell K. Hamilton,author
+30352,1,Erin St. Claire,author
+30352,2,Sandra Brown,unverified
+30384,1,Sandra Brown,author
+30528,1,Immanuel Kant,author
+30528,2,John T. Goldthwait,unverified
+30537,1,Richard Klein,author
+30557,1,George Orwell,author
+30593,1,Vladimir Nabokov,author
+30593,2,David Lodge,unverified
+30626,1,C.S. Lewis,author
+30626,2,Lyle Wesley Dorsett,unverified
+30626,3,Marjorie Lamp Mead,unverified
+30626,4,Douglas Gresham,unverified
+30629,1,C.S. Lewis,author
+30629,2,Miguel Marias,unverified
+30633,1,C.S. Lewis,author
+30634,1,C.S. Lewis,author
+31242,1,Charles Dickens,author
+31242,2,Nicola Bradbury,unverified
+31242,3,Hablot Knight Browne,unverified
+31244,1,Charles Dickens,author
+31250,1,Charles Dickens,author
+31250,2,Stephen J. Wall,unverified
+31250,3,Helen Small,unverified
+31335,1,Anne Rice,author
+31456,1,Roald Dahl,author
+31456,2,Quentin Blake,unverified
+31692,1,Jane Austen,author
+31693,1,Jane Austen,author
+31693,2,Gillian Beer,unverified
+31694,1,Jane Austen,author
+31694,2,Cassandra Austen,unverified
+31694,3,Deirdre Le Faye,unverified
+31694,4,A.S. Byatt,unverified
+31722,1,Gabriel García Márquez,author
+31763,1,Friedrich Nietzsche,author
+32113,1,Kurban Said,author
+32113,2,Jenia Graman,unverified
+32500,1,Michael Connelly,author
+32534,1,John Gardner,author
+32534,2,Tom Bissell,unverified
+32560,1,Franz Kafka,author
+32560,2,Nahum N. Glatzer,unverified
+32560,3,John Updike,unverified
+32561,1,Franz Kafka,author
+32561,2,Edwin Muir,unverified
+32561,3,Willa Muir,unverified
+32561,4,Eithne Wilkins,unverified
+32561,5,Ernst Kaiser,unverified
+32561,6,Mark Anderson,unverified
+32561,7,Arthur S. Wensinger,unverified
+32572,1,Franz Kafka,author
+32572,2,Donna Freed,unverified
+32572,3,Jason Baker,unverified
+32581,1,Vladimir Nabokov,author
+32581,2,Martin Amis,unverified
+32585,1,Knut Hamsun,author
+32585,2,George Egerton,unverified
+32679,1,Richard Bachman,author
+32679,2,Stephen King,unverified
+32679,3,Joseph M. Apfelbäume,unverified
+32692,1,Stephen King,author
+32720,1,Stephen King,author
+32720,2,Eduardo Goligorsky,unverified
+32816,1,Geoffrey Chaucer,author
+32816,2,V.A. Kolve,unverified
+32816,3,Glending Olson,unverified
+32961,1,Sandra Cisneros,author
+32966,1,William Shakespeare,author
+32980,1,Carolyn Keene,author
+32980,2,Russell H. Tandy,unverified
+32980,3,Mildred Benson,unverified
+33030,1,Greg Cox,author
+33030,2,Len Wiseman,unverified
+33030,3,Kevin Grevioux,unverified
+33064,1,Rohinton Mistry,author
+33064,2,Françoise Adelstain,unverified
+33131,1,William Shakespeare,author
+33131,2,Charles R. Forker,unverified
+33263,1,Haruki Murakami,author
+33263,2,Philip Gabriel,unverified
+33342,1,Douglas Adams,author
+33577,1,S.E. Hinton,author
+33699,1,Åsne Seierstad,author
+34084,1,Stephen King,author
+34084,2,Ned Dameron,unverified
+34484,1,Terry Pratchett,author
+34492,1,Terry Pratchett,author
+34497,1,Terry Pratchett,author
+34498,1,Terry Pratchett,author
+34501,1,Terry Pratchett,author
+34504,1,Terry Pratchett,author
+34506,1,Terry Pratchett,author
+34507,1,Terry Pratchett,author
+34509,1,Terry Pratchett,author
+34509,2,Stephen Briggs,unverified
+34509,3,Tina Hannan,unverified
+34509,4,Paul Kidby,unverified
+34510,1,Terry Pratchett,author
+34517,1,Terry Pratchett,author
+34529,1,Terry Pratchett,author
+34532,1,Terry Pratchett,author
+34534,1,Terry Pratchett,author
+34541,1,Terry Pratchett,author
+34544,1,Peter Milligan,author
+34544,2,Mike Allred,unverified
+34544,3,Paul Pope,unverified
+35090,1,Friedrich Dürrenmatt,author
+35090,2,John J. Neumaier,unverified
+35090,3,William Gillis,unverified
+35219,1,Stephen Crane,author
+35219,2,Shelby Foote,unverified
+35514,1,Joseph Campbell,author
+35514,2,David Kudler,unverified
+35750,1,Marcel Proust,author
+35750,2,C.K. Scott Moncrieff,unverified
+35750,3,Terence Kilmartin,unverified
+35750,4,D.J. Enright,unverified
+35975,1,Amy Tan,author
+35975,2,Joan Chen,unverified
+36193,1,Elizabeth Lowell,author
+36338,1,Carolyn Meyer,author
+36438,1,Frederick K. Goodwin,author
+36438,2,Kay Redfield Jamison,unverified
+36550,1,Reinaldo Arenas,author
+36609,1,Marta Acosta,author
+37186,1,Kate DiCamillo,author
+37186,2,Bagram Ibatoulline,unverified
+37304,1,John Sandford,author
+37343,1,Rona Sharon,author
+37405,1,Toni Morrison,author
+37420,1,Ernest Hemingway,author
+37526,1,William Shakespeare,author
+37526,2,Barbara A. Mowat,unverified
+37526,3,Paul Werstine,unverified
+37526,4,Michael Neill,unverified
+37546,1,Jane Austen,author
+37553,1,Jane Austen,author
+37553,2,Claire Lamont,unverified
+37553,3,James Kinsley,unverified
+37558,1,Jane Austen,author
+37558,2,Laura Engel,unverified
+37683,1,Ray Bradbury,author
+37683,2,Alfredo Crespo,unverified
+37685,1,C.S. Lewis,author
+37685,2,Pauline Baynes,unverified
+37813,1,Mark Twain,author
+37813,2,Bernard DeVoto,unverified
+37813,3,Henry Nash Smith,unverified
+37824,1,Dai Sijie,author
+37900,1,George R.R. Martin,author
+37900,2,Victor Milán,unverified
+38264,1,Daniel Defoe,author
+38264,2,Virginia Woolf,unverified
+38496,1,Charles Bukowski,author
+38513,1,Francine Pascal,author
+38513,2,Kate William,unverified
+38664,1,Juan Rulfo,author
+38665,1,Juan Rulfo,author
+38667,1,Juan Rulfo,author
+38670,1,Juan Rulfo,author
+38686,1,Lewis Carroll,author
+38686,2,Donald J. Gray,unverified
+38747,1,Mark Twain,author
+38747,2,Henry B. Wonham,unverified
+38989,1,Robin Wasserman,author
+39191,1,Charles Bukowski,author
+39302,1,L.A. Banks,author
+39347,1,Mari Mancusi,author
+39433,1,Bruce Cumings,author
+39541,1,Nigella Lawson,author
+39541,2,Petrina Tinslay,unverified
+39640,1,Francine Pascal,author
+39662,1,Stephen King,author
+39685,1,Garrison Keillor,author
+39749,1,Jeffrey Ford,author
+39749,2,Jacques Guiod,unverified
+39797,1,Henning Mankell,author
+39797,2,Laurie Thompson,unverified
+39988,1,Roald Dahl,author
+39988,2,Quentin Blake,unverified
+40289,1,Orson Scott Card,author
+40289,2,James Francis Cameron,unverified
+40609,1,Dan Brown,author
+40609,2,Eduardo García Murillo,unverified
+41488,1,Mary Higgins Clark,author
+41488,2,Wendell Minor,unverified
+41592,1,John Kenneth Galbraith,author
+41716,1,Clive Cussler,author
+41735,1,Herman Melville,author
+41822,1,Isaac Asimov,author
+41885,1,Jane Austen,author
+41908,1,J.K. Rowling,author
+41908,2,Rufus Beck,unverified
+41909,1,J.K. Rowling,author
+41909,2,Sevin Okyay,unverified
+41918,1,Alex Kotlowitz,author
+42038,1,William Shakespeare,author
+42038,2,Katherine Duncan-Jones,unverified
+42040,1,William Shakespeare,author
+42051,1,William Shakespeare,author
+42051,2,Colin Burrow,unverified
+42068,1,William Shakespeare,author
+42068,2,John D. Cox,unverified
+42068,3,Eric Rasmussen,unverified
+42210,1,Pedro Calderón de la Barca,author
+42425,1,Ernest Hemingway,author
+42430,1,Frank Herbert,author
+42430,2,Domingo Santos,unverified
+42525,1,Tom Wicker,author
+42525,2,Arthur M. Schlesinger Jr.,unverified
+42607,1,William Shakespeare,author
+42631,1,Joanna Weaver,author
+42641,1,Leo Tolstoy,author
+42641,2,Louise Maude,unverified
+42641,3,Aylmer Maude,unverified
+42895,1,Bill Bryson,author
+42895,2,José Manuel Álvarez,unverified
+42953,1,James A. Michener,author
+43394,1,George Orwell,author
+43394,2,Christopher Hitchens,unverified
+43440,1,Donald Barthelme,author
+43451,1,V.C. Andrews,author
+43451,2,Jesús Pardo,unverified
+43509,1,J.K. Rowling,author
+43700,1,Colm Tóibín,author
+43759,1,Anne Rice,author
+43759,2,Roberta Rambelli,unverified
+43779,1,Anne Rice,author
+43779,2,Camila Batlles,unverified
+43792,1,Anne Rice,author
+43812,1,Anne Rice,author
+43812,2,Marcelo Covián,unverified
+43961,1,Louise DeSalvo,author
+43961,2,Mitchell Alexander Leaska,unverified
+43961,3,Vita Sackville-West,unverified
+43961,4,Virginia Woolf,unverified
+44011,1,David Gemmell,author
+44011,2,Željko Petrović,unverified
+44133,1,William Shakespeare,author
+44133,2,Susan Snyder,unverified
+44133,3,Deborah T. Curren-Aquino,unverified
+44157,1,Georges Simenon,author
+44254,1,E.B. White,author
+44254,2,Guillermo Solana,unverified
+44254,3,Garth Williams,unverified
+44521,1,Roald Dahl,author
+44537,1,Emma Donoghue,author
+44841,1,Martin Amis,author
+44841,2,Erroll McDonald,unverified
+45035,1,Jane Austen,author
+45035,2,James Kinsley,unverified
+45035,3,Jane Stabler,unverified
+45279,1,Neal Stephenson,author
+45279,2,Pedro Jorge Romero,unverified
+45283,1,Jonathan Safran Foer,author
+45289,1,David S. Reynolds,author
+45296,1,Haruki Murakami,author
+45296,2,Jay Rubin,unverified
+45296,3,Philip Gabriel,unverified
+45314,1,Haruki Murakami,author
+45314,2,Philip Gabriel,unverified
+45316,1,Haruki Murakami,author
+45316,2,Philip Gabriel,unverified
+45449,1,Eoin Colfer,author
+45449,2,Claudia Feldmann,unverified
+45487,1,Philip Pullman,author
+45495,1,Paulo Coelho,author
+45495,2,Juan Godó Costa,unverified
+45568,1,Roald Dahl,author
+45568,2,Horacio Elena,unverified
+45583,1,Rosa Montero,author
+45585,1,Rosa Montero,author
+45592,1,Mario Vargas Llosa,author
+45607,1,C.S. Lewis,author
+45607,2,Margarita E. Valdes,unverified
+45607,3,Gemma Gallart,unverified
+45607,4,Pauline Baynes,unverified
+45615,1,C.S. Lewis,author
+45615,2,Ana Falcão Bastos,unverified
+45616,1,C.S. Lewis,author
+45616,2,Pauline Baynes,unverified
+45616,3,Ana Falcão Bastos,unverified
+45617,1,C.S. Lewis,author
+45617,2,Pauline Baynes,unverified
+45617,3,Ana Falcão Bastos,unverified
+45623,1,C.S. Lewis,author
+45623,2,Pauline Baynes,unverified
+45623,3,Ana Falcão Bastos,unverified
+45625,1,C.S. Lewis,author
+45625,2,Pauline Baynes,unverified
+45625,3,Ana Falcão Bastos,unverified
+45626,1,C.S. Lewis,author
+45626,2,Pauline Baynes,unverified
+45626,3,Ana Falcão Bastos,unverified
+45641,1,Mark Twain,author

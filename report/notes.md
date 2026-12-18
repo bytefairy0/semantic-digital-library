@@ -1,0 +1,83 @@
+# Report notes
+
+Counts, decisions and screenshots-to-take, collected as each phase finishes.
+
+---
+
+## Phase 1 — Data preparation (2026-12-18)
+
+Script: `scripts/01_clean.py` (deterministic, seed 42). Full log: `data/clean/cleaning_log.txt`.
+
+**Source:** Kaggle `jealousleopard/goodreadsbooks`, `books.csv`, downloaded 18 Dec 2026.
+Kaggle lists the license as **CC0-1.0**, which settles the license question left open in the proposal.
+
+### Row counts
+| Step | Rows |
+|---|---|
+| Raw data rows | 11,123 |
+| Malformed (extra comma in authors), skipped | −4 (bookIDs 12224, 16914, 22128, 34889) |
+| Impossible dates (11/31/2000, 6/31/1982), dropped | −2 |
+| ISBN-13 failing check digit, dropped | −3 |
+| Manual exclusion (44012, wrong language code `ale`) | −1 |
+| Clean pool | 11,113 |
+| Base pool: pages > 0, ratings ≥ 100, language ≠ `mul` | 8,371 |
+| **Final subset** | **800** |
+| Pilot | 50 |
+
+### Cleaning decisions
+- **ISBNs:** kept as strings, validated with check digits. 4 bad ISBN-10s were blanked, but their editions
+  were kept because ISBN-10 is optional. 3 rows with a bad ISBN-13 were dropped, since ISBN-13 is the
+  identifying key.
+- **Dates:** M/D/YYYY converted to ISO `YYYY-MM-DD`.
+- **Numbers:** pages, ratings and reviews are integers; average rating is a decimal (2 places).
+- **Language:** codes mapped to ISO 639-1 where one exists (`eng`/`en-US`/`en-GB`/`en-CA` → `en`,
+  `spa` → `es`, `fre` → `fr`, …). Codes without a 2-letter form are kept as they are (`grc`, `enm`).
+  Middle English (`enm`) is treated as a language distinct from `en`. The raw code is kept in
+  `language_raw`.
+- **`mul` excluded:** a "multiple languages" edition is neither clearly English nor non-English, so it
+  would confuse the EnglishEdition/NonEnglishEdition classes.
+- **Text fields:** the source replaced `,` and `&` with spaces (e.g. `Simon  Schuster`), so repeated
+  whitespace was collapsed to a single space.
+- **Publishers:** 2,280 → 2,162 distinct names in the full data. Variants differing only in case,
+  spacing, punctuation or `&`/"and" were merged, preferring the spelling with `&`. A short list of
+  suffix variants checked by hand was also merged (`Vintage Books` → `Vintage`, `Scholastic Inc.` →
+  `Scholastic`, …). Distinct imprints were kept separate (`Bantam Press` ≠ `Bantam`,
+  `Penguin Classics` ≠ `Penguin Books`).
+- **Duplicates:** no duplicate bookIDs, and **no two editions share an ISBN-13**. The
+  inverse-functional "same edition" reasoning scenario must therefore be shown with hand-made test
+  individuals (Phase 2.4).
+
+### Subset selection (meaningful, not random)
+1. **Anchor authors:** 30 well-known authors with clear Wikidata items (Rowling, Tolkien, Austen,
+   Dickens, Orwell, Shakespeare, King, Christie, …), up to 15 most-rated editions each → 445 editions.
+2. **Verified co-authored editions** (Pratchett/Gaiman, King/Straub, Levitt/Dubner) → 6.
+3. **Every non-English edition** in the base pool → 182.
+4. **Random fill** from the rest of the pool → 200. Total: 800.
+
+### Authors vs other contributors
+- The `authors` field mixes authors with illustrators, translators and editors
+  (e.g. `J.K. Rowling/Mary GrandPré`, an illustrator).
+- `data/clean/contributors.csv` has one row per listed name, with a `role` column:
+  - The first-listed name is `author`.
+  - Names in the verified co-author sets are `author`.
+  - Everyone else is `unverified` (672 names) and is **not** asserted as `schema:author`.
+- `verified_authors` in `books_clean.csv` is what the conversion will use for `schema:author`.
+- 6 editions have ≥ 2 verified authors and will be the MultiAuthorEdition members. To have more, add
+  verified pairs to `VERIFIED_COAUTHOR_SETS`.
+
+### Coverage for reasoning classes (subset of 800)
+| Class | Count |
+|---|---|
+| ShortEdition (< 200 pages) | 188 |
+| MediumEdition (200–499 pages) | 461 |
+| LongEdition (≥ 500 pages) | 151 |
+| HighlyRatedEdition (rating ≥ 4.0) | 398 |
+| PopularEdition (≥ 1,000 ratings) | 525 |
+| RecommendedEdition (both) | 276 |
+| MultiAuthorEdition | 6 |
+| EnglishEdition | 618 |
+| NonEnglishEdition | 182, across 13 languages |
+
+- Distinct primary authors: 284. Distinct publishers: 300.
+- The pilot (50 rows) was picked to cover every class: 3 multi-author, 13 non-English, 20 long, 7 short,
+  26 recommended, plus Rowling and Tolkien editions.
