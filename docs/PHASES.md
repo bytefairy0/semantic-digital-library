@@ -40,7 +40,7 @@ Goal: `rdf/books.ttl` from a re-runnable script.
 - [x] 3.3 Run on full clean subset → `rdf/books.ttl`, 26,457 triples; `library_with_data.owl` updated
 - [x] 3.4 Write modelling-decisions section (edition vs work, ISBN nodes, RatingSummary, author split)
 - [x] Decided: **keep** the 12 audiobook editions (2–16 "pages"); documented as a known limitation
-- [ ] **(manual)** Protégé screenshots of inferred types on converted editions
+- [x] **(manual)** Protégé screenshots of inferred types on converted editions (`report/figures/protege/phase3_*.png`)
 - [ ] **M3 package ready** (ontology files, test individuals, books.ttl, script, write-up)
 
 ## Phase 4 — Wikidata linking + GraphDB (M4)

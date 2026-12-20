@@ -3,13 +3,14 @@
 Run from the repo root:   .venv/bin/python scripts/check_ontology.py
 
 1. Rule checklist (counts classes/properties/constructs in library.owl).
-2. Consistency + classification of library_with_data.owl: asserted vs inferred classes per test edition,
+2. Consistency + classification of library.owl + test_individuals.owl: asserted vs inferred classes per test edition,
    members of every derived class, inferred ISBN-13 identity (owl:sameAs).
 3. The deliberate inconsistency scenario must be reported INCONSISTENT.
 The printed output is saved to report/phase2_reasoning_output.txt for the report.
 """
 import io
 import sys
+import tempfile
 from contextlib import redirect_stdout
 from pathlib import Path
 
@@ -60,9 +61,17 @@ def short(e):
 
 
 def classify():
-    print("\n=== Reasoning on library_with_data.owl (HermiT) ===")
+    print("\n=== Reasoning on library.owl + test individuals (HermiT) ===")
+    # library_with_data.owl now also holds the 800 converted editions (Phase 3), which takes HermiT
+    # ~30 min; the converted data is checked by scripts/check_rdf.py. Here: T-Box + test individuals.
+    merged = Graph().parse(ONTO / "library.owl", format="xml")
+    tests = Graph().parse(ONTO / "test_individuals.owl", format="xml")
+    tests.remove((URIRef("http://example.org/library/test-individuals"), None, None))
+    merged += tests
+    tmp = Path(tempfile.mkdtemp()) / "library_with_tests.owl"
+    merged.serialize(tmp, format="xml", encoding="utf-8")
     world = World()
-    onto = world.get_ontology(f"file://{ONTO / 'library_with_data.owl'}").load()
+    onto = world.get_ontology(f"file://{tmp}").load()
     lib = world.get_namespace(LIB)
     editions = sorted(lib.BookEdition.instances(), key=lambda i: i.name)
     asserted = {e: {short(c) for c in e.is_a} for e in editions}

@@ -12,7 +12,7 @@
   [PASS] >= 3 object properties with a range        10 have rdfs:range
   [PASS] Datatype properties >= 7                   11 datatype properties
 
-=== Reasoning on library_with_data.owl (HermiT) ===
+=== Reasoning on library.owl + test individuals (HermiT) ===
   Consistent: YES
 
   Edition                     | asserted      | inferred (new)

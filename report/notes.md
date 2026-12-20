@@ -164,6 +164,13 @@ Validation output: `report/phase3_validation_pilot.txt`, `report/phase3_validati
 - **Decision (2026-12-20): keep** the 12 audiobook editions (2–16 "pages"). They are real Goodreads
   records; the reasoner classifies them ShortEdition, which is reported as a known limitation of the
   source page counts.
-- **Screenshots to take:** in Protégé, open `library_with_data.owl`, then show `edition/1` and
-  `edition/12070` with their inferred types. Reasoning over the full file is slow, so the
-  test-individuals file is fine for screenshots.
+- **Protégé screenshots (taken):** HermiT ran on the full `library_with_data.owl`. All four agree with
+  `check_rdf.py`. Protégé shows only the most specific inferred types, e.g. Recommended hides
+  HighlyRated and Popular.
+  - `phase3_hbp_inferred.png`: Half-Blood Prince → English, Long, Recommended.
+  - `phase3_freakonomics_multiauthor.png`: Freakonomics → English, Medium, Multi-author, Popular
+    (not HighlyRated: 3.97 < 4.0).
+  - `phase3_french_nonenglish.png`: La Jeune fille à la perle → Medium, Non-English (not Popular:
+    618 < 1,000).
+  - `phase3_audiobook_short.png`: The Old Man and the Sea (audiobook, 3 "pages") → English, Short.
+    This is the known limitation.
