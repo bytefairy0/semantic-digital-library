@@ -22,14 +22,16 @@ Goal: `data/clean/books_clean.csv` (~500–1,000 rows) + `pilot_50.csv`. → **D
 - [x] 1.5 Duplicates: drop duplicate bookIDs, flag shared ISBN-13s
 - [x] 1.6 Save clean CSV + 50-row pilot; record counts/decisions in `report/notes.md`
 
-## Phase 2 — Ontology in Protégé (M3)
+## Phase 2 — Ontology in Protégé (M3) ✅ — see `docs/phase-2-ontology.md`
 Goal: consistent ontology meeting every brief rule.
-- [ ] 2.1 Generate a starter `library.owl` (21 classes, 10 object props, 11 datatype props, all axioms) — can be scripted, then opened/refined in Protégé
-- [ ] 2.2 Rule checklist: enumeration, cardinality, range, union, intersection, complement, functional, inverse-functional
-- [ ] 2.3 Run HermiT in Protégé → consistent
-- [ ] 2.4 `test_individuals.owl` with ≥10 hand individuals triggering each derived class
-- [ ] 2.5 Reasoner screenshots (inferred classes) + OntoGraf/WebVOWL images
-- [ ] 2.6 `library_with_data.owl`
+- [x] 2.1 Generate a starter `library.owl` (21 classes, 10 object props, 11 datatype props, all axioms) — can be scripted, then opened/refined in Protégé
+- [x] 2.2 Rule checklist: enumeration, cardinality, range, union, intersection, complement, functional, inverse-functional
+- [x] 2.3a HermiT from Python → consistent (`scripts/check_ontology.py`)
+- [x] 2.3b **(manual)** Run HermiT in Protégé → consistent
+- [x] 2.4 `test_individuals.owl` with ≥10 hand individuals triggering each derived class
+- [x] 2.5a Auto diagrams (`scripts/draw_diagrams.py` → `report/figures/1–3`)
+- [x] 2.5b **(manual)** Reasoner screenshots (inferred classes) + OntoGraf/WebVOWL images
+- [x] 2.6 `library_with_data.owl`
 
 ## Phase 3 — CSV → RDF with Python (M3)
 Goal: `rdf/books.ttl` from a re-runnable script.

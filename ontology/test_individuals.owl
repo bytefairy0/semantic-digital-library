@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:lib="http://example.org/library#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:schema="https://schema.org/"
+>
+  <rdf:Description rdf:about="http://example.org/library/test/edition/hp_es/rating">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#RatingSummary"/>
+    <rdfs:label xml:lang="en">Rating summary of Harry Potter Y La Piedra Filosofal (Harry Potter #1)</rdfs:label>
+    <schema:ratingValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.47</schema:ratingValue>
+    <schema:ratingCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">142</schema:ratingCount>
+    <schema:reviewCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</schema:reviewCount>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/isbn13/9780613359603">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Identifier"/>
+    <rdfs:label xml:lang="en">ISBN-13 9780613359603</rdfs:label>
+    <lib:identifierValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9780613359603</lib:identifierValue>
+    <lib:hasScheme rdf:resource="http://example.org/library#ISBN13Scheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/author/j-k-rowling">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Author"/>
+    <rdfs:label xml:lang="en">J.K. Rowling</rdfs:label>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">J.K. Rowling</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/edition/good_omens">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:label xml:lang="en">Good Omens: The Nice and Accurate Prophecies of Agnes Nutter Witch</rdfs:label>
+    <rdfs:comment xml:lang="en">Test purpose: MultiAuthorEdition, RecommendedEdition (rating 4.25, 5,036 ratings)</rdfs:comment>
+    <dcterms:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Good Omens: The Nice and Accurate Prophecies of Agnes Nutter Witch</dcterms:title>
+    <lib:goodreadsId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12070</lib:goodreadsId>
+    <dcterms:source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Goodreads-books (Kaggle, jealousleopard)</dcterms:source>
+    <schema:author rdf:resource="http://example.org/library/test/author/terry-pratchett"/>
+    <schema:author rdf:resource="http://example.org/library/test/author/neil-gaiman"/>
+    <schema:publisher rdf:resource="http://example.org/library/test/publisher/william-morrow-harper"/>
+    <schema:inLanguage rdf:resource="http://example.org/library/language/en"/>
+    <schema:numberOfPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">384</schema:numberOfPages>
+    <schema:datePublished rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2007-08-07T00:00:00</schema:datePublished>
+    <lib:hasRatingSummary rdf:resource="http://example.org/library/test/edition/good_omens/rating"/>
+    <lib:hasISBN13 rdf:resource="http://example.org/library/test/isbn13/9780060853976"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na4c1ca86d0c64d46953b04940ce0d7d6">
+    <rdf:first rdf:resource="http://example.org/library/language/es"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne0a49a4c7b5d4a378deb20ca8744f262">
+    <rdf:first rdf:resource="http://example.org/library/test/author/terry-pratchett"/>
+    <rdf:rest rdf:nodeID="N3730cf8bb5014df1b86cfeb83bb0173f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/edition/christine_fr">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:label xml:lang="en">Christine</rdfs:label>
+    <rdfs:comment xml:lang="en">Test purpose: NonEnglishEdition (French), PopularEdition</rdfs:comment>
+    <dcterms:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Christine</dcterms:title>
+    <lib:goodreadsId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10629</lib:goodreadsId>
+    <dcterms:source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Goodreads-books (Kaggle, jealousleopard)</dcterms:source>
+    <schema:author rdf:resource="http://example.org/library/test/author/stephen-king"/>
+    <schema:publisher rdf:resource="http://example.org/library/test/publisher/lgf"/>
+    <schema:inLanguage rdf:resource="http://example.org/library/language/fr"/>
+    <schema:numberOfPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">411</schema:numberOfPages>
+    <schema:datePublished rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2001-06-13T00:00:00</schema:datePublished>
+    <lib:hasRatingSummary rdf:resource="http://example.org/library/test/edition/christine_fr/rating"/>
+    <lib:hasISBN13 rdf:resource="http://example.org/library/test/isbn13/9782253147695"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/publisher/signet-classics">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Publisher"/>
+    <rdfs:label xml:lang="en">Signet Classics</rdfs:label>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Signet Classics</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/language/es">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Language"/>
+    <rdfs:label xml:lang="en">Spanish</rdfs:label>
+    <lib:languageCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">es</lib:languageCode>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/isbn13/9780670691999">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Identifier"/>
+    <rdfs:label xml:lang="en">ISBN-13 9780670691999</rdfs:label>
+    <lib:identifierValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9780670691999</lib:identifierValue>
+    <lib:hasScheme rdf:resource="http://example.org/library#ISBN13Scheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/language/en">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Language"/>
+    <rdfs:label xml:lang="en">English</rdfs:label>
+    <lib:languageCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">en</lib:languageCode>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/edition/hbp">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:label xml:lang="en">Harry Potter and the Half-Blood Prince (Harry Potter #6)</rdfs:label>
+    <rdfs:comment xml:lang="en">Test purpose: LongEdition, RecommendedEdition</rdfs:comment>
+    <dcterms:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Harry Potter and the Half-Blood Prince (Harry Potter #6)</dcterms:title>
+    <lib:goodreadsId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1</lib:goodreadsId>
+    <dcterms:source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Goodreads-books (Kaggle, jealousleopard)</dcterms:source>
+    <schema:author rdf:resource="http://example.org/library/test/author/j-k-rowling"/>
+    <schema:publisher rdf:resource="http://example.org/library/test/publisher/scholastic"/>
+    <schema:inLanguage rdf:resource="http://example.org/library/language/en"/>
+    <schema:numberOfPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">652</schema:numberOfPages>
+    <schema:datePublished rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2006-09-16T00:00:00</schema:datePublished>
+    <lib:hasRatingSummary rdf:resource="http://example.org/library/test/edition/hbp/rating"/>
+    <lib:hasISBN13 rdf:resource="http://example.org/library/test/isbn13/9780439785969"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/edition/hp_es">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:label xml:lang="en">Harry Potter Y La Piedra Filosofal (Harry Potter #1)</rdfs:label>
+    <rdfs:comment xml:lang="en">Test purpose: NonEnglishEdition (Spanish), HighlyRated but not Popular</rdfs:comment>
+    <dcterms:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Harry Potter Y La Piedra Filosofal (Harry Potter #1)</dcterms:title>
+    <lib:goodreadsId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3357</lib:goodreadsId>
+    <dcterms:source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Goodreads-books (Kaggle, jealousleopard)</dcterms:source>
+    <schema:author rdf:resource="http://example.org/library/test/author/j-k-rowling"/>
+    <schema:publisher rdf:resource="http://example.org/library/test/publisher/turtleback-books"/>
+    <schema:inLanguage rdf:resource="http://example.org/library/language/es"/>
+    <schema:numberOfPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">254</schema:numberOfPages>
+    <schema:datePublished rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2001-03-06T00:00:00</schema:datePublished>
+    <lib:hasRatingSummary rdf:resource="http://example.org/library/test/edition/hp_es/rating"/>
+    <lib:hasISBN13 rdf:resource="http://example.org/library/test/isbn13/9780613359603"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/edition/christine_fr/rating">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#RatingSummary"/>
+    <rdfs:label xml:lang="en">Rating summary of Christine</rdfs:label>
+    <schema:ratingValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.77</schema:ratingValue>
+    <schema:ratingCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">178403</schema:ratingCount>
+    <schema:reviewCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2088</schema:reviewCount>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/edition/alchemist">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:label xml:lang="en">The Alchemist</rdfs:label>
+    <rdfs:comment xml:lang="en">Test purpose: ShortEdition, CompactEdition, EnglishEdition</rdfs:comment>
+    <dcterms:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Alchemist</dcterms:title>
+    <lib:goodreadsId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">864</lib:goodreadsId>
+    <dcterms:source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Goodreads-books (Kaggle, jealousleopard)</dcterms:source>
+    <schema:author rdf:resource="http://example.org/library/test/author/paulo-coelho"/>
+    <schema:publisher rdf:resource="http://example.org/library/test/publisher/harperone"/>
+    <schema:inLanguage rdf:resource="http://example.org/library/language/en"/>
+    <schema:numberOfPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">192</schema:numberOfPages>
+    <schema:datePublished rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2006-05-02T00:00:00</schema:datePublished>
+    <lib:hasRatingSummary rdf:resource="http://example.org/library/test/edition/alchemist/rating"/>
+    <lib:hasISBN13 rdf:resource="http://example.org/library/test/isbn13/9780060887964"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/author/george-orwell">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Author"/>
+    <rdfs:label xml:lang="en">George Orwell</rdfs:label>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">George Orwell</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/edition/dup_5477">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:label xml:lang="en">Nineteen Eighty-Four (hypothetical duplicate catalogue record)</rdfs:label>
+    <rdfs:comment xml:lang="en">Test purpose: HYPOTHETICAL: same ISBN-13 as nineteen84 -&gt; inferred owl:sameAs (inverse-functional)</rdfs:comment>
+    <dcterms:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nineteen Eighty-Four (hypothetical duplicate catalogue record)</dcterms:title>
+    <schema:author rdf:resource="http://example.org/library/test/author/george-orwell"/>
+    <schema:publisher rdf:resource="http://example.org/library/test/publisher/signet-classics"/>
+    <schema:inLanguage rdf:resource="http://example.org/library/language/en"/>
+    <lib:hasISBN13 rdf:resource="http://example.org/library/test/isbn13/9780451516756"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/edition/nineteen84/rating">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#RatingSummary"/>
+    <rdfs:label xml:lang="en">Rating summary of 1984</rdfs:label>
+    <schema:ratingValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.18</schema:ratingValue>
+    <schema:ratingCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1322</schema:ratingCount>
+    <schema:reviewCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">121</schema:reviewCount>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/edition/good_omens/rating">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#RatingSummary"/>
+    <rdfs:label xml:lang="en">Rating summary of Good Omens: The Nice and Accurate Prophecies of Agnes Nutter Witch</rdfs:label>
+    <schema:ratingValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.25</schema:ratingValue>
+    <schema:ratingCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5036</schema:ratingCount>
+    <schema:reviewCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">582</schema:reviewCount>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3e932b956bf245629a47bd67e7362f5a">
+    <rdf:first rdf:resource="http://example.org/library/language/en"/>
+    <rdf:rest rdf:nodeID="Nf3e37dd221184a41b15af47797f5a21d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/isbn13/9780439785969">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Identifier"/>
+    <rdfs:label xml:lang="en">ISBN-13 9780439785969</rdfs:label>
+    <lib:identifierValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9780439785969</lib:identifierValue>
+    <lib:hasScheme rdf:resource="http://example.org/library#ISBN13Scheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/edition/nineteen84">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:label xml:lang="en">1984</rdfs:label>
+    <rdfs:comment xml:lang="en">Test purpose: RecommendedEdition; shares ISBN-13 with dup_5477</rdfs:comment>
+    <dcterms:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1984</dcterms:title>
+    <lib:goodreadsId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5477</lib:goodreadsId>
+    <dcterms:source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Goodreads-books (Kaggle, jealousleopard)</dcterms:source>
+    <schema:author rdf:resource="http://example.org/library/test/author/george-orwell"/>
+    <schema:publisher rdf:resource="http://example.org/library/test/publisher/signet-classics"/>
+    <schema:inLanguage rdf:resource="http://example.org/library/language/en"/>
+    <schema:numberOfPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">268</schema:numberOfPages>
+    <schema:datePublished rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1981-07-01T00:00:00</schema:datePublished>
+    <lib:hasRatingSummary rdf:resource="http://example.org/library/test/edition/nineteen84/rating"/>
+    <lib:hasISBN13 rdf:resource="http://example.org/library/test/isbn13/9780451516756"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N323b3f6aa9e64ae7b8cbdd3d544a5f2a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="N1f8efced95ce4211affda9ec89eff272"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test-individuals">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">Semantic Digital Library - test individuals</rdfs:label>
+    <rdfs:comment xml:lang="en">Hand-made individuals (real Goodreads records + one hypothetical duplicate) used to test every defined class with the reasoner.</rdfs:comment>
+    <owl:imports rdf:resource="http://example.org/library"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/author/peter-straub">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Author"/>
+    <rdfs:label xml:lang="en">Peter Straub</rdfs:label>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Peter Straub</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/isbn13/9780060853976">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Identifier"/>
+    <rdfs:label xml:lang="en">ISBN-13 9780060853976</rdfs:label>
+    <lib:identifierValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9780060853976</lib:identifierValue>
+    <lib:hasScheme rdf:resource="http://example.org/library#ISBN13Scheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/edition/hbp/rating">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#RatingSummary"/>
+    <rdfs:label xml:lang="en">Rating summary of Harry Potter and the Half-Blood Prince (Harry Potter #6)</rdfs:label>
+    <schema:ratingValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.57</schema:ratingValue>
+    <schema:ratingCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2095690</schema:ratingCount>
+    <schema:reviewCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">27591</schema:reviewCount>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/isbn13/9782253147695">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Identifier"/>
+    <rdfs:label xml:lang="en">ISBN-13 9782253147695</rdfs:label>
+    <lib:identifierValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9782253147695</lib:identifierValue>
+    <lib:hasScheme rdf:resource="http://example.org/library#ISBN13Scheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/publisher/scholastic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Publisher"/>
+    <rdfs:label xml:lang="en">Scholastic</rdfs:label>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scholastic</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/edition/talisman">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:label xml:lang="en">The Talisman</rdfs:label>
+    <rdfs:comment xml:lang="en">Test purpose: MultiAuthorEdition, LongEdition</rdfs:comment>
+    <dcterms:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Talisman</dcterms:title>
+    <lib:goodreadsId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">13444</lib:goodreadsId>
+    <dcterms:source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Goodreads-books (Kaggle, jealousleopard)</dcterms:source>
+    <schema:author rdf:resource="http://example.org/library/test/author/stephen-king"/>
+    <schema:author rdf:resource="http://example.org/library/test/author/peter-straub"/>
+    <schema:publisher rdf:resource="http://example.org/library/test/publisher/viking-g-p-putnam-sons"/>
+    <schema:inLanguage rdf:resource="http://example.org/library/language/en"/>
+    <schema:numberOfPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">646</schema:numberOfPages>
+    <schema:datePublished rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">1984-11-08T00:00:00</schema:datePublished>
+    <lib:hasRatingSummary rdf:resource="http://example.org/library/test/edition/talisman/rating"/>
+    <lib:hasISBN13 rdf:resource="http://example.org/library/test/isbn13/9780670691999"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/publisher/harperone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Publisher"/>
+    <rdfs:label xml:lang="en">HarperOne</rdfs:label>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HarperOne</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/isbn13/9780060887964">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Identifier"/>
+    <rdfs:label xml:lang="en">ISBN-13 9780060887964</rdfs:label>
+    <lib:identifierValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9780060887964</lib:identifierValue>
+    <lib:hasScheme rdf:resource="http://example.org/library#ISBN13Scheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/publisher/viking-g-p-putnam-sons">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Publisher"/>
+    <rdfs:label xml:lang="en">Viking; G. P. Putnam &amp; Sons</rdfs:label>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Viking; G. P. Putnam &amp; Sons</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/publisher/william-morrow-harper">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Publisher"/>
+    <rdfs:label xml:lang="en">William Morrow / Harper</rdfs:label>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">William Morrow / Harper</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf448215f97c64fd493b684ad030371ff">
+    <rdf:first rdf:resource="http://example.org/library/test/author/stephen-king"/>
+    <rdf:rest rdf:nodeID="Nc3d97577f764414898b3948c50e6cf91"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/edition/talisman/rating">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#RatingSummary"/>
+    <rdfs:label xml:lang="en">Rating summary of The Talisman</rdfs:label>
+    <schema:ratingValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.13</schema:ratingValue>
+    <schema:ratingCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1259</schema:ratingCount>
+    <schema:reviewCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">131</schema:reviewCount>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/isbn13/9780451516756">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Identifier"/>
+    <rdfs:label xml:lang="en">ISBN-13 9780451516756</rdfs:label>
+    <lib:identifierValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9780451516756</lib:identifierValue>
+    <lib:hasScheme rdf:resource="http://example.org/library#ISBN13Scheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/publisher/lgf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Publisher"/>
+    <rdfs:label xml:lang="en">LGF</rdfs:label>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LGF</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3730cf8bb5014df1b86cfeb83bb0173f">
+    <rdf:first rdf:resource="http://example.org/library/test/author/neil-gaiman"/>
+    <rdf:rest rdf:nodeID="Nf448215f97c64fd493b684ad030371ff"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf3e37dd221184a41b15af47797f5a21d">
+    <rdf:first rdf:resource="http://example.org/library/language/fr"/>
+    <rdf:rest rdf:nodeID="Na4c1ca86d0c64d46953b04940ce0d7d6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neb37863a9424486ab32cecae1c7deb66">
+    <rdf:first rdf:resource="http://example.org/library/test/author/j-k-rowling"/>
+    <rdf:rest rdf:nodeID="Ne0a49a4c7b5d4a378deb20ca8744f262"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc3d97577f764414898b3948c50e6cf91">
+    <rdf:first rdf:resource="http://example.org/library/test/author/peter-straub"/>
+    <rdf:rest rdf:nodeID="N65eecd194c1442f58f63ec10eb6aa18b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/edition/alchemist/rating">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#RatingSummary"/>
+    <rdfs:label xml:lang="en">Rating summary of The Alchemist</rdfs:label>
+    <schema:ratingValue rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.86</schema:ratingValue>
+    <schema:ratingCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">920</schema:ratingCount>
+    <schema:reviewCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">76</schema:reviewCount>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc003c85b753f465393f9ecef5b5c5724">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="N3e932b956bf245629a47bd67e7362f5a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/author/paulo-coelho">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Author"/>
+    <rdfs:label xml:lang="en">Paulo Coelho</rdfs:label>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paulo Coelho</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/publisher/turtleback-books">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Publisher"/>
+    <rdfs:label xml:lang="en">Turtleback Books</rdfs:label>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Turtleback Books</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/language/fr">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Language"/>
+    <rdfs:label xml:lang="en">French</rdfs:label>
+    <lib:languageCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fr</lib:languageCode>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/author/stephen-king">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Author"/>
+    <rdfs:label xml:lang="en">Stephen King</rdfs:label>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stephen King</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/author/terry-pratchett">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Author"/>
+    <rdfs:label xml:lang="en">Terry Pratchett</rdfs:label>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Terry Pratchett</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1f8efced95ce4211affda9ec89eff272">
+    <rdf:first rdf:resource="http://example.org/library/test/author/paulo-coelho"/>
+    <rdf:rest rdf:nodeID="Neb37863a9424486ab32cecae1c7deb66"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/test/author/neil-gaiman">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Author"/>
+    <rdfs:label xml:lang="en">Neil Gaiman</rdfs:label>
+    <schema:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Neil Gaiman</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N65eecd194c1442f58f63ec10eb6aa18b">
+    <rdf:first rdf:resource="http://example.org/library/test/author/george-orwell"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+</rdf:RDF>

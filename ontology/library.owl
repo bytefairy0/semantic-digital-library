@@ -1,0 +1,680 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+>
+  <rdf:Description rdf:about="http://example.org/library#Author">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Author</rdfs:label>
+    <rdfs:comment xml:lang="en">A person verified as an author of at least one edition.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://schema.org/Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N67768001991b41fa9ab37041e0bb27fa">
+    <rdf:first rdf:resource="http://example.org/library#PopularEdition"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#EnglishEdition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/library#BookEdition"/>
+    <owl:equivalentClass rdf:nodeID="N06c8c96f31ed4cadaef732541409947d"/>
+    <rdfs:label xml:lang="en">English edition</rdfs:label>
+    <rdfs:comment xml:lang="en">Primary language is English.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/author">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:range rdf:resource="http://example.org/library#Author"/>
+    <rdfs:label xml:lang="en">author</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N06c8c96f31ed4cadaef732541409947d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Ne3bf39f2bb7240abb33f9d750ddd893e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na773e2fdbd544dc18a3b05fd0d4c6b73">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N7998ff2aceca4b4688aeb5640b66d070"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb083b4143bc04550b49d0df1a5508847">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N528abdae6bfd441698d513327c2ca7ab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#BookEdition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Book edition</rdfs:label>
+    <rdfs:comment xml:lang="en">A catalogue entry for one published edition (not the abstract work).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://schema.org/Book"/>
+    <rdfs:subClassOf rdf:nodeID="N3d4d0c0650a445098e41d78de1ebd10a"/>
+    <rdfs:subClassOf rdf:nodeID="N855949e06d5a441c9c9e24d34f26d8d8"/>
+    <rdfs:subClassOf rdf:nodeID="N963139a39c69417d8ec0923e738c5968"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc1ce63b754614d1c97b4013c0fa720fe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://schema.org/numberOfPages"/>
+    <owl:someValuesFrom rdf:nodeID="N63d11c64e6c14ad780cb899ec22f6bd1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#hasISBN10">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:range rdf:resource="http://example.org/library#ISBN10Identifier"/>
+    <rdfs:label xml:lang="en">has ISBN-10</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#ISBN10Identifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">ISBN-10 identifier</rdfs:label>
+    <rdfs:comment xml:lang="en">An identifier whose scheme is ISBN-10.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/library#Identifier"/>
+    <owl:equivalentClass rdf:nodeID="Nae76571559f34a5a91565d32a8f3fdb1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/language/en">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/library#Language"/>
+    <rdfs:label xml:lang="en">English</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd33183703154481591693381eec0275c">
+    <rdf:first rdf:resource="http://example.org/library#BookEdition"/>
+    <rdf:rest rdf:nodeID="Nc5220a1e15ff44919d90813b63d99428"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb3136bbc803e4a5586e3106c576e0c10">
+    <rdf:first rdf:resource="http://example.org/library#Language"/>
+    <rdf:rest rdf:nodeID="N3b3fbddabe0a4c3caf69f51a89b61801"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N39eaec3054bb419bacd47f5dea979986">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1000</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1cdacad004a740a6b9582490e58ed008">
+    <rdf:first rdf:resource="http://example.org/library#BookEdition"/>
+    <rdf:rest rdf:nodeID="N5a1c417eed1e42e2b67d9fe79017ac34"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#IdentifierScheme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Identifier scheme</rdfs:label>
+    <rdfs:comment xml:lang="en">The closed set of identifier schemes used.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="N347d54e57af74fd09ed81ad62202d1aa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#ISBN13Identifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">ISBN-13 identifier</rdfs:label>
+    <rdfs:comment xml:lang="en">An identifier whose scheme is ISBN-13.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://example.org/library#Identifier"/>
+    <owl:equivalentClass rdf:nodeID="Ndbdadb1281df435f959280f211f3c5f8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#Country">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Country</rdfs:label>
+    <rdfs:comment xml:lang="en">A country (author citizenship, optional enrichment).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N63d11c64e6c14ad780cb899ec22f6bd1">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="N5df00b46cc41444d92437f80edc20731"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4a8b590b454c4d43a8de17f1a1669b55">
+    <rdf:first rdf:nodeID="N8a4df023dec9407aa18b9dd7ba0173ff"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#PopularEdition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/library#BookEdition"/>
+    <owl:equivalentClass rdf:nodeID="Nf93e817778fe40278964ebe9064eb00e"/>
+    <rdfs:label xml:lang="en">Popular edition</rdfs:label>
+    <rdfs:comment xml:lang="en">At least 1,000 ratings.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N77a23f4d36d74f2da454e37cc468db83">
+    <rdf:first rdf:nodeID="Nc1ce63b754614d1c97b4013c0fa720fe"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbcb04610def340b6a9d8d9aa2f0d84d3">
+    <rdf:first rdf:resource="http://example.org/library#ShortEdition"/>
+    <rdf:rest rdf:nodeID="Nda639ac5c4bb43e2bbb8956713373edb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3d895a1351d44763b620eec92a32a4c9">
+    <rdf:first rdf:resource="http://example.org/library#MediumEdition"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neb6783106311404cb6c1ecb667eede15">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nbcb04610def340b6a9d8d9aa2f0d84d3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#authoredEdition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#Author"/>
+    <rdfs:range rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:label xml:lang="en">authored edition</rdfs:label>
+    <owl:inverseOf rdf:resource="https://schema.org/author"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N528abdae6bfd441698d513327c2ca7ab">
+    <rdf:first rdf:resource="http://example.org/library#BookEdition"/>
+    <rdf:rest rdf:nodeID="N87e236e0f00345e0ad30434e9e6590e0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc687e7cc488e49bcacc9bddddfc8ad3e">
+    <rdf:first rdf:resource="http://example.org/library#Publisher"/>
+    <rdf:rest rdf:nodeID="Nb3136bbc803e4a5586e3106c576e0c10"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd60da7d67385455899ae0c14f87c2669">
+    <rdf:first rdf:nodeID="N39eaec3054bb419bacd47f5dea979986"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne20459866ec04d0c97f1574c4d369f87">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N8b0b4957ebf749ec93f837267c2a7105"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#MultiAuthorEdition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/library#BookEdition"/>
+    <owl:equivalentClass rdf:nodeID="Ne20459866ec04d0c97f1574c4d369f87"/>
+    <rdfs:label xml:lang="en">Multi-author edition</rdfs:label>
+    <rdfs:comment xml:lang="en">At least two distinct verified authors.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndf7bfcb21d1b48a9ad9ee699535db687">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="Nd9322d3685f2403289b2f5ac9da8fe36"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/reviewCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#RatingSummary"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="en">number of text reviews</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb5079b496bbe410199c18104c9c2730d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/library#hasScheme"/>
+    <owl:hasValue rdf:resource="http://example.org/library#ISBN13Scheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na488dded39d342a3adae7a2ffded37ae">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:complementOf rdf:resource="http://example.org/library#EnglishEdition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/ratingValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#RatingSummary"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="en">average rating value</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/publisher">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:range rdf:resource="http://example.org/library#Publisher"/>
+    <rdfs:label xml:lang="en">publisher</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2941e1a587234891933b8d707af3f42a">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="N1acddd9388cb42f8ac3dc513e8a60ce6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N93443bd14a64498a9b4681d709950693">
+    <rdf:first rdf:resource="http://example.org/library#LiteraryAward"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N36b5f0b0d05641eab882f06387003621">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Ndbdc758d3b4b460ab5b546eb4b3ecf91"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N07bca8b6de7b4dc7bada071609b8bcf3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/library#hasScheme"/>
+    <owl:hasValue rdf:resource="http://example.org/library#ISBN10Scheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3b3fbddabe0a4c3caf69f51a89b61801">
+    <rdf:first rdf:resource="http://example.org/library#Identifier"/>
+    <rdf:rest rdf:nodeID="N76d7e8b93c1e4e1ba0ea221ea0e834d6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">source (dataset provenance)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N016ba6b2a1174a32a6ca871032601790">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N486f20304d7f4597a97a082d4314b089"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/ratingCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#RatingSummary"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="en">number of ratings</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf93e817778fe40278964ebe9064eb00e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nb45adf53736341c492fc945b883e6bae"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#CompactEdition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/library#BookEdition"/>
+    <owl:equivalentClass rdf:nodeID="N36b5f0b0d05641eab882f06387003621"/>
+    <rdfs:label xml:lang="en">Compact edition</rdfs:label>
+    <rdfs:comment xml:lang="en">Short or medium (union).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2a2ae6fa149f4634a469a2b696b6e550">
+    <rdf:first rdf:nodeID="N07bca8b6de7b4dc7bada071609b8bcf3"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N77292b8468c84207b923c513702a238c">
+    <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">500</xsd:maxExclusive>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nca13ed22499b447b8ca1ecd8aab3dd6b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://schema.org/numberOfPages"/>
+    <owl:someValuesFrom rdf:nodeID="N05cc41d5b67f48469c4132e58d9e607a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc5220a1e15ff44919d90813b63d99428">
+    <rdf:first rdf:nodeID="N1bcd5e71a6424d5c9cb9f1ddcf126dc4"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#RecommendedEdition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/library#BookEdition"/>
+    <owl:equivalentClass rdf:nodeID="N016ba6b2a1174a32a6ca871032601790"/>
+    <rdfs:label xml:lang="en">Recommended edition</rdfs:label>
+    <rdfs:comment xml:lang="en">Highly rated and popular (intersection).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/datePublished">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:label xml:lang="en">date published</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N982bdc6d88f34f109eb1ee83741eb36c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://schema.org/author"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://example.org/library#Author"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5df00b46cc41444d92437f80edc20731">
+    <rdf:first rdf:nodeID="Ne0e5bc8d06fb49828a9474eb01c0b4f0"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9f0ac287983f42c0858e55c2f820c0ed">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <owl:withRestrictions rdf:nodeID="Na41820c3cb9944a6ac2a10f7504ad27d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#hasCitizenship">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#Author"/>
+    <rdfs:range rdf:resource="http://example.org/library#Country"/>
+    <rdfs:label xml:lang="en">has citizenship</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N347d54e57af74fd09ed81ad62202d1aa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="N2ff4057fa26c4c6caff9657f3a28348e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#MediumEdition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/library#BookEdition"/>
+    <owl:equivalentClass rdf:nodeID="Nfc4f4af349bb410fb54a51da5600502e"/>
+    <rdfs:label xml:lang="en">Medium edition</rdfs:label>
+    <rdfs:comment xml:lang="en">200 to 499 pages.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndbdadb1281df435f959280f211f3c5f8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N674987feff1d4b60987144cc6fd87f5b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/numberOfPages">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="en">number of pages</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#Publisher">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Publisher</rdfs:label>
+    <rdfs:comment xml:lang="en">An organisation that published an edition.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://schema.org/Organization"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#ISBN13Scheme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">ISBN-13 scheme</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd4f58263a4d446409b4a3089aa922a4b">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="Nd60da7d67385455899ae0c14f87c2669"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7970ab92203e4a00bf89c777225814a2">
+    <rdf:first rdf:nodeID="N42c5a6b4709f4492a499402b4fed367e"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N05cc41d5b67f48469c4132e58d9e607a">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="N2a2439df14a04e36a1a9c567552ac7d1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#ShortEdition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/library#BookEdition"/>
+    <owl:equivalentClass rdf:nodeID="N4e0590d1511344139a4bbde385cce6ac"/>
+    <rdfs:label xml:lang="en">Short edition</rdfs:label>
+    <rdfs:comment xml:lang="en">Fewer than 200 pages.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#hasRatingSummary">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:range rdf:resource="http://example.org/library#RatingSummary"/>
+    <rdfs:label xml:lang="en">has rating summary</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#goodreadsId">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Goodreads book ID</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd49955eb5ec2443e99b970cfe0cfd3d6">
+    <rdf:first rdf:resource="http://example.org/library#BookEdition"/>
+    <rdf:rest rdf:nodeID="N7970ab92203e4a00bf89c777225814a2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#hasISBN13">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:range rdf:resource="http://example.org/library#ISBN13Identifier"/>
+    <rdfs:label xml:lang="en">has ISBN-13</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#LongEdition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/library#BookEdition"/>
+    <owl:equivalentClass rdf:nodeID="Na29ac13083a8435fb39e3a14697f7a56"/>
+    <rdfs:label xml:lang="en">Long edition</rdfs:label>
+    <rdfs:comment xml:lang="en">500 pages or more.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc98d3eb909004ed781cf47b00e14b106">
+    <rdf:first rdf:resource="http://example.org/library#ISBN13Scheme"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf370ac559a614b3b9604956cda2460d3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://schema.org/ratingCount"/>
+    <owl:someValuesFrom rdf:nodeID="Nd4f58263a4d446409b4a3089aa922a4b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne3bf39f2bb7240abb33f9d750ddd893e">
+    <rdf:first rdf:resource="http://example.org/library#BookEdition"/>
+    <rdf:rest rdf:nodeID="N3344a656e29f4b9a8e12dde1f1afe163"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb45adf53736341c492fc945b883e6bae">
+    <rdf:first rdf:resource="http://example.org/library#BookEdition"/>
+    <rdf:rest rdf:nodeID="N4a8b590b454c4d43a8de17f1a1669b55"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na41820c3cb9944a6ac2a10f7504ad27d">
+    <rdf:first rdf:nodeID="Ncd591ec6ae0b48c5b84ab88578247ad1"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#RatingSummary">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Rating summary</rdfs:label>
+    <rdfs:comment xml:lang="en">Aggregate Goodreads reader ratings for one edition.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncdf4bad66a4e4022874febc2016cf098">
+    <rdf:first rdf:resource="http://example.org/library#ISBN13Scheme"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N76d7e8b93c1e4e1ba0ea221ea0e834d6">
+    <rdf:first rdf:resource="http://example.org/library#IdentifierScheme"/>
+    <rdf:rest rdf:nodeID="N367daca8c64a41aaa98069541eb4aace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#receivedAward">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#Author"/>
+    <rdfs:range rdf:resource="http://example.org/library#LiteraryAward"/>
+    <rdfs:label xml:lang="en">received award</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2ff4057fa26c4c6caff9657f3a28348e">
+    <rdf:first rdf:resource="http://example.org/library#ISBN10Scheme"/>
+    <rdf:rest rdf:nodeID="Ncdf4bad66a4e4022874febc2016cf098"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N94143c2b87a04ff09bb3adb8c6a9b541">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://schema.org/inLanguage"/>
+    <owl:hasValue rdf:resource="http://example.org/library/language/en"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na29ac13083a8435fb39e3a14697f7a56">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N1cdacad004a740a6b9582490e58ed008"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N87e236e0f00345e0ad30434e9e6590e0">
+    <rdf:first rdf:nodeID="Na488dded39d342a3adae7a2ffded37ae"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#languageCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#Language"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">language code</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#hasScheme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#Identifier"/>
+    <rdfs:range rdf:resource="http://example.org/library#IdentifierScheme"/>
+    <rdfs:label xml:lang="en">has scheme</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1acddd9388cb42f8ac3dc513e8a60ce6">
+    <rdf:first rdf:nodeID="N645756793a5c449ca80df9395e91546c"/>
+    <rdf:rest rdf:nodeID="Na76c118855c14e149c176dbea0b190ac"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1bcd5e71a6424d5c9cb9f1ddcf126dc4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/library#hasRatingSummary"/>
+    <owl:someValuesFrom rdf:nodeID="Ncfcc17625a514f51876a056139b68079"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#NonEnglishEdition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/library#BookEdition"/>
+    <owl:equivalentClass rdf:nodeID="Nb083b4143bc04550b49d0df1a5508847"/>
+    <rdfs:label xml:lang="en">Non-English edition</rdfs:label>
+    <rdfs:comment xml:lang="en">A book edition that is not English (complement).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2a2439df14a04e36a1a9c567552ac7d1">
+    <rdf:first rdf:nodeID="N1eab56df9901462e8f5723e2cde38efd"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/inLanguage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:range rdf:resource="http://example.org/library#Language"/>
+    <rdfs:label xml:lang="en">in language</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8b0b4957ebf749ec93f837267c2a7105">
+    <rdf:first rdf:resource="http://example.org/library#BookEdition"/>
+    <rdf:rest rdf:nodeID="Nab30d21e7b2145d382113c48771cb37e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#Language">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Language</rdfs:label>
+    <rdfs:comment xml:lang="en">The primary language of an edition.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://schema.org/Language"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N42c5a6b4709f4492a499402b4fed367e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://schema.org/numberOfPages"/>
+    <owl:someValuesFrom rdf:nodeID="N2941e1a587234891933b8d707af3f42a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfc4f4af349bb410fb54a51da5600502e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nd49955eb5ec2443e99b970cfe0cfd3d6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncfcc17625a514f51876a056139b68079">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://schema.org/ratingValue"/>
+    <owl:someValuesFrom rdf:nodeID="N9f0ac287983f42c0858e55c2f820c0ed"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4e0590d1511344139a4bbde385cce6ac">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nb1cc2a74f5d84a50a78d24a0cc2d1593"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#HighlyRatedEdition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/library#BookEdition"/>
+    <owl:equivalentClass rdf:nodeID="Nb54395b05daa4f489a610b3bb139e756"/>
+    <rdfs:label xml:lang="en">Highly rated edition</rdfs:label>
+    <rdfs:comment xml:lang="en">Average rating of at least 4.0.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na76c118855c14e149c176dbea0b190ac">
+    <rdf:first rdf:nodeID="N77292b8468c84207b923c513702a238c"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nab30d21e7b2145d382113c48771cb37e">
+    <rdf:first rdf:nodeID="N982bdc6d88f34f109eb1ee83741eb36c"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8a4df023dec9407aa18b9dd7ba0173ff">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/library#hasRatingSummary"/>
+    <owl:someValuesFrom rdf:nodeID="Nf370ac559a614b3b9604956cda2460d3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3d4d0c0650a445098e41d78de1ebd10a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://schema.org/author"/>
+    <owl:allValuesFrom rdf:resource="http://example.org/library#Author"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#LiteraryAward">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Literary award</rdfs:label>
+    <rdfs:comment xml:lang="en">A literary award (optional enrichment).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9a5237b3046741559d5a9bcf7024d84c">
+    <rdf:first rdf:resource="http://example.org/library#LongEdition"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#Identifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Identifier</rdfs:label>
+    <rdfs:comment xml:lang="en">An identifier node (value + scheme), e.g. an ISBN.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb54395b05daa4f489a610b3bb139e756">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nd33183703154481591693381eec0275c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3344a656e29f4b9a8e12dde1f1afe163">
+    <rdf:first rdf:nodeID="N94143c2b87a04ff09bb3adb8c6a9b541"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndbdc758d3b4b460ab5b546eb4b3ecf91">
+    <rdf:first rdf:resource="http://example.org/library#ShortEdition"/>
+    <rdf:rest rdf:nodeID="N3d895a1351d44763b620eec92a32a4c9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N855949e06d5a441c9c9e24d34f26d8d8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://schema.org/publisher"/>
+    <owl:allValuesFrom rdf:resource="http://example.org/library#Publisher"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1260d5dbc07d4d7788b64d303ffe363a">
+    <rdf:first rdf:resource="http://example.org/library#Country"/>
+    <rdf:rest rdf:nodeID="N93443bd14a64498a9b4681d709950693"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5a1c417eed1e42e2b67d9fe79017ac34">
+    <rdf:first rdf:nodeID="Nca13ed22499b447b8ca1ecd8aab3dd6b"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/Language">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionInfo>0.1 (Phase 2)</owl:versionInfo>
+    <rdfs:label xml:lang="en">Semantic Digital Library ontology</rdfs:label>
+    <rdfs:comment xml:lang="en">Book editions, authors, publishers, languages and ISBNs from the Goodreads-books dataset. AI311 KRR project, Fall 2026 - Rabia Yasin, Qurat Ulain Ahmed.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nda639ac5c4bb43e2bbb8956713373edb">
+    <rdf:first rdf:resource="http://example.org/library#MediumEdition"/>
+    <rdf:rest rdf:nodeID="N9a5237b3046741559d5a9bcf7024d84c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nca9495242cb140afb0c7f29ca2eef7e5">
+    <rdf:first rdf:resource="http://example.org/library#Author"/>
+    <rdf:rest rdf:nodeID="Nc687e7cc488e49bcacc9bddddfc8ad3e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#BookEdition"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">title</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#identifierValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/library#Identifier"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">identifier value</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#ISBN10Scheme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdfs:label xml:lang="en">ISBN-10 scheme</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7998ff2aceca4b4688aeb5640b66d070">
+    <rdf:first rdf:resource="http://example.org/library#BookEdition"/>
+    <rdf:rest rdf:nodeID="Nca9495242cb140afb0c7f29ca2eef7e5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N645756793a5c449ca80df9395e91546c">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/name">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">name</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb1cc2a74f5d84a50a78d24a0cc2d1593">
+    <rdf:first rdf:resource="http://example.org/library#BookEdition"/>
+    <rdf:rest rdf:nodeID="N77a23f4d36d74f2da454e37cc468db83"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/Person">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd9322d3685f2403289b2f5ac9da8fe36">
+    <rdf:first rdf:resource="http://example.org/library#ISBN10Scheme"/>
+    <rdf:rest rdf:nodeID="Nc98d3eb909004ed781cf47b00e14b106"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N367daca8c64a41aaa98069541eb4aace">
+    <rdf:first rdf:resource="http://example.org/library#RatingSummary"/>
+    <rdf:rest rdf:nodeID="N1260d5dbc07d4d7788b64d303ffe363a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N674987feff1d4b60987144cc6fd87f5b">
+    <rdf:first rdf:resource="http://example.org/library#Identifier"/>
+    <rdf:rest rdf:nodeID="Na127e14451eb445081d5b098d1fb7194"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N963139a39c69417d8ec0923e738c5968">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://schema.org/inLanguage"/>
+    <owl:allValuesFrom rdf:resource="http://example.org/library#Language"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne0e5bc8d06fb49828a9474eb01c0b4f0">
+    <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</xsd:maxExclusive>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na127e14451eb445081d5b098d1fb7194">
+    <rdf:first rdf:nodeID="Nb5079b496bbe410199c18104c9c2730d"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1eab56df9901462e8f5723e2cde38efd">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">500</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncd591ec6ae0b48c5b84ab88578247ad1">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.0</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/Book">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N486f20304d7f4597a97a082d4314b089">
+    <rdf:first rdf:resource="http://example.org/library#HighlyRatedEdition"/>
+    <rdf:rest rdf:nodeID="N67768001991b41fa9ab37041e0bb27fa"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nae76571559f34a5a91565d32a8f3fdb1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N4b8c8e5c022749b49ac842de2746d396"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://schema.org/Organization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4b8c8e5c022749b49ac842de2746d396">
+    <rdf:first rdf:resource="http://example.org/library#Identifier"/>
+    <rdf:rest rdf:nodeID="N2a2ae6fa149f4634a469a2b696b6e550"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,32 @@
+digraph G {
+  graph [fontname="Helvetica", fontsize=11, rankdir=BT, nodesep=0.35, ranksep=0.9, pad=0.3, labelloc=t, fontsize=16];
+  node  [fontname="Helvetica", fontsize=10, shape=plain];
+  edge  [fontname="Helvetica", fontsize=9, color="#374151"];
+  label="Derived subclasses of lib:BookEdition (≡ equivalent-class definitions)";
+  BookEdition [label=<<table border="1" cellborder="0" cellpadding="6" bgcolor="#dbeafe"><tr><td><b>lib:BookEdition</b></td></tr><tr><td><font point-size="9">⊑ author only Author ⊓ publisher only Publisher ⊓ inLanguage only Language</font></td></tr></table>>];
+  ShortEdition [label=<<table border="1" cellborder="0" cellpadding="4" bgcolor="#dbeafe"><tr><td><b>lib:ShortEdition</b></td></tr><tr><td><font point-size="9">≡ BookEdition ⊓<br/>∃ numberOfPages.integer[&lt; 200]</font></td></tr></table>>];
+  MediumEdition [label=<<table border="1" cellborder="0" cellpadding="4" bgcolor="#dbeafe"><tr><td><b>lib:MediumEdition</b></td></tr><tr><td><font point-size="9">≡ BookEdition ⊓<br/>∃ numberOfPages.integer[≥ 200, &lt; 500]</font></td></tr></table>>];
+  LongEdition [label=<<table border="1" cellborder="0" cellpadding="4" bgcolor="#dbeafe"><tr><td><b>lib:LongEdition</b></td></tr><tr><td><font point-size="9">≡ BookEdition ⊓<br/>∃ numberOfPages.integer[≥ 500]</font></td></tr></table>>];
+  CompactEdition [label=<<table border="1" cellborder="0" cellpadding="4" bgcolor="#dbeafe"><tr><td><b>lib:CompactEdition</b></td></tr><tr><td><font point-size="9">≡ ShortEdition ⊔ MediumEdition   (union)</font></td></tr></table>>];
+  HighlyRatedEdition [label=<<table border="1" cellborder="0" cellpadding="4" bgcolor="#dbeafe"><tr><td><b>lib:HighlyRatedEdition</b></td></tr><tr><td><font point-size="9">≡ BookEdition ⊓<br/>∃ hasRatingSummary.(∃ ratingValue.decimal[≥ 4.0])</font></td></tr></table>>];
+  PopularEdition [label=<<table border="1" cellborder="0" cellpadding="4" bgcolor="#dbeafe"><tr><td><b>lib:PopularEdition</b></td></tr><tr><td><font point-size="9">≡ BookEdition ⊓<br/>∃ hasRatingSummary.(∃ ratingCount.integer[≥ 1000])</font></td></tr></table>>];
+  RecommendedEdition [label=<<table border="1" cellborder="0" cellpadding="4" bgcolor="#dbeafe"><tr><td><b>lib:RecommendedEdition</b></td></tr><tr><td><font point-size="9">≡ HighlyRatedEdition ⊓<br/>PopularEdition   (intersection)</font></td></tr></table>>];
+  MultiAuthorEdition [label=<<table border="1" cellborder="0" cellpadding="4" bgcolor="#dbeafe"><tr><td><b>lib:MultiAuthorEdition</b></td></tr><tr><td><font point-size="9">≡ BookEdition ⊓<br/>≥ 2 author.Author   (cardinality)</font></td></tr></table>>];
+  EnglishEdition [label=<<table border="1" cellborder="0" cellpadding="4" bgcolor="#dbeafe"><tr><td><b>lib:EnglishEdition</b></td></tr><tr><td><font point-size="9">≡ BookEdition ⊓<br/>∃ inLanguage.{language/en}   (value)</font></td></tr></table>>];
+  NonEnglishEdition [label=<<table border="1" cellborder="0" cellpadding="4" bgcolor="#dbeafe"><tr><td><b>lib:NonEnglishEdition</b></td></tr><tr><td><font point-size="9">≡ BookEdition ⊓<br/>¬EnglishEdition   (complement)</font></td></tr></table>>];
+  CompactEdition -> BookEdition [arrowhead=empty, style=dashed];
+  HighlyRatedEdition -> BookEdition [arrowhead=empty, style=dashed];
+  PopularEdition -> BookEdition [arrowhead=empty, style=dashed];
+  LongEdition -> BookEdition [arrowhead=empty, style=dashed];
+  MultiAuthorEdition -> BookEdition [arrowhead=empty, style=dashed];
+  EnglishEdition -> BookEdition [arrowhead=empty, style=dashed];
+  NonEnglishEdition -> BookEdition [arrowhead=empty, style=dashed];
+  ShortEdition -> CompactEdition [arrowhead=empty, style=dashed];
+  MediumEdition -> CompactEdition [arrowhead=empty, style=dashed];
+  RecommendedEdition -> HighlyRatedEdition [arrowhead=empty, style=dashed];
+  RecommendedEdition -> PopularEdition [arrowhead=empty, style=dashed];
+  EnglishEdition -> NonEnglishEdition [dir=none, style=dotted, color="#b91c1c", fontcolor="#b91c1c", label="complement", constraint=false];
+  {rank=same; CompactEdition; LongEdition; HighlyRatedEdition; PopularEdition; MultiAuthorEdition; EnglishEdition; NonEnglishEdition;}
+  {rank=same; ShortEdition; MediumEdition; RecommendedEdition; disj;}
+  disj [shape=note, fontsize=9, label="Short, Medium, Long are pairwise disjoint.\nDashed arrow = subClassOf (inferred by the reasoner from the ≡ definitions)."];
+}

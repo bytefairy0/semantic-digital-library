@@ -81,3 +81,46 @@ Kaggle lists the license as **CC0-1.0**, which settles the license question left
 - Distinct primary authors: 284. Distinct publishers: 300.
 - The pilot (50 rows) was picked to cover every class: 3 multi-author, 13 non-English, 20 long, 7 short,
   26 recommended, plus Rowling and Tolkien editions.
+
+---
+
+## Phase 2 — Ontology (2026-12-19)
+
+Scripts: `scripts/build_ontology.py` (generates the OWL files), `scripts/check_ontology.py` (runs the
+rule checklist and HermiT). Full output: `report/phase2_reasoning_output.txt`.
+Explainer: `docs/phase-2-ontology.md`.
+
+- **library.owl:** 396 triples; 21 local classes, 10 object properties, 11 datatype properties.
+  All 12 checklist rules PASS.
+- **test_individuals.owl:** 39 named individuals (8 editions, 7 authors, 7 publishers, 3 languages,
+  7 ISBN-13 nodes, 7 rating summaries). Seven editions are real Goodreads records; `dup_5477` is a
+  hypothetical duplicate, labelled as such.
+- **HermiT from Python:** consistent. Each edition was asserted only as `BookEdition`; the reasoner
+  classified each into 3–7 derived classes. All 10 derived classes have ≥ 1 member.
+- **Identity:** `dup_5477` was inferred to be the same edition as `nineteen84`, through the
+  inverse-functional `hasISBN13`.
+- **Inconsistency scenario:** two different ISBN-13s on one edition → INCONSISTENT (functional
+  `hasISBN13`).
+- **Decision:** `schema:datePublished` uses `xsd:dateTime`, because HermiT rejects `xsd:date`, which
+  is not in the OWL 2 datatype map.
+- **Screenshots still to take in Protégé:**
+  - inferred types of `good_omens`, `hbp` and `christine_fr`;
+  - "same individual" on `dup_5477`;
+  - the inconsistent scenario;
+  - OntoGraf and WebVOWL diagrams of `library.owl`.
+- **Data finding for Phase 3:** some audiobook editions have tiny page counts, e.g. *The Old Man and
+  the Sea*, Simon & Schuster Audio, 3 "pages". They would be classified as ShortEdition. Decide
+  whether to exclude audio publishers in `01_clean.py`.
+- **Diagrams** (`scripts/draw_diagrams.py` → `report/figures/`):
+  - `1_tbox_conceptual_model`: the conceptual model;
+  - `2_derived_classes`: the class definitions tree;
+  - `3_abox_example`: Good Omens, asserted triples plus inferred classes.
+  - Still to make by hand: WebVOWL and OntoGraf exports.
+- **Protégé screenshots** are in `report/figures/protege/`:
+  - metrics (×2) and the inferred hierarchy;
+  - inferred types of good_omens, christine_fr and hbp;
+  - the MultiAuthor explanation;
+  - sameAs on dup_5477;
+  - DL query for RecommendedEdition;
+  - the inconsistency dialog;
+  - the OntoGraf export.

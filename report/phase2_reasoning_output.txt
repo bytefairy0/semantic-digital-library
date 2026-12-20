@@ -1,0 +1,46 @@
+=== Rule checklist (course brief) ===
+  [PASS] Classes >= 20                              21 local classes
+  [PASS] Enumeration class (owl:oneOf)              IdentifierScheme ≡ {ISBN10Scheme, ISBN13Scheme}
+  [PASS] Cardinality restriction                    MultiAuthorEdition: author min 2 Author
+  [PASS] Range restriction (owl:allValuesFrom)      BookEdition ⊑ author only Author, publisher only Publisher, inLanguage only Language
+  [PASS] Union class                                CompactEdition ≡ ShortEdition ⊔ MediumEdition
+  [PASS] Intersection class                         RecommendedEdition ≡ HighlyRated ⊓ Popular
+  [PASS] Complement class                           NonEnglishEdition ≡ BookEdition ⊓ ¬EnglishEdition
+  [PASS] Object properties >= 7                     10 object properties
+  [PASS] Functional object property                 lib:hasISBN13, lib:hasRatingSummary, lib:hasScheme, schema:inLanguage
+  [PASS] Inverse-functional object property         lib:hasISBN13, lib:hasRatingSummary
+  [PASS] >= 3 object properties with a range        10 have rdfs:range
+  [PASS] Datatype properties >= 7                   11 datatype properties
+
+=== Reasoning on library_with_data.owl (HermiT) ===
+  Consistent: YES
+
+  Edition                     | asserted      | inferred (new)
+  alchemist                   | BookEdition   | CompactEdition, EnglishEdition, ShortEdition
+  christine_fr                | BookEdition   | CompactEdition, MediumEdition, NonEnglishEdition, PopularEdition
+  dup_5477                    | BookEdition   | CompactEdition, EnglishEdition, HighlyRatedEdition, MediumEdition, PopularEdition, RecommendedEdition
+  good_omens                  | BookEdition   | CompactEdition, EnglishEdition, HighlyRatedEdition, MediumEdition, MultiAuthorEdition, PopularEdition, RecommendedEdition
+  hbp                         | BookEdition   | EnglishEdition, HighlyRatedEdition, LongEdition, PopularEdition, RecommendedEdition
+  hp_es                       | BookEdition   | CompactEdition, HighlyRatedEdition, MediumEdition, NonEnglishEdition
+  nineteen84                  | BookEdition   | CompactEdition, EnglishEdition, HighlyRatedEdition, MediumEdition, PopularEdition, RecommendedEdition
+  talisman                    | BookEdition   | EnglishEdition, HighlyRatedEdition, LongEdition, MultiAuthorEdition, PopularEdition, RecommendedEdition
+
+  Members of each derived class:
+    ShortEdition         1: alchemist
+    MediumEdition        5: christine_fr, dup_5477, good_omens, hp_es, nineteen84
+    LongEdition          2: hbp, talisman
+    CompactEdition       6: alchemist, christine_fr, dup_5477, good_omens, hp_es, nineteen84
+    HighlyRatedEdition   6: dup_5477, good_omens, hbp, hp_es, nineteen84, talisman
+    PopularEdition       6: christine_fr, dup_5477, good_omens, hbp, nineteen84, talisman
+    RecommendedEdition   5: dup_5477, good_omens, hbp, nineteen84, talisman
+    MultiAuthorEdition   2: good_omens, talisman
+    EnglishEdition       6: alchemist, dup_5477, good_omens, hbp, nineteen84, talisman
+    NonEnglishEdition    2: christine_fr, hp_es
+
+  Identifier nodes inferred as ISBN13Identifier (via hasScheme value): 7/7
+
+  Identity inferred from inverse-functional hasISBN13 (editions sharing one ISBN-13 node):
+    dup_5477 = nineteen84  (shared ISBN-13 9780451516756; dup_5477 had no rating summary, reasoner now gives it edition/nineteen84/rating)
+
+=== Scenario: one edition with two different ISBN-13s (hasISBN13 is functional) ===
+  Result: INCONSISTENT (expected) - the reasoner rejects the deliberate error
