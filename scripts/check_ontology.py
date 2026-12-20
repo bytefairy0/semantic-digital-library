@@ -130,5 +130,5 @@ if __name__ == "__main__":
         classify()
         ok = inconsistent_scenario() and ok
     Path("report").mkdir(exist_ok=True)
-    Path("report/phase2_reasoning_output.txt").write_text(buf.getvalue())
+    Path("report/phase2_reasoning_output.txt").write_text(buf.getvalue(), encoding="utf-8")
     sys.exit(0 if ok else 1)

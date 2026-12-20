@@ -33,12 +33,14 @@ Goal: consistent ontology meeting every brief rule.
 - [x] 2.5b **(manual)** Reasoner screenshots (inferred classes) + OntoGraf/WebVOWL images
 - [x] 2.6 `library_with_data.owl`
 
-## Phase 3 — CSV → RDF with Python (M3)
+## Phase 3 — CSV → RDF with Python (M3) — see `docs/phase-3-rdf-conversion.md`
 Goal: `rdf/books.ttl` from a re-runnable script.
-- [ ] 3.1 `02_convert_to_rdf.py` on the 50-row pilot
-- [ ] 3.2 Validate: triple/edition/author counts, spot-check 5 books, reasoner stays consistent
-- [ ] 3.3 Run on full clean subset
-- [ ] 3.4 Write modelling-decisions section (edition vs work, ISBN nodes, RatingSummary, author split)
+- [x] 3.1 `02_convert_to_rdf.py` on the 50-row pilot → 1,848 triples
+- [x] 3.2 Validate (`scripts/check_rdf.py`): counts, IRIs, 0 round-trip mismatches, 5 spot-checks, HermiT consistent + derived classes match CSV
+- [x] 3.3 Run on full clean subset → `rdf/books.ttl`, 26,457 triples; `library_with_data.owl` updated
+- [x] 3.4 Write modelling-decisions section (edition vs work, ISBN nodes, RatingSummary, author split)
+- [x] Decided: **keep** the 12 audiobook editions (2–16 "pages"); documented as a known limitation
+- [ ] **(manual)** Protégé screenshots of inferred types on converted editions
 - [ ] **M3 package ready** (ontology files, test individuals, books.ttl, script, write-up)
 
 ## Phase 4 — Wikidata linking + GraphDB (M4)

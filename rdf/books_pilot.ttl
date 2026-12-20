@@ -1,0 +1,2130 @@
+@prefix author: <http://example.org/library/author/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix edition: <http://example.org/library/edition/> .
+@prefix isbn10: <http://example.org/library/isbn10/> .
+@prefix isbn13: <http://example.org/library/isbn13/> .
+@prefix language: <http://example.org/library/language/> .
+@prefix lib: <http://example.org/library#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix publisher: <http://example.org/library/publisher/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/library/data> a owl:Ontology ;
+    rdfs:label "Semantic Digital Library - converted Goodreads editions"@en ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string .
+
+edition:1 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Harry Potter and the Half-Blood Prince (Harry Potter #6)" ;
+    lib:goodreadsId "1"^^xsd:string ;
+    lib:hasISBN10 isbn10:0439785960 ;
+    lib:hasISBN13 isbn13:9780439785969 ;
+    lib:hasRatingSummary <http://example.org/library/edition/1/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Harry Potter and the Half-Blood Prince (Harry Potter #6)"^^xsd:string ;
+    schema:author author:j-k-rowling ;
+    schema:datePublished "2006-09-16T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 652 ;
+    schema:publisher publisher:scholastic .
+
+edition:10 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Harry Potter Collection (Harry Potter #1-6)" ;
+    lib:goodreadsId "10"^^xsd:string ;
+    lib:hasISBN10 isbn10:0439827604 ;
+    lib:hasISBN13 isbn13:9780439827607 ;
+    lib:hasRatingSummary <http://example.org/library/edition/10/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Harry Potter Collection (Harry Potter #1-6)"^^xsd:string ;
+    schema:author author:j-k-rowling ;
+    schema:datePublished "2005-09-12T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 3342 ;
+    schema:publisher publisher:scholastic .
+
+edition:10055 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "And I Don't Want to Live This Life: A Mother's Story of Her Daughter's Murder" ;
+    lib:goodreadsId "10055"^^xsd:string ;
+    lib:hasISBN10 isbn10:0449911411 ;
+    lib:hasISBN13 isbn13:9780449911419 ;
+    lib:hasRatingSummary <http://example.org/library/edition/10055/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "And I Don't Want to Live This Life: A Mother's Story of Her Daughter's Murder"^^xsd:string ;
+    schema:author author:deborah-spungen ;
+    schema:datePublished "1996-09-29T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 408 ;
+    schema:publisher publisher:ballantine-books .
+
+edition:10607 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Black House (The Talisman #2)" ;
+    lib:goodreadsId "10607"^^xsd:string ;
+    lib:hasISBN10 isbn10:034547063X ;
+    lib:hasISBN13 isbn13:9780345470638 ;
+    lib:hasRatingSummary <http://example.org/library/edition/10607/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Black House (The Talisman #2)"^^xsd:string ;
+    schema:author author:peter-straub,
+        author:stephen-king ;
+    schema:datePublished "2003-09-30T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 688 ;
+    schema:publisher publisher:ballantine-books .
+
+edition:1202 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Freakonomics: A Rogue Economist Explores the Hidden Side of Everything" ;
+    lib:goodreadsId "1202"^^xsd:string ;
+    lib:hasISBN10 isbn10:0061234001 ;
+    lib:hasISBN13 isbn13:9780061234002 ;
+    lib:hasRatingSummary <http://example.org/library/edition/1202/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Freakonomics: A Rogue Economist Explores the Hidden Side of Everything"^^xsd:string ;
+    schema:author author:stephen-j-dubner,
+        author:steven-d-levitt ;
+    schema:datePublished "2006-10-17T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 320 ;
+    schema:publisher publisher:william-morrow .
+
+edition:1204 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Freakonomics: Un economista políticamente incorrecto explora el lado oculto de lo que nos afecta" ;
+    lib:goodreadsId "1204"^^xsd:string ;
+    lib:hasISBN10 isbn10:8466625127 ;
+    lib:hasISBN13 isbn13:9788466625128 ;
+    lib:hasRatingSummary <http://example.org/library/edition/1204/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Freakonomics: Un economista políticamente incorrecto explora el lado oculto de lo que nos afecta"^^xsd:string ;
+    schema:author author:stephen-j-dubner,
+        author:steven-d-levitt ;
+    schema:datePublished "2006-08-01T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:es ;
+    schema:numberOfPages 250 ;
+    schema:publisher publisher:ediciones-b .
+
+edition:12048 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "The Sheltering Sky / Let It Come Down / The Spider's House" ;
+    lib:goodreadsId "12048"^^xsd:string ;
+    lib:hasISBN10 isbn10:1931082197 ;
+    lib:hasISBN13 isbn13:9781931082198 ;
+    lib:hasRatingSummary <http://example.org/library/edition/12048/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "The Sheltering Sky / Let It Come Down / The Spider's House"^^xsd:string ;
+    schema:author author:paul-bowles ;
+    schema:datePublished "2002-08-26T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 940 ;
+    schema:publisher publisher:library-of-america .
+
+edition:12854 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "The Idiot" ;
+    lib:goodreadsId "12854"^^xsd:string ;
+    lib:hasISBN10 isbn10:0375702245 ;
+    lib:hasISBN13 isbn13:9780375702242 ;
+    lib:hasRatingSummary <http://example.org/library/edition/12854/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "The Idiot"^^xsd:string ;
+    schema:author author:fyodor-dostoyevsky ;
+    schema:datePublished "2003-07-08T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 633 ;
+    schema:publisher publisher:vintage-classics .
+
+edition:13006 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Julius Caesar" ;
+    lib:goodreadsId "13006"^^xsd:string ;
+    lib:hasISBN10 isbn10:0198320272 ;
+    lib:hasISBN13 isbn13:9780198320272 ;
+    lib:hasRatingSummary <http://example.org/library/edition/13006/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Julius Caesar"^^xsd:string ;
+    schema:author author:william-shakespeare ;
+    schema:datePublished "2002-10-17T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 128 ;
+    schema:publisher publisher:oxford-university-press-usa .
+
+edition:13440 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Skeleton Crew" ;
+    lib:goodreadsId "13440"^^xsd:string ;
+    lib:hasISBN10 isbn10:0751504386 ;
+    lib:hasISBN13 isbn13:9780751504385 ;
+    lib:hasRatingSummary <http://example.org/library/edition/13440/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Skeleton Crew"^^xsd:string ;
+    schema:author author:stephen-king ;
+    schema:datePublished "1993-05-13T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 612 ;
+    schema:publisher publisher:warner-books .
+
+edition:13616 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Death Note Vol. 4: Love (Death Note #4)" ;
+    lib:goodreadsId "13616"^^xsd:string ;
+    lib:hasISBN10 isbn10:142150331X ;
+    lib:hasISBN13 isbn13:9781421503318 ;
+    lib:hasRatingSummary <http://example.org/library/edition/13616/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Death Note Vol. 4: Love (Death Note #4)"^^xsd:string ;
+    schema:author author:tsugumi-ohba ;
+    schema:datePublished "2006-03-07T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 204 ;
+    schema:publisher publisher:viz-media .
+
+edition:1424 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "The Pilgrimage: A Contemporary Quest for Ancient Wisdom" ;
+    lib:goodreadsId "1424"^^xsd:string ;
+    lib:hasISBN10 isbn10:006251279X ;
+    lib:hasISBN13 isbn13:9780062512796 ;
+    lib:hasRatingSummary <http://example.org/library/edition/1424/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "The Pilgrimage: A Contemporary Quest for Ancient Wisdom"^^xsd:string ;
+    schema:author author:paulo-coelho ;
+    schema:datePublished "1995-05-01T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 272 ;
+    schema:publisher publisher:harperone .
+
+edition:14946 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "The Complete Shorter Fiction of Virginia Woolf" ;
+    lib:goodreadsId "14946"^^xsd:string ;
+    lib:hasISBN10 isbn10:0156212501 ;
+    lib:hasISBN13 isbn13:9780156212502 ;
+    lib:hasRatingSummary <http://example.org/library/edition/14946/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "The Complete Shorter Fiction of Virginia Woolf"^^xsd:string ;
+    schema:author author:virginia-woolf ;
+    schema:datePublished "1989-06-01T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 345 ;
+    schema:publisher publisher:mariner-books .
+
+edition:15975 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Blonde" ;
+    lib:goodreadsId "15975"^^xsd:string ;
+    lib:hasISBN10 isbn10:2253152854 ;
+    lib:hasISBN13 isbn13:9782253152859 ;
+    lib:hasRatingSummary <http://example.org/library/edition/15975/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Blonde"^^xsd:string ;
+    schema:author author:joyce-carol-oates ;
+    schema:datePublished "2002-04-30T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:fr ;
+    schema:numberOfPages 1110 ;
+    schema:publisher publisher:le-livre-de-poche .
+
+edition:16331 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Murder at the Vicarage (Miss Marple #1)" ;
+    lib:goodreadsId "16331"^^xsd:string ;
+    lib:hasISBN10 isbn10:1579126251 ;
+    lib:hasISBN13 isbn13:9781579126254 ;
+    lib:hasRatingSummary <http://example.org/library/edition/16331/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Murder at the Vicarage (Miss Marple #1)"^^xsd:string ;
+    schema:author author:agatha-christie ;
+    schema:datePublished "2006-09-01T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 288 ;
+    schema:publisher publisher:black-dog-leventhal-publishers .
+
+edition:17334 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "The Complete C.S. Lewis Signature Classics" ;
+    lib:goodreadsId "17334"^^xsd:string ;
+    lib:hasISBN10 isbn10:0061208493 ;
+    lib:hasISBN13 isbn13:9780061208492 ;
+    lib:hasRatingSummary <http://example.org/library/edition/17334/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "The Complete C.S. Lewis Signature Classics"^^xsd:string ;
+    schema:author author:c-s-lewis ;
+    schema:datePublished "2007-02-06T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 746 ;
+    schema:publisher publisher:harperone .
+
+edition:18035 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Right Ho Jeeves (Jeeves #6)" ;
+    lib:goodreadsId "18035"^^xsd:string ;
+    lib:hasISBN10 isbn10:140690483X ;
+    lib:hasISBN13 isbn13:9781406904833 ;
+    lib:hasRatingSummary <http://example.org/library/edition/18035/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Right Ho Jeeves (Jeeves #6)"^^xsd:string ;
+    schema:author author:p-g-wodehouse ;
+    schema:datePublished "2006-11-03T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 224 ;
+    schema:publisher publisher:hard-press .
+
+edition:19100 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "1984" ;
+    lib:goodreadsId "19100"^^xsd:string ;
+    lib:hasISBN10 isbn10:9685270880 ;
+    lib:hasISBN13 isbn13:9789685270885 ;
+    lib:hasRatingSummary <http://example.org/library/edition/19100/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "1984"^^xsd:string ;
+    schema:author author:george-orwell ;
+    schema:datePublished "2002-08-01T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:es ;
+    schema:numberOfPages 301 ;
+    schema:publisher publisher:lectorum .
+
+edition:19164 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Purgatorio (La Divina Commedia #2)" ;
+    lib:goodreadsId "19164"^^xsd:string ;
+    lib:hasISBN10 isbn10:0195087453 ;
+    lib:hasISBN13 isbn13:9780195087451 ;
+    lib:hasRatingSummary <http://example.org/library/edition/19164/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Purgatorio (La Divina Commedia #2)"^^xsd:string ;
+    schema:author author:dante-alighieri ;
+    schema:datePublished "2004-04-08T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:it ;
+    schema:numberOfPages 704 ;
+    schema:publisher publisher:oxford-university-press-usa .
+
+edition:2 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Harry Potter and the Order of the Phoenix (Harry Potter #5)" ;
+    lib:goodreadsId "2"^^xsd:string ;
+    lib:hasISBN10 isbn10:0439358078 ;
+    lib:hasISBN13 isbn13:9780439358071 ;
+    lib:hasRatingSummary <http://example.org/library/edition/2/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Harry Potter and the Order of the Phoenix (Harry Potter #5)"^^xsd:string ;
+    schema:author author:j-k-rowling ;
+    schema:datePublished "2004-09-01T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 870 ;
+    schema:publisher publisher:scholastic .
+
+edition:2005 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Harry Potter and the Half-Blood Prince (Harry Potter #6)" ;
+    lib:goodreadsId "2005"^^xsd:string ;
+    lib:hasISBN10 isbn10:0747584664 ;
+    lib:hasISBN13 isbn13:9780747584667 ;
+    lib:hasRatingSummary <http://example.org/library/edition/2005/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Harry Potter and the Half-Blood Prince (Harry Potter #6)"^^xsd:string ;
+    schema:author author:j-k-rowling ;
+    schema:datePublished "2006-06-23T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 768 ;
+    schema:publisher publisher:bloomsbury .
+
+edition:2155 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Jane Austen's Letters" ;
+    lib:goodreadsId "2155"^^xsd:string ;
+    lib:hasISBN10 isbn10:0192832972 ;
+    lib:hasISBN13 isbn13:9780192832979 ;
+    lib:hasRatingSummary <http://example.org/library/edition/2155/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Jane Austen's Letters"^^xsd:string ;
+    schema:author author:jane-austen ;
+    schema:datePublished "1997-04-03T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 672 ;
+    schema:publisher publisher:oxford-university-press-usa .
+
+edition:2156 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Persuasion" ;
+    lib:goodreadsId "2156"^^xsd:string ;
+    lib:hasISBN10 isbn10:0192802631 ;
+    lib:hasISBN13 isbn13:9780192802637 ;
+    lib:hasRatingSummary <http://example.org/library/edition/2156/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Persuasion"^^xsd:string ;
+    schema:author author:jane-austen ;
+    schema:datePublished "2004-03-18T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 249 ;
+    schema:publisher publisher:oxford-university-press .
+
+edition:22175 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Strange Pilgrims" ;
+    lib:goodreadsId "22175"^^xsd:string ;
+    lib:hasISBN10 isbn10:1400034698 ;
+    lib:hasISBN13 isbn13:9781400034697 ;
+    lib:hasRatingSummary <http://example.org/library/edition/22175/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Strange Pilgrims"^^xsd:string ;
+    schema:author author:gabriel-garcia-marquez ;
+    schema:datePublished "2006-11-14T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 208 ;
+    schema:publisher publisher:vintage .
+
+edition:23419 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "The Consolations of Philosophy" ;
+    lib:goodreadsId "23419"^^xsd:string ;
+    lib:hasISBN10 isbn10:0679779175 ;
+    lib:hasISBN13 isbn13:9780679779179 ;
+    lib:hasRatingSummary <http://example.org/library/edition/23419/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "The Consolations of Philosophy"^^xsd:string ;
+    schema:author author:alain-de-botton ;
+    schema:datePublished "2001-04-03T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 265 ;
+    schema:publisher publisher:vintage .
+
+edition:2519 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "The Name of the Rose (Everyman's Library (Cloth))" ;
+    lib:goodreadsId "2519"^^xsd:string ;
+    lib:hasISBN10 isbn10:0307264890 ;
+    lib:hasISBN13 isbn13:9780307264893 ;
+    lib:hasRatingSummary <http://example.org/library/edition/2519/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "The Name of the Rose (Everyman's Library (Cloth))"^^xsd:string ;
+    schema:author author:umberto-eco ;
+    schema:datePublished "2006-09-26T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 560 ;
+    schema:publisher publisher:everyman-s-library .
+
+edition:2541 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "La caverna" ;
+    lib:goodreadsId "2541"^^xsd:string ;
+    lib:hasISBN10 isbn10:846630679X ;
+    lib:hasISBN13 isbn13:9788466306799 ;
+    lib:hasRatingSummary <http://example.org/library/edition/2541/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "La caverna"^^xsd:string ;
+    schema:author author:jose-saramago ;
+    schema:datePublished "2003-02-01T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:es ;
+    schema:numberOfPages 441 ;
+    schema:publisher publisher:punto-de-lectura .
+
+edition:25772 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "From the Age of Discovery to a World at War (America: The Last Best Hope #1)" ;
+    lib:goodreadsId "25772"^^xsd:string ;
+    lib:hasISBN10 isbn10:1595550550 ;
+    lib:hasISBN13 isbn13:9781595550552 ;
+    lib:hasRatingSummary <http://example.org/library/edition/25772/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "From the Age of Discovery to a World at War (America: The Last Best Hope #1)"^^xsd:string ;
+    schema:author author:william-j-bennett ;
+    schema:datePublished "2006-05-23T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 573 ;
+    schema:publisher publisher:nelson-current .
+
+edition:25803 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Only the Ring Finger Knows: The Ring Finger Falls Silent (Only the Ring Finger Knows #3)" ;
+    lib:goodreadsId "25803"^^xsd:string ;
+    lib:hasISBN10 isbn10:1569708843 ;
+    lib:hasISBN13 isbn13:9781569708842 ;
+    lib:hasRatingSummary <http://example.org/library/edition/25803/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Only the Ring Finger Knows: The Ring Finger Falls Silent (Only the Ring Finger Knows #3)"^^xsd:string ;
+    schema:author author:satoru-kannagi ;
+    schema:datePublished "2006-10-26T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 250 ;
+    schema:publisher publisher:digital-manga-publishing .
+
+edition:26586 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "The Land of the Dead (Tales from the Odyssey #2)" ;
+    lib:goodreadsId "26586"^^xsd:string ;
+    lib:hasISBN10 isbn10:0786809299 ;
+    lib:hasISBN13 isbn13:9780786809295 ;
+    lib:hasRatingSummary <http://example.org/library/edition/26586/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "The Land of the Dead (Tales from the Odyssey #2)"^^xsd:string ;
+    schema:author author:mary-pope-osborne ;
+    schema:datePublished "2003-09-01T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 112 ;
+    schema:publisher publisher:little-brown-books-for-young-readers .
+
+edition:27780 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Noces" ;
+    lib:goodreadsId "27780"^^xsd:string ;
+    lib:hasISBN10 isbn10:2070733467 ;
+    lib:hasISBN13 isbn13:9782070733460 ;
+    lib:hasRatingSummary <http://example.org/library/edition/27780/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Noces"^^xsd:string ;
+    schema:author author:albert-camus ;
+    schema:datePublished "1993-04-07T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:fr ;
+    schema:numberOfPages 101 ;
+    schema:publisher publisher:gallimard .
+
+edition:30271 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Incubus Dreams (Anita Blake Vampire Hunter #12)" ;
+    lib:goodreadsId "30271"^^xsd:string ;
+    lib:hasISBN10 isbn10:0515139750 ;
+    lib:hasISBN13 isbn13:9780515139754 ;
+    lib:hasRatingSummary <http://example.org/library/edition/30271/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Incubus Dreams (Anita Blake Vampire Hunter #12)"^^xsd:string ;
+    schema:author author:laurell-k-hamilton ;
+    schema:datePublished "2005-09-27T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 722 ;
+    schema:publisher publisher:jove .
+
+edition:31694 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "The History of England" ;
+    lib:goodreadsId "31694"^^xsd:string ;
+    lib:hasISBN10 isbn10:1565120558 ;
+    lib:hasISBN13 isbn13:9781565120556 ;
+    lib:hasRatingSummary <http://example.org/library/edition/31694/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "The History of England"^^xsd:string ;
+    schema:author author:jane-austen ;
+    schema:datePublished "1993-01-10T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 60 ;
+    schema:publisher publisher:algonquin-books .
+
+edition:32679 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Carretera maldita" ;
+    lib:goodreadsId "32679"^^xsd:string ;
+    lib:hasISBN10 isbn10:8401474728 ;
+    lib:hasISBN13 isbn13:9788401474729 ;
+    lib:hasRatingSummary <http://example.org/library/edition/32679/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Carretera maldita"^^xsd:string ;
+    schema:author author:richard-bachman ;
+    schema:datePublished "1999-02-01T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:es ;
+    schema:numberOfPages 362 ;
+    schema:publisher publisher:plaza-janes .
+
+edition:3291 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "The Stories of Eva Luna" ;
+    lib:goodreadsId "3291"^^xsd:string ;
+    lib:hasISBN10 isbn10:0743217187 ;
+    lib:hasISBN13 isbn13:9780743217187 ;
+    lib:hasRatingSummary <http://example.org/library/edition/3291/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "The Stories of Eva Luna"^^xsd:string ;
+    schema:author author:isabel-allende ;
+    schema:datePublished "2001-11-13T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 352 ;
+    schema:publisher publisher:scribner .
+
+edition:38664 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Pedro Páramo" ;
+    lib:goodreadsId "38664"^^xsd:string ;
+    lib:hasISBN10 isbn10:8433920707 ;
+    lib:hasISBN13 isbn13:9788433920706 ;
+    lib:hasRatingSummary <http://example.org/library/edition/38664/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Pedro Páramo"^^xsd:string ;
+    schema:author author:juan-rulfo ;
+    schema:datePublished "2013-10-31T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:es ;
+    schema:numberOfPages 122 ;
+    schema:publisher publisher:anagrama .
+
+edition:38665 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Pedro Páramo / El Llano en llamas" ;
+    lib:goodreadsId "38665"^^xsd:string ;
+    lib:hasISBN10 isbn10:9703705774 ;
+    lib:hasISBN13 isbn13:9788408066439 ;
+    lib:hasRatingSummary <http://example.org/library/edition/38665/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Pedro Páramo / El Llano en llamas"^^xsd:string ;
+    schema:author author:juan-rulfo ;
+    schema:datePublished "2006-04-01T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:es ;
+    schema:numberOfPages 290 ;
+    schema:publisher publisher:planeta .
+
+edition:4 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Harry Potter and the Chamber of Secrets (Harry Potter #2)" ;
+    lib:goodreadsId "4"^^xsd:string ;
+    lib:hasISBN10 isbn10:0439554896 ;
+    lib:hasISBN13 isbn13:9780439554893 ;
+    lib:hasRatingSummary <http://example.org/library/edition/4/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Harry Potter and the Chamber of Secrets (Harry Potter #2)"^^xsd:string ;
+    schema:author author:j-k-rowling ;
+    schema:datePublished "2003-11-01T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 352 ;
+    schema:publisher publisher:scholastic .
+
+edition:41716 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Sahara (Dirk Pitt #11)" ;
+    lib:goodreadsId "41716"^^xsd:string ;
+    lib:hasISBN10 isbn10:030720961X ;
+    lib:hasISBN13 isbn13:9780307209610 ;
+    lib:hasRatingSummary <http://example.org/library/edition/41716/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Sahara (Dirk Pitt #11)"^^xsd:string ;
+    schema:author author:clive-cussler ;
+    schema:datePublished "2005-01-11T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:es ;
+    schema:numberOfPages 400 ;
+    schema:publisher publisher:debolsillo .
+
+edition:42953 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Alaska" ;
+    lib:goodreadsId "42953"^^xsd:string ;
+    lib:hasISBN10 isbn10:037576142X ;
+    lib:hasISBN13 isbn13:9780375761423 ;
+    lib:hasRatingSummary <http://example.org/library/edition/42953/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Alaska"^^xsd:string ;
+    schema:author author:james-a-michener ;
+    schema:datePublished "2002-11-12T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 868 ;
+    schema:publisher publisher:dial-press-trade-paperback .
+
+edition:43792 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "La reina de los condenados (Crónicas Vampíricas #3)" ;
+    lib:goodreadsId "43792"^^xsd:string ;
+    lib:hasISBN10 isbn10:8466617116 ;
+    lib:hasISBN13 isbn13:9788466617116 ;
+    lib:hasRatingSummary <http://example.org/library/edition/43792/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "La reina de los condenados (Crónicas Vampíricas #3)"^^xsd:string ;
+    schema:author author:anne-rice ;
+    schema:datePublished "2007-01-01T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:es ;
+    schema:numberOfPages 725 ;
+    schema:publisher publisher:byblos .
+
+edition:45487 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "El catalejo lacado (La Materia Oscura #3)" ;
+    lib:goodreadsId "45487"^^xsd:string ;
+    lib:hasISBN10 isbn10:8440699476 ;
+    lib:hasISBN13 isbn13:9788440699473 ;
+    lib:hasRatingSummary <http://example.org/library/edition/45487/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "El catalejo lacado (La Materia Oscura #3)"^^xsd:string ;
+    schema:author author:philip-pullman ;
+    schema:datePublished "2005-05-01T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:es ;
+    schema:numberOfPages 446 ;
+    schema:publisher publisher:ediciones-b .
+
+edition:4987 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Jailbird" ;
+    lib:goodreadsId "4987"^^xsd:string ;
+    lib:hasISBN10 isbn10:0385333900 ;
+    lib:hasISBN13 isbn13:9780385333900 ;
+    lib:hasRatingSummary <http://example.org/library/edition/4987/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Jailbird"^^xsd:string ;
+    schema:author author:kurt-vonnegut-jr ;
+    schema:datePublished "1999-01-12T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 310 ;
+    schema:publisher publisher:dial-press-trade-paperback .
+
+edition:4997 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "La Jeune fille à la perle" ;
+    lib:goodreadsId "4997"^^xsd:string ;
+    lib:hasISBN10 isbn10:2070417948 ;
+    lib:hasISBN13 isbn13:9782070417940 ;
+    lib:hasRatingSummary <http://example.org/library/edition/4997/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "La Jeune fille à la perle"^^xsd:string ;
+    schema:author author:tracy-chevalier ;
+    schema:datePublished "2002-03-16T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:fr ;
+    schema:numberOfPages 313 ;
+    schema:publisher publisher:gallimard .
+
+edition:5 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Harry Potter and the Prisoner of Azkaban (Harry Potter #3)" ;
+    lib:goodreadsId "5"^^xsd:string ;
+    lib:hasISBN10 isbn10:043965548X ;
+    lib:hasISBN13 isbn13:9780439655484 ;
+    lib:hasRatingSummary <http://example.org/library/edition/5/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Harry Potter and the Prisoner of Azkaban (Harry Potter #3)"^^xsd:string ;
+    schema:author author:j-k-rowling ;
+    schema:datePublished "2004-05-01T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 435 ;
+    schema:publisher publisher:scholastic .
+
+edition:6310 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Charlie and the Chocolate Factory (Charlie Bucket #1)" ;
+    lib:goodreadsId "6310"^^xsd:string ;
+    lib:hasISBN10 isbn10:0142403881 ;
+    lib:hasISBN13 isbn13:9780142403884 ;
+    lib:hasRatingSummary <http://example.org/library/edition/6310/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Charlie and the Chocolate Factory (Charlie Bucket #1)"^^xsd:string ;
+    schema:author author:roald-dahl ;
+    schema:datePublished "2005-06-02T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 176 ;
+    schema:publisher publisher:puffin .
+
+edition:656 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "War and Peace" ;
+    lib:goodreadsId "656"^^xsd:string ;
+    lib:hasISBN10 isbn10:0192833987 ;
+    lib:hasISBN13 isbn13:9780192833983 ;
+    lib:hasRatingSummary <http://example.org/library/edition/656/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "War and Peace"^^xsd:string ;
+    schema:author author:leo-tolstoy ;
+    schema:datePublished "1998-06-25T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 1392 ;
+    schema:publisher publisher:oxford-university-press .
+
+edition:7138 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Crime and Punishment" ;
+    lib:goodreadsId "7138"^^xsd:string ;
+    lib:hasISBN10 isbn10:0451530063 ;
+    lib:hasISBN13 isbn13:9780451530066 ;
+    lib:hasRatingSummary <http://example.org/library/edition/7138/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Crime and Punishment"^^xsd:string ;
+    schema:author author:fyodor-dostoyevsky ;
+    schema:datePublished "2006-03-07T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 560 ;
+    schema:publisher publisher:signet .
+
+edition:8 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "Harry Potter Boxed Set Books 1-5 (Harry Potter #1-5)" ;
+    lib:goodreadsId "8"^^xsd:string ;
+    lib:hasISBN10 isbn10:0439682584 ;
+    lib:hasISBN13 isbn13:9780439682589 ;
+    lib:hasRatingSummary <http://example.org/library/edition/8/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "Harry Potter Boxed Set Books 1-5 (Harry Potter #1-5)"^^xsd:string ;
+    schema:author author:j-k-rowling ;
+    schema:datePublished "2004-09-13T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 2690 ;
+    schema:publisher publisher:scholastic .
+
+edition:8698 a lib:BookEdition,
+        owl:NamedIndividual ;
+    rdfs:label "So Long and Thanks for All the Fish (Hitchhiker's Guide to the Galaxy #4)" ;
+    lib:goodreadsId "8698"^^xsd:string ;
+    lib:hasISBN10 isbn10:0330491237 ;
+    lib:hasISBN13 isbn13:9780330491235 ;
+    lib:hasRatingSummary <http://example.org/library/edition/8698/rating> ;
+    dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+    dcterms:title "So Long and Thanks for All the Fish (Hitchhiker's Guide to the Galaxy #4)"^^xsd:string ;
+    schema:author author:douglas-adams ;
+    schema:datePublished "2002-03-08T00:00:00"^^xsd:dateTime ;
+    schema:inLanguage language:en ;
+    schema:numberOfPages 167 ;
+    schema:publisher publisher:picador-usa .
+
+author:agatha-christie a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Agatha Christie" ;
+    schema:name "Agatha Christie"^^xsd:string .
+
+author:alain-de-botton a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Alain de Botton" ;
+    schema:name "Alain de Botton"^^xsd:string .
+
+author:albert-camus a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Albert Camus" ;
+    schema:name "Albert Camus"^^xsd:string .
+
+author:anne-rice a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Anne Rice" ;
+    schema:name "Anne Rice"^^xsd:string .
+
+author:c-s-lewis a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "C.S. Lewis" ;
+    schema:name "C.S. Lewis"^^xsd:string .
+
+author:clive-cussler a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Clive Cussler" ;
+    schema:name "Clive Cussler"^^xsd:string .
+
+author:dante-alighieri a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Dante Alighieri" ;
+    schema:name "Dante Alighieri"^^xsd:string .
+
+author:deborah-spungen a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Deborah Spungen" ;
+    schema:name "Deborah Spungen"^^xsd:string .
+
+author:douglas-adams a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Douglas Adams" ;
+    schema:name "Douglas Adams"^^xsd:string .
+
+author:gabriel-garcia-marquez a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Gabriel García Márquez" ;
+    schema:name "Gabriel García Márquez"^^xsd:string .
+
+author:george-orwell a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "George Orwell" ;
+    schema:name "George Orwell"^^xsd:string .
+
+author:isabel-allende a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Isabel Allende" ;
+    schema:name "Isabel Allende"^^xsd:string .
+
+author:james-a-michener a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "James A. Michener" ;
+    schema:name "James A. Michener"^^xsd:string .
+
+author:jose-saramago a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "José Saramago" ;
+    schema:name "José Saramago"^^xsd:string .
+
+author:joyce-carol-oates a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Joyce Carol Oates" ;
+    schema:name "Joyce Carol Oates"^^xsd:string .
+
+author:kurt-vonnegut-jr a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Kurt Vonnegut Jr." ;
+    schema:name "Kurt Vonnegut Jr."^^xsd:string .
+
+author:laurell-k-hamilton a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Laurell K. Hamilton" ;
+    schema:name "Laurell K. Hamilton"^^xsd:string .
+
+author:leo-tolstoy a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Leo Tolstoy" ;
+    schema:name "Leo Tolstoy"^^xsd:string .
+
+author:mary-pope-osborne a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Mary Pope Osborne" ;
+    schema:name "Mary Pope Osborne"^^xsd:string .
+
+author:p-g-wodehouse a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "P.G. Wodehouse" ;
+    schema:name "P.G. Wodehouse"^^xsd:string .
+
+author:paul-bowles a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Paul Bowles" ;
+    schema:name "Paul Bowles"^^xsd:string .
+
+author:paulo-coelho a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Paulo Coelho" ;
+    schema:name "Paulo Coelho"^^xsd:string .
+
+author:philip-pullman a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Philip Pullman" ;
+    schema:name "Philip Pullman"^^xsd:string .
+
+author:richard-bachman a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Richard Bachman" ;
+    schema:name "Richard Bachman"^^xsd:string .
+
+author:roald-dahl a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Roald Dahl" ;
+    schema:name "Roald Dahl"^^xsd:string .
+
+author:satoru-kannagi a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Satoru Kannagi" ;
+    schema:name "Satoru Kannagi"^^xsd:string .
+
+author:tracy-chevalier a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Tracy Chevalier" ;
+    schema:name "Tracy Chevalier"^^xsd:string .
+
+author:tsugumi-ohba a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Tsugumi Ohba" ;
+    schema:name "Tsugumi Ohba"^^xsd:string .
+
+author:umberto-eco a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Umberto Eco" ;
+    schema:name "Umberto Eco"^^xsd:string .
+
+author:virginia-woolf a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Virginia Woolf" ;
+    schema:name "Virginia Woolf"^^xsd:string .
+
+author:william-j-bennett a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "William J. Bennett" ;
+    schema:name "William J. Bennett"^^xsd:string .
+
+author:william-shakespeare a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "William Shakespeare" ;
+    schema:name "William Shakespeare"^^xsd:string .
+
+<http://example.org/library/edition/1/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Harry Potter and the Half-Blood Prince (Harry Potter #6)" ;
+    schema:ratingCount 2095690 ;
+    schema:ratingValue 4.57 ;
+    schema:reviewCount 27591 .
+
+<http://example.org/library/edition/10/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Harry Potter Collection (Harry Potter #1-6)" ;
+    schema:ratingCount 28242 ;
+    schema:ratingValue 4.73 ;
+    schema:reviewCount 808 .
+
+<http://example.org/library/edition/10055/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of And I Don't Want to Live This Life: A Mother's Story of Her Daughter's Murder" ;
+    schema:ratingCount 4746 ;
+    schema:ratingValue 4.1 ;
+    schema:reviewCount 298 .
+
+<http://example.org/library/edition/10607/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Black House (The Talisman #2)" ;
+    schema:ratingCount 46428 ;
+    schema:ratingValue 4.01 ;
+    schema:reviewCount 1220 .
+
+<http://example.org/library/edition/1202/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Freakonomics: A Rogue Economist Explores the Hidden Side of Everything" ;
+    schema:ratingCount 628745 ;
+    schema:ratingValue 3.97 ;
+    schema:reviewCount 13034 .
+
+<http://example.org/library/edition/1204/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Freakonomics: Un economista políticamente incorrecto explora el lado oculto de lo que nos afecta" ;
+    schema:ratingCount 193 ;
+    schema:ratingValue 3.97 ;
+    schema:reviewCount 23 .
+
+<http://example.org/library/edition/12048/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of The Sheltering Sky / Let It Come Down / The Spider's House" ;
+    schema:ratingCount 264 ;
+    schema:ratingValue 4.19 ;
+    schema:reviewCount 21 .
+
+<http://example.org/library/edition/12854/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of The Idiot" ;
+    schema:ratingCount 2710 ;
+    schema:ratingValue 4.18 ;
+    schema:reviewCount 294 .
+
+<http://example.org/library/edition/13006/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Julius Caesar" ;
+    schema:ratingCount 138685 ;
+    schema:ratingValue 3.68 ;
+    schema:reviewCount 2595 .
+
+<http://example.org/library/edition/13440/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Skeleton Crew" ;
+    schema:ratingCount 97092 ;
+    schema:ratingValue 3.96 ;
+    schema:reviewCount 1186 .
+
+<http://example.org/library/edition/13616/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Death Note Vol. 4: Love (Death Note #4)" ;
+    schema:ratingCount 21653 ;
+    schema:ratingValue 4.39 ;
+    schema:reviewCount 690 .
+
+<http://example.org/library/edition/1424/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of The Pilgrimage: A Contemporary Quest for Ancient Wisdom" ;
+    schema:ratingCount 888 ;
+    schema:ratingValue 3.64 ;
+    schema:reviewCount 92 .
+
+<http://example.org/library/edition/14946/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of The Complete Shorter Fiction of Virginia Woolf" ;
+    schema:ratingCount 747 ;
+    schema:ratingValue 4.05 ;
+    schema:reviewCount 36 .
+
+<http://example.org/library/edition/15975/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Blonde" ;
+    schema:ratingCount 6903 ;
+    schema:ratingValue 3.99 ;
+    schema:reviewCount 522 .
+
+<http://example.org/library/edition/16331/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Murder at the Vicarage (Miss Marple #1)" ;
+    schema:ratingCount 121099 ;
+    schema:ratingValue 4.05 ;
+    schema:reviewCount 2237 .
+
+<http://example.org/library/edition/17334/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of The Complete C.S. Lewis Signature Classics" ;
+    schema:ratingCount 925 ;
+    schema:ratingValue 4.61 ;
+    schema:reviewCount 40 .
+
+<http://example.org/library/edition/18035/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Right Ho Jeeves (Jeeves #6)" ;
+    schema:ratingCount 8193 ;
+    schema:ratingValue 4.32 ;
+    schema:reviewCount 443 .
+
+<http://example.org/library/edition/19100/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of 1984" ;
+    schema:ratingCount 451 ;
+    schema:ratingValue 4.18 ;
+    schema:reviewCount 42 .
+
+<http://example.org/library/edition/19164/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Purgatorio (La Divina Commedia #2)" ;
+    schema:ratingCount 15675 ;
+    schema:ratingValue 4.02 ;
+    schema:reviewCount 244 .
+
+<http://example.org/library/edition/2/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Harry Potter and the Order of the Phoenix (Harry Potter #5)" ;
+    schema:ratingCount 2153167 ;
+    schema:ratingValue 4.49 ;
+    schema:reviewCount 29221 .
+
+<http://example.org/library/edition/2005/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Harry Potter and the Half-Blood Prince (Harry Potter #6)" ;
+    schema:ratingCount 1213 ;
+    schema:ratingValue 4.57 ;
+    schema:reviewCount 78 .
+
+<http://example.org/library/edition/2155/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Jane Austen's Letters" ;
+    schema:ratingCount 2278 ;
+    schema:ratingValue 4.16 ;
+    schema:reviewCount 69 .
+
+<http://example.org/library/edition/2156/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Persuasion" ;
+    schema:ratingCount 441462 ;
+    schema:ratingValue 4.14 ;
+    schema:reviewCount 11308 .
+
+<http://example.org/library/edition/22175/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Strange Pilgrims" ;
+    schema:ratingCount 6952 ;
+    schema:ratingValue 4.03 ;
+    schema:reviewCount 422 .
+
+<http://example.org/library/edition/23419/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of The Consolations of Philosophy" ;
+    schema:ratingCount 13499 ;
+    schema:ratingValue 4.01 ;
+    schema:reviewCount 812 .
+
+<http://example.org/library/edition/2519/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of The Name of the Rose (Everyman's Library (Cloth))" ;
+    schema:ratingCount 1338 ;
+    schema:ratingValue 4.12 ;
+    schema:reviewCount 113 .
+
+<http://example.org/library/edition/2541/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of La caverna" ;
+    schema:ratingCount 842 ;
+    schema:ratingValue 3.84 ;
+    schema:reviewCount 69 .
+
+<http://example.org/library/edition/25772/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of From the Age of Discovery to a World at War (America: The Last Best Hope #1)" ;
+    schema:ratingCount 1069 ;
+    schema:ratingValue 4.24 ;
+    schema:reviewCount 132 .
+
+<http://example.org/library/edition/25803/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Only the Ring Finger Knows: The Ring Finger Falls Silent (Only the Ring Finger Knows #3)" ;
+    schema:ratingCount 352 ;
+    schema:ratingValue 4.04 ;
+    schema:reviewCount 12 .
+
+<http://example.org/library/edition/26586/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of The Land of the Dead (Tales from the Odyssey #2)" ;
+    schema:ratingCount 400 ;
+    schema:ratingValue 3.97 ;
+    schema:reviewCount 32 .
+
+<http://example.org/library/edition/27780/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Noces" ;
+    schema:ratingCount 184 ;
+    schema:ratingValue 3.65 ;
+    schema:reviewCount 20 .
+
+<http://example.org/library/edition/30271/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Incubus Dreams (Anita Blake Vampire Hunter #12)" ;
+    schema:ratingCount 41737 ;
+    schema:ratingValue 3.79 ;
+    schema:reviewCount 831 .
+
+<http://example.org/library/edition/31694/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of The History of England" ;
+    schema:ratingCount 991 ;
+    schema:ratingValue 3.89 ;
+    schema:reviewCount 88 .
+
+<http://example.org/library/edition/32679/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Carretera maldita" ;
+    schema:ratingCount 336 ;
+    schema:ratingValue 3.6 ;
+    schema:reviewCount 37 .
+
+<http://example.org/library/edition/3291/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of The Stories of Eva Luna" ;
+    schema:ratingCount 12839 ;
+    schema:ratingValue 3.97 ;
+    schema:reviewCount 375 .
+
+<http://example.org/library/edition/38664/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Pedro Páramo" ;
+    schema:ratingCount 504 ;
+    schema:ratingValue 4.05 ;
+    schema:reviewCount 44 .
+
+<http://example.org/library/edition/38665/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Pedro Páramo / El Llano en llamas" ;
+    schema:ratingCount 5103 ;
+    schema:ratingValue 4.29 ;
+    schema:reviewCount 118 .
+
+<http://example.org/library/edition/4/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Harry Potter and the Chamber of Secrets (Harry Potter #2)" ;
+    schema:ratingCount 6333 ;
+    schema:ratingValue 4.42 ;
+    schema:reviewCount 244 .
+
+<http://example.org/library/edition/41716/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Sahara (Dirk Pitt #11)" ;
+    schema:ratingCount 51807 ;
+    schema:ratingValue 3.96 ;
+    schema:reviewCount 724 .
+
+<http://example.org/library/edition/42953/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Alaska" ;
+    schema:ratingCount 9330 ;
+    schema:ratingValue 4.12 ;
+    schema:reviewCount 590 .
+
+<http://example.org/library/edition/43792/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of La reina de los condenados (Crónicas Vampíricas #3)" ;
+    schema:ratingCount 287 ;
+    schema:ratingValue 3.89 ;
+    schema:reviewCount 19 .
+
+<http://example.org/library/edition/45487/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of El catalejo lacado (La Materia Oscura #3)" ;
+    schema:ratingCount 565 ;
+    schema:ratingValue 4.09 ;
+    schema:reviewCount 49 .
+
+<http://example.org/library/edition/4987/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Jailbird" ;
+    schema:ratingCount 17881 ;
+    schema:ratingValue 3.82 ;
+    schema:reviewCount 593 .
+
+<http://example.org/library/edition/4997/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of La Jeune fille à la perle" ;
+    schema:ratingCount 618 ;
+    schema:ratingValue 3.88 ;
+    schema:reviewCount 38 .
+
+<http://example.org/library/edition/5/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Harry Potter and the Prisoner of Azkaban (Harry Potter #3)" ;
+    schema:ratingCount 2339585 ;
+    schema:ratingValue 4.56 ;
+    schema:reviewCount 36325 .
+
+<http://example.org/library/edition/6310/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Charlie and the Chocolate Factory (Charlie Bucket #1)" ;
+    schema:ratingCount 558799 ;
+    schema:ratingValue 4.13 ;
+    schema:reviewCount 7239 .
+
+<http://example.org/library/edition/656/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of War and Peace" ;
+    schema:ratingCount 211671 ;
+    schema:ratingValue 4.11 ;
+    schema:reviewCount 6245 .
+
+<http://example.org/library/edition/7138/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Crime and Punishment" ;
+    schema:ratingCount 2041 ;
+    schema:ratingValue 4.21 ;
+    schema:reviewCount 183 .
+
+<http://example.org/library/edition/8/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of Harry Potter Boxed Set Books 1-5 (Harry Potter #1-5)" ;
+    schema:ratingCount 41428 ;
+    schema:ratingValue 4.78 ;
+    schema:reviewCount 164 .
+
+<http://example.org/library/edition/8698/rating> a lib:RatingSummary,
+        owl:NamedIndividual ;
+    rdfs:label "Rating summary of So Long and Thanks for All the Fish (Hitchhiker's Guide to the Galaxy #4)" ;
+    schema:ratingCount 93997 ;
+    schema:ratingValue 4.09 ;
+    schema:reviewCount 1394 .
+
+isbn10:0061208493 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0061208493" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0061208493"^^xsd:string .
+
+isbn10:0061234001 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0061234001" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0061234001"^^xsd:string .
+
+isbn10:006251279X a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 006251279X" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "006251279X"^^xsd:string .
+
+isbn10:0142403881 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0142403881" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0142403881"^^xsd:string .
+
+isbn10:0156212501 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0156212501" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0156212501"^^xsd:string .
+
+isbn10:0192802631 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0192802631" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0192802631"^^xsd:string .
+
+isbn10:0192832972 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0192832972" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0192832972"^^xsd:string .
+
+isbn10:0192833987 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0192833987" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0192833987"^^xsd:string .
+
+isbn10:0195087453 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0195087453" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0195087453"^^xsd:string .
+
+isbn10:0198320272 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0198320272" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0198320272"^^xsd:string .
+
+isbn10:030720961X a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 030720961X" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "030720961X"^^xsd:string .
+
+isbn10:0307264890 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0307264890" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0307264890"^^xsd:string .
+
+isbn10:0330491237 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0330491237" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0330491237"^^xsd:string .
+
+isbn10:034547063X a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 034547063X" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "034547063X"^^xsd:string .
+
+isbn10:0375702245 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0375702245" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0375702245"^^xsd:string .
+
+isbn10:037576142X a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 037576142X" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "037576142X"^^xsd:string .
+
+isbn10:0385333900 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0385333900" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0385333900"^^xsd:string .
+
+isbn10:0439358078 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0439358078" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0439358078"^^xsd:string .
+
+isbn10:0439554896 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0439554896" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0439554896"^^xsd:string .
+
+isbn10:043965548X a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 043965548X" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "043965548X"^^xsd:string .
+
+isbn10:0439682584 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0439682584" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0439682584"^^xsd:string .
+
+isbn10:0439785960 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0439785960" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0439785960"^^xsd:string .
+
+isbn10:0439827604 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0439827604" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0439827604"^^xsd:string .
+
+isbn10:0449911411 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0449911411" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0449911411"^^xsd:string .
+
+isbn10:0451530063 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0451530063" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0451530063"^^xsd:string .
+
+isbn10:0515139750 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0515139750" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0515139750"^^xsd:string .
+
+isbn10:0679779175 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0679779175" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0679779175"^^xsd:string .
+
+isbn10:0743217187 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0743217187" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0743217187"^^xsd:string .
+
+isbn10:0747584664 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0747584664" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0747584664"^^xsd:string .
+
+isbn10:0751504386 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0751504386" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0751504386"^^xsd:string .
+
+isbn10:0786809299 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 0786809299" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "0786809299"^^xsd:string .
+
+isbn10:1400034698 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 1400034698" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "1400034698"^^xsd:string .
+
+isbn10:140690483X a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 140690483X" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "140690483X"^^xsd:string .
+
+isbn10:142150331X a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 142150331X" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "142150331X"^^xsd:string .
+
+isbn10:1565120558 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 1565120558" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "1565120558"^^xsd:string .
+
+isbn10:1569708843 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 1569708843" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "1569708843"^^xsd:string .
+
+isbn10:1579126251 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 1579126251" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "1579126251"^^xsd:string .
+
+isbn10:1595550550 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 1595550550" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "1595550550"^^xsd:string .
+
+isbn10:1931082197 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 1931082197" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "1931082197"^^xsd:string .
+
+isbn10:2070417948 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 2070417948" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "2070417948"^^xsd:string .
+
+isbn10:2070733467 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 2070733467" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "2070733467"^^xsd:string .
+
+isbn10:2253152854 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 2253152854" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "2253152854"^^xsd:string .
+
+isbn10:8401474728 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 8401474728" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "8401474728"^^xsd:string .
+
+isbn10:8433920707 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 8433920707" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "8433920707"^^xsd:string .
+
+isbn10:8440699476 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 8440699476" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "8440699476"^^xsd:string .
+
+isbn10:846630679X a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 846630679X" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "846630679X"^^xsd:string .
+
+isbn10:8466617116 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 8466617116" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "8466617116"^^xsd:string .
+
+isbn10:8466625127 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 8466625127" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "8466625127"^^xsd:string .
+
+isbn10:9685270880 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 9685270880" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "9685270880"^^xsd:string .
+
+isbn10:9703705774 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-10 9703705774" ;
+    lib:hasScheme lib:ISBN10Scheme ;
+    lib:identifierValue "9703705774"^^xsd:string .
+
+isbn13:9780061208492 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780061208492" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780061208492"^^xsd:string .
+
+isbn13:9780061234002 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780061234002" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780061234002"^^xsd:string .
+
+isbn13:9780062512796 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780062512796" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780062512796"^^xsd:string .
+
+isbn13:9780142403884 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780142403884" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780142403884"^^xsd:string .
+
+isbn13:9780156212502 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780156212502" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780156212502"^^xsd:string .
+
+isbn13:9780192802637 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780192802637" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780192802637"^^xsd:string .
+
+isbn13:9780192832979 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780192832979" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780192832979"^^xsd:string .
+
+isbn13:9780192833983 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780192833983" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780192833983"^^xsd:string .
+
+isbn13:9780195087451 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780195087451" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780195087451"^^xsd:string .
+
+isbn13:9780198320272 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780198320272" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780198320272"^^xsd:string .
+
+isbn13:9780307209610 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780307209610" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780307209610"^^xsd:string .
+
+isbn13:9780307264893 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780307264893" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780307264893"^^xsd:string .
+
+isbn13:9780330491235 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780330491235" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780330491235"^^xsd:string .
+
+isbn13:9780345470638 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780345470638" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780345470638"^^xsd:string .
+
+isbn13:9780375702242 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780375702242" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780375702242"^^xsd:string .
+
+isbn13:9780375761423 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780375761423" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780375761423"^^xsd:string .
+
+isbn13:9780385333900 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780385333900" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780385333900"^^xsd:string .
+
+isbn13:9780439358071 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780439358071" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780439358071"^^xsd:string .
+
+isbn13:9780439554893 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780439554893" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780439554893"^^xsd:string .
+
+isbn13:9780439655484 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780439655484" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780439655484"^^xsd:string .
+
+isbn13:9780439682589 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780439682589" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780439682589"^^xsd:string .
+
+isbn13:9780439785969 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780439785969" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780439785969"^^xsd:string .
+
+isbn13:9780439827607 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780439827607" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780439827607"^^xsd:string .
+
+isbn13:9780449911419 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780449911419" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780449911419"^^xsd:string .
+
+isbn13:9780451530066 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780451530066" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780451530066"^^xsd:string .
+
+isbn13:9780515139754 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780515139754" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780515139754"^^xsd:string .
+
+isbn13:9780679779179 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780679779179" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780679779179"^^xsd:string .
+
+isbn13:9780743217187 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780743217187" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780743217187"^^xsd:string .
+
+isbn13:9780747584667 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780747584667" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780747584667"^^xsd:string .
+
+isbn13:9780751504385 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780751504385" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780751504385"^^xsd:string .
+
+isbn13:9780786809295 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9780786809295" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9780786809295"^^xsd:string .
+
+isbn13:9781400034697 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9781400034697" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9781400034697"^^xsd:string .
+
+isbn13:9781406904833 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9781406904833" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9781406904833"^^xsd:string .
+
+isbn13:9781421503318 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9781421503318" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9781421503318"^^xsd:string .
+
+isbn13:9781565120556 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9781565120556" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9781565120556"^^xsd:string .
+
+isbn13:9781569708842 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9781569708842" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9781569708842"^^xsd:string .
+
+isbn13:9781579126254 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9781579126254" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9781579126254"^^xsd:string .
+
+isbn13:9781595550552 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9781595550552" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9781595550552"^^xsd:string .
+
+isbn13:9781931082198 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9781931082198" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9781931082198"^^xsd:string .
+
+isbn13:9782070417940 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9782070417940" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9782070417940"^^xsd:string .
+
+isbn13:9782070733460 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9782070733460" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9782070733460"^^xsd:string .
+
+isbn13:9782253152859 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9782253152859" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9782253152859"^^xsd:string .
+
+isbn13:9788401474729 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9788401474729" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9788401474729"^^xsd:string .
+
+isbn13:9788408066439 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9788408066439" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9788408066439"^^xsd:string .
+
+isbn13:9788433920706 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9788433920706" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9788433920706"^^xsd:string .
+
+isbn13:9788440699473 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9788440699473" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9788440699473"^^xsd:string .
+
+isbn13:9788466306799 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9788466306799" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9788466306799"^^xsd:string .
+
+isbn13:9788466617116 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9788466617116" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9788466617116"^^xsd:string .
+
+isbn13:9788466625128 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9788466625128" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9788466625128"^^xsd:string .
+
+isbn13:9789685270885 a lib:Identifier,
+        owl:NamedIndividual ;
+    rdfs:label "ISBN-13 9789685270885" ;
+    lib:hasScheme lib:ISBN13Scheme ;
+    lib:identifierValue "9789685270885"^^xsd:string .
+
+publisher:algonquin-books a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Algonquin Books" ;
+    schema:name "Algonquin Books"^^xsd:string .
+
+publisher:anagrama a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Anagrama" ;
+    schema:name "Anagrama"^^xsd:string .
+
+publisher:black-dog-leventhal-publishers a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Black Dog & Leventhal Publishers" ;
+    schema:name "Black Dog & Leventhal Publishers"^^xsd:string .
+
+publisher:bloomsbury a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Bloomsbury" ;
+    schema:name "Bloomsbury"^^xsd:string .
+
+publisher:byblos a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Byblos" ;
+    schema:name "Byblos"^^xsd:string .
+
+publisher:debolsillo a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Debolsillo" ;
+    schema:name "Debolsillo"^^xsd:string .
+
+publisher:digital-manga-publishing a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Digital Manga Publishing" ;
+    schema:name "Digital Manga Publishing"^^xsd:string .
+
+publisher:everyman-s-library a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Everyman's Library" ;
+    schema:name "Everyman's Library"^^xsd:string .
+
+publisher:hard-press a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Hard Press" ;
+    schema:name "Hard Press"^^xsd:string .
+
+publisher:jove a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Jove" ;
+    schema:name "Jove"^^xsd:string .
+
+publisher:le-livre-de-poche a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Le Livre de Poche" ;
+    schema:name "Le Livre de Poche"^^xsd:string .
+
+publisher:lectorum a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Lectorum" ;
+    schema:name "Lectorum"^^xsd:string .
+
+publisher:library-of-america a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Library of America" ;
+    schema:name "Library of America"^^xsd:string .
+
+publisher:little-brown-books-for-young-readers a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Little Brown Books for Young Readers" ;
+    schema:name "Little Brown Books for Young Readers"^^xsd:string .
+
+publisher:mariner-books a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Mariner Books" ;
+    schema:name "Mariner Books"^^xsd:string .
+
+publisher:nelson-current a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Nelson Current" ;
+    schema:name "Nelson Current"^^xsd:string .
+
+publisher:picador-usa a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Picador USA" ;
+    schema:name "Picador USA"^^xsd:string .
+
+publisher:planeta a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Planeta" ;
+    schema:name "Planeta"^^xsd:string .
+
+publisher:plaza-janes a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Plaza & Janés" ;
+    schema:name "Plaza & Janés"^^xsd:string .
+
+publisher:puffin a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Puffin" ;
+    schema:name "Puffin"^^xsd:string .
+
+publisher:punto-de-lectura a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Punto de Lectura" ;
+    schema:name "Punto de Lectura"^^xsd:string .
+
+publisher:scribner a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Scribner" ;
+    schema:name "Scribner"^^xsd:string .
+
+publisher:signet a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Signet" ;
+    schema:name "Signet"^^xsd:string .
+
+publisher:vintage-classics a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Vintage Classics" ;
+    schema:name "Vintage Classics"^^xsd:string .
+
+publisher:viz-media a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "VIZ Media" ;
+    schema:name "VIZ Media"^^xsd:string .
+
+publisher:warner-books a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Warner Books" ;
+    schema:name "Warner Books"^^xsd:string .
+
+publisher:william-morrow a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "William Morrow" ;
+    schema:name "William Morrow"^^xsd:string .
+
+author:fyodor-dostoyevsky a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Fyodor Dostoyevsky" ;
+    schema:name "Fyodor Dostoyevsky"^^xsd:string .
+
+author:juan-rulfo a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Juan Rulfo" ;
+    schema:name "Juan Rulfo"^^xsd:string .
+
+author:peter-straub a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Peter Straub" ;
+    schema:name "Peter Straub"^^xsd:string .
+
+language:it a lib:Language,
+        owl:NamedIndividual ;
+    rdfs:label "Italian" ;
+    lib:languageCode "it"^^xsd:string .
+
+publisher:ballantine-books a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Ballantine Books" ;
+    schema:name "Ballantine Books"^^xsd:string .
+
+publisher:dial-press-trade-paperback a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Dial Press Trade Paperback" ;
+    schema:name "Dial Press Trade Paperback"^^xsd:string .
+
+publisher:ediciones-b a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Ediciones B" ;
+    schema:name "Ediciones B"^^xsd:string .
+
+publisher:gallimard a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Gallimard" ;
+    schema:name "Gallimard"^^xsd:string .
+
+publisher:harperone a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "HarperOne" ;
+    schema:name "HarperOne"^^xsd:string .
+
+publisher:oxford-university-press a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Oxford University Press" ;
+    schema:name "Oxford University Press"^^xsd:string .
+
+publisher:vintage a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Vintage" ;
+    schema:name "Vintage"^^xsd:string .
+
+author:jane-austen a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Jane Austen" ;
+    schema:name "Jane Austen"^^xsd:string .
+
+author:stephen-j-dubner a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Stephen J. Dubner" ;
+    schema:name "Stephen J. Dubner"^^xsd:string .
+
+author:stephen-king a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Stephen King" ;
+    schema:name "Stephen King"^^xsd:string .
+
+author:steven-d-levitt a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "Steven D. Levitt" ;
+    schema:name "Steven D. Levitt"^^xsd:string .
+
+publisher:oxford-university-press-usa a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Oxford University Press USA" ;
+    schema:name "Oxford University Press USA"^^xsd:string .
+
+language:fr a lib:Language,
+        owl:NamedIndividual ;
+    rdfs:label "French" ;
+    lib:languageCode "fr"^^xsd:string .
+
+publisher:scholastic a lib:Publisher,
+        owl:NamedIndividual ;
+    rdfs:label "Scholastic" ;
+    schema:name "Scholastic"^^xsd:string .
+
+author:j-k-rowling a lib:Author,
+        owl:NamedIndividual ;
+    rdfs:label "J.K. Rowling" ;
+    schema:name "J.K. Rowling"^^xsd:string .
+
+language:es a lib:Language,
+        owl:NamedIndividual ;
+    rdfs:label "Spanish" ;
+    lib:languageCode "es"^^xsd:string .
+
+language:en a lib:Language,
+        owl:NamedIndividual ;
+    rdfs:label "English" ;
+    lib:languageCode "en"^^xsd:string .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( author:stephen-j-dubner author:steven-d-levitt ) .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( language:en language:es language:fr language:it ) .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( author:peter-straub author:stephen-king ) .
+

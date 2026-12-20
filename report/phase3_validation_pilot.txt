@@ -1,0 +1,105 @@
+Validating rdf\books_pilot.ttl against data\clean\pilot_50.csv (50 rows)
+
+=== 1. Counts ===
+  triples                1848
+  BookEdition            50  OK
+  Author                 40
+  Publisher              36  OK
+  Language               4  OK
+  RatingSummary          50  OK
+  ISBN10Scheme           50 identifier nodes
+  ISBN13Scheme           50 identifier nodes
+
+=== 2. IRIs used in the data are declared in library.owl ===
+  29 ontology terms used; undeclared: none
+
+=== 3. Round trip: every CSV row read back from the RDF ===
+  50 rows x 11 fields compared; mismatches: 0
+
+=== 4. Spot check (5 editions as Turtle - compare with the CSV by eye) ===
+
+  CSV: 1 | Harry Potter and the Half-Blood Prince (Harry Potter #6) | J.K. Rowling | Scholastic | en | 652 p | 4.57 (2095690) | 2006-09-16 | 0439785960 / 9780439785969
+    edition:1 a lib:BookEdition,
+            owl:NamedIndividual ;
+        rdfs:label "Harry Potter and the Half-Blood Prince (Harry Potter #6)" ;
+        lib:goodreadsId "1"^^xsd:string ;
+        lib:hasISBN10 isbn10:0439785960 ;
+        lib:hasISBN13 isbn13:9780439785969 ;
+        lib:hasRatingSummary <http://example.org/library/edition/1/rating> ;
+        dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+        dcterms:title "Harry Potter and the Half-Blood Prince (Harry Potter #6)"^^xsd:string ;
+        schema:author author:j-k-rowling ;
+        schema:datePublished "2006-09-16T00:00:00"^^xsd:dateTime ;
+        schema:inLanguage language:en ;
+        schema:numberOfPages 652 ;
+        schema:publisher publisher:scholastic .
+    <http://example.org/library/edition/1/rating> a lib:RatingSummary,
+            owl:NamedIndividual ;
+        rdfs:label "Rating summary of Harry Potter and the Half-Blood Prince (Harry Potter #6)" ;
+        schema:ratingCount 2095690 ;
+        schema:ratingValue 4.57 ;
+        schema:reviewCount 27591 .
+
+  CSV: 1202 | Freakonomics: A Rogue Economist Explores the Hidden Side of Everything | Steven D. Levitt/Stephen J. Dubner | William Morrow | en | 320 p | 3.97 (628745) | 2006-10-17 | 0061234001 / 9780061234002
+    edition:1202 a lib:BookEdition,
+            owl:NamedIndividual ;
+        rdfs:label "Freakonomics: A Rogue Economist Explores the Hidden Side of Everything" ;
+        lib:goodreadsId "1202"^^xsd:string ;
+        lib:hasISBN10 isbn10:0061234001 ;
+        lib:hasISBN13 isbn13:9780061234002 ;
+        lib:hasRatingSummary <http://example.org/library/edition/1202/rating> ;
+        dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+        dcterms:title "Freakonomics: A Rogue Economist Explores the Hidden Side of Everything"^^xsd:string ;
+        schema:author author:stephen-j-dubner,
+            author:steven-d-levitt ;
+        schema:datePublished "2006-10-17T00:00:00"^^xsd:dateTime ;
+        schema:inLanguage language:en ;
+        schema:numberOfPages 320 ;
+        schema:publisher publisher:william-morrow .
+    <http://example.org/library/edition/1202/rating> a lib:RatingSummary,
+            owl:NamedIndividual ;
+        rdfs:label "Rating summary of Freakonomics: A Rogue Economist Explores the Hidden Side of Everything" ;
+        schema:ratingCount 628745 ;
+        schema:ratingValue 3.97 ;
+        schema:reviewCount 13034 .
+
+  CSV: 4997 | La Jeune fille à la perle | Tracy Chevalier | Gallimard | fr | 313 p | 3.88 (618) | 2002-03-16 | 2070417948 / 9782070417940
+    edition:4997 a lib:BookEdition,
+            owl:NamedIndividual ;
+        rdfs:label "La Jeune fille à la perle" ;
+        lib:goodreadsId "4997"^^xsd:string ;
+        lib:hasISBN10 isbn10:2070417948 ;
+        lib:hasISBN13 isbn13:9782070417940 ;
+        lib:hasRatingSummary <http://example.org/library/edition/4997/rating> ;
+        dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+        dcterms:title "La Jeune fille à la perle"^^xsd:string ;
+        schema:author author:tracy-chevalier ;
+        schema:datePublished "2002-03-16T00:00:00"^^xsd:dateTime ;
+        schema:inLanguage language:fr ;
+        schema:numberOfPages 313 ;
+        schema:publisher publisher:gallimard .
+    <http://example.org/library/edition/4997/rating> a lib:RatingSummary,
+            owl:NamedIndividual ;
+        rdfs:label "Rating summary of La Jeune fille à la perle" ;
+        schema:ratingCount 618 ;
+        schema:ratingValue 3.88 ;
+        schema:reviewCount 38 .
+
+=== 5. HermiT reasoner on library.owl + data ===
+  Consistent: YES
+
+  Derived class        inferred expected
+  ShortEdition                7        7  OK
+  MediumEdition              23       23  OK
+  LongEdition                20       20  OK
+  CompactEdition             30       30  OK
+  HighlyRatedEdition         33       33  OK
+  PopularEdition             34       34  OK
+  RecommendedEdition         26       26  OK
+  MultiAuthorEdition          3        3  OK
+  EnglishEdition             37       37  OK
+  NonEnglishEdition          13       13  OK
+  Identifier nodes inferred as ISBN13Identifier: 50
+  Identifier nodes inferred as ISBN10Identifier: 50
+
+OVERALL: PASS

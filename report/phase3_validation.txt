@@ -1,0 +1,149 @@
+Validating rdf\books.ttl against data\clean\books_clean.csv (800 rows)
+
+=== 1. Counts ===
+  triples                26457
+  BookEdition            800  OK
+  Author                 286
+  Publisher              300  OK
+  Language               14  OK
+  RatingSummary          800  OK
+  ISBN10Scheme           800 identifier nodes
+  ISBN13Scheme           800 identifier nodes
+
+=== 2. IRIs used in the data are declared in library.owl ===
+  29 ontology terms used; undeclared: none
+
+=== 3. Round trip: every CSV row read back from the RDF ===
+  800 rows x 11 fields compared; mismatches: 0
+
+=== 4. Spot check (5 editions as Turtle - compare with the CSV by eye) ===
+
+  CSV: 1 | Harry Potter and the Half-Blood Prince (Harry Potter #6) | J.K. Rowling | Scholastic | en | 652 p | 4.57 (2095690) | 2006-09-16 | 0439785960 / 9780439785969
+    edition:1 a lib:BookEdition,
+            owl:NamedIndividual ;
+        rdfs:label "Harry Potter and the Half-Blood Prince (Harry Potter #6)" ;
+        lib:goodreadsId "1"^^xsd:string ;
+        lib:hasISBN10 isbn10:0439785960 ;
+        lib:hasISBN13 isbn13:9780439785969 ;
+        lib:hasRatingSummary <http://example.org/library/edition/1/rating> ;
+        dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+        dcterms:title "Harry Potter and the Half-Blood Prince (Harry Potter #6)"^^xsd:string ;
+        schema:author author:j-k-rowling ;
+        schema:datePublished "2006-09-16T00:00:00"^^xsd:dateTime ;
+        schema:inLanguage language:en ;
+        schema:numberOfPages 652 ;
+        schema:publisher publisher:scholastic .
+    <http://example.org/library/edition/1/rating> a lib:RatingSummary,
+            owl:NamedIndividual ;
+        rdfs:label "Rating summary of Harry Potter and the Half-Blood Prince (Harry Potter #6)" ;
+        schema:ratingCount 2095690 ;
+        schema:ratingValue 4.57 ;
+        schema:reviewCount 27591 .
+
+  CSV: 1202 | Freakonomics: A Rogue Economist Explores the Hidden Side of Everything | Steven D. Levitt/Stephen J. Dubner | William Morrow | en | 320 p | 3.97 (628745) | 2006-10-17 | 0061234001 / 9780061234002
+    edition:1202 a lib:BookEdition,
+            owl:NamedIndividual ;
+        rdfs:label "Freakonomics: A Rogue Economist Explores the Hidden Side of Everything" ;
+        lib:goodreadsId "1202"^^xsd:string ;
+        lib:hasISBN10 isbn10:0061234001 ;
+        lib:hasISBN13 isbn13:9780061234002 ;
+        lib:hasRatingSummary <http://example.org/library/edition/1202/rating> ;
+        dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+        dcterms:title "Freakonomics: A Rogue Economist Explores the Hidden Side of Everything"^^xsd:string ;
+        schema:author author:stephen-j-dubner,
+            author:steven-d-levitt ;
+        schema:datePublished "2006-10-17T00:00:00"^^xsd:dateTime ;
+        schema:inLanguage language:en ;
+        schema:numberOfPages 320 ;
+        schema:publisher publisher:william-morrow .
+    <http://example.org/library/edition/1202/rating> a lib:RatingSummary,
+            owl:NamedIndividual ;
+        rdfs:label "Rating summary of Freakonomics: A Rogue Economist Explores the Hidden Side of Everything" ;
+        schema:ratingCount 628745 ;
+        schema:ratingValue 3.97 ;
+        schema:reviewCount 13034 .
+
+  CSV: 2885 | DEATH NOTE デスノート 1 | Tsugumi Ohba | 小学館 | ja | 195 p | 4.43 (227) | 2004-04-02 | 4088736214 / 9784088736211
+    edition:2885 a lib:BookEdition,
+            owl:NamedIndividual ;
+        rdfs:label "DEATH NOTE デスノート 1" ;
+        lib:goodreadsId "2885"^^xsd:string ;
+        lib:hasISBN10 isbn10:4088736214 ;
+        lib:hasISBN13 isbn13:9784088736211 ;
+        lib:hasRatingSummary <http://example.org/library/edition/2885/rating> ;
+        dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+        dcterms:title "DEATH NOTE デスノート 1"^^xsd:string ;
+        schema:author author:tsugumi-ohba ;
+        schema:datePublished "2004-04-02T00:00:00"^^xsd:dateTime ;
+        schema:inLanguage language:ja ;
+        schema:numberOfPages 195 ;
+        schema:publisher <http://example.org/library/publisher/%E5%B0%8F%E5%AD%A6%E9%A4%A8> .
+    <http://example.org/library/edition/2885/rating> a lib:RatingSummary,
+            owl:NamedIndividual ;
+        rdfs:label "Rating summary of DEATH NOTE デスノート 1" ;
+        schema:ratingCount 227 ;
+        schema:ratingValue 4.43 ;
+        schema:reviewCount 38 .
+
+  CSV: 80 | La Place de la Concorde Suisse | John McPhee | Farrar Straus & Giroux | fr | 160 p | 3.92 (698) | 1994-04-01 | 0374519323 / 9780374519322
+    edition:80 a lib:BookEdition,
+            owl:NamedIndividual ;
+        rdfs:label "La Place de la Concorde Suisse" ;
+        lib:goodreadsId "80"^^xsd:string ;
+        lib:hasISBN10 isbn10:0374519323 ;
+        lib:hasISBN13 isbn13:9780374519322 ;
+        lib:hasRatingSummary <http://example.org/library/edition/80/rating> ;
+        dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+        dcterms:title "La Place de la Concorde Suisse"^^xsd:string ;
+        schema:author author:john-mcphee ;
+        schema:datePublished "1994-04-01T00:00:00"^^xsd:dateTime ;
+        schema:inLanguage language:fr ;
+        schema:numberOfPages 160 ;
+        schema:publisher publisher:farrar-straus-giroux .
+    <http://example.org/library/edition/80/rating> a lib:RatingSummary,
+            owl:NamedIndividual ;
+        rdfs:label "Rating summary of La Place de la Concorde Suisse" ;
+        schema:ratingCount 698 ;
+        schema:ratingValue 3.92 ;
+        schema:reviewCount 52 .
+
+  CSV: 16 | The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy #1) | Douglas Adams | Random House Audio | en | 6 p | 4.22 (1266) | 2005-03-23 | 0739322206 / 9780739322208
+    edition:16 a lib:BookEdition,
+            owl:NamedIndividual ;
+        rdfs:label "The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy #1)" ;
+        lib:goodreadsId "16"^^xsd:string ;
+        lib:hasISBN10 isbn10:0739322206 ;
+        lib:hasISBN13 isbn13:9780739322208 ;
+        lib:hasRatingSummary <http://example.org/library/edition/16/rating> ;
+        dcterms:source "Goodreads-books (Kaggle, jealousleopard)"^^xsd:string ;
+        dcterms:title "The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy #1)"^^xsd:string ;
+        schema:author author:douglas-adams ;
+        schema:datePublished "2005-03-23T00:00:00"^^xsd:dateTime ;
+        schema:inLanguage language:en ;
+        schema:numberOfPages 6 ;
+        schema:publisher publisher:random-house-audio .
+    <http://example.org/library/edition/16/rating> a lib:RatingSummary,
+            owl:NamedIndividual ;
+        rdfs:label "Rating summary of The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy #1)" ;
+        schema:ratingCount 1266 ;
+        schema:ratingValue 4.22 ;
+        schema:reviewCount 253 .
+
+=== 5. HermiT reasoner on library.owl + data ===
+  Consistent: YES
+
+  Derived class        inferred expected
+  ShortEdition              188      188  OK
+  MediumEdition             461      461  OK
+  LongEdition               151      151  OK
+  CompactEdition            649      649  OK
+  HighlyRatedEdition        398      398  OK
+  PopularEdition            525      525  OK
+  RecommendedEdition        276      276  OK
+  MultiAuthorEdition          6        6  OK
+  EnglishEdition            618      618  OK
+  NonEnglishEdition         182      182  OK
+  Identifier nodes inferred as ISBN13Identifier: 800
+  Identifier nodes inferred as ISBN10Identifier: 800
+
+OVERALL: PASS

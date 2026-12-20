@@ -124,3 +124,46 @@ Explainer: `docs/phase-2-ontology.md`.
   - DL query for RecommendedEdition;
   - the inconsistency dialog;
   - the OntoGraf export.
+
+---
+
+## Phase 3 — CSV → RDF (2026-12-20)
+
+Scripts: `scripts/02_convert_to_rdf.py` (conversion), `scripts/check_rdf.py` (validation).
+Explainer and modelling decisions (3.4): `docs/phase-3-rdf-conversion.md`.
+Validation output: `report/phase3_validation_pilot.txt`, `report/phase3_validation.txt`.
+
+| | Pilot | Full |
+|---|---|---|
+| Rows in | 50 | 800 |
+| Triples | 1,848 | 26,457 |
+| Editions / rating summaries | 50 / 50 | 800 / 800 |
+| Verified authors | 40 | 286 |
+| Publishers | 36 | 300 |
+| Languages | 4 | 14 |
+| ISBN-13 / ISBN-10 nodes | 50 / 50 | 800 / 800 |
+| Multi-author editions | 3 | 6 |
+| Secondary contributors not asserted | 39 | 672 |
+
+- `ontology/library_with_data.owl` is now T-Box + 39 test individuals + 800 editions (27,116 triples).
+- **Validation (pilot):**
+  - all 50 rows round-trip with 0 mismatches over 11 fields;
+  - all IRIs used are declared in `library.owl`;
+  - HermiT is consistent;
+  - every derived class has exactly the expected members: Short 7, Medium 23, Long 20, Compact 30,
+    HighlyRated 33, Popular 34, Recommended 26, MultiAuthor 3, English 37, NonEnglish 13;
+  - all 100 ISBN nodes were classified by scheme.
+- **HermiT runtime grows faster than linear:** 50 rows 14 s, 100 rows 22 s, 200 rows 45 s,
+  400 rows 227 s (Java 8). The full 800 took 33 min and PASSED: consistent, and all 10 derived classes match the CSV exactly (Short 188, Medium 461, Long 151, Compact 649, HighlyRated 398, Popular 525, Recommended 276, MultiAuthor 6, English 618, NonEnglish 182). 0 round-trip mismatches over 800 rows. The likely cause is the inverse-functional
+  properties plus the nominals (`value en`, `oneOf`). GraphDB's OWL2-RL rule engine (Phase 4) handles
+  the full data quickly.
+- **Decisions:**
+  - ISBNs are read as text: 552 ISBN-10s start with 0, and 79 end in X.
+  - Slugs are accent-folded. 小学館 is percent-encoded, not romanised.
+  - There are no slug collisions.
+- **Decision (2026-12-20): keep** the 12 audiobook editions (2–16 "pages"). They are real Goodreads
+  records; the reasoner classifies them ShortEdition, which is reported as a known limitation of the
+  source page counts.
+- **Screenshots to take:** in Protégé, open `library_with_data.owl`, then show `edition/1` and
+  `edition/12070` with their inferred types. Reasoning over the full file is slow, so the
+  test-individuals file is fine for screenshots.
