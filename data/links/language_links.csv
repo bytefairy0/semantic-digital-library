@@ -1,0 +1,15 @@
+﻿language_uri,code,name,qid,wikidata_label,checked_by,all_items_with_this_code
+http://example.org/library/language/ar,ar,Arabic,Q13955,Arabic,exact ISO 639 code match,Q13955 Arabic
+http://example.org/library/language/de,de,German,Q188,German,exact ISO 639 code match,Q188 German
+http://example.org/library/language/en,en,English,Q1860,English,exact ISO 639 code match,Q1860 English
+http://example.org/library/language/enm,enm,Middle English,Q36395,Middle English,exact ISO 639 code match,Q36395 Middle English
+http://example.org/library/language/es,es,Spanish,Q1321,Spanish,exact ISO 639 code match,Q1321 Spanish
+http://example.org/library/language/fr,fr,French,Q150,French,exact ISO 639 code match,Q150 French
+http://example.org/library/language/grc,grc,Ancient Greek,Q35497,Ancient Greek,exact ISO 639 code match,Q35497 Ancient Greek
+http://example.org/library/language/it,it,Italian,Q652,Italian,exact ISO 639 code match,Q652 Italian
+http://example.org/library/language/ja,ja,Japanese,Q5287,Japanese,exact ISO 639 code match,Q5287 Japanese
+http://example.org/library/language/la,la,Latin,Q397,Latin,exact ISO 639 code match,Q397 Latin
+http://example.org/library/language/pt,pt,Portuguese,Q5146,Portuguese,exact ISO 639 code match,Q5146 Portuguese
+http://example.org/library/language/ru,ru,Russian,Q7737,Russian,exact ISO 639 code match,Q7737 Russian
+http://example.org/library/language/sv,sv,Swedish,Q9027,Swedish,exact ISO 639 code match,Q9027 Swedish
+http://example.org/library/language/tr,tr,Turkish,Q256,Turkish,exact ISO 639 code match,Q256 Turkish

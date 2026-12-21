@@ -43,12 +43,12 @@ Goal: `rdf/books.ttl` from a re-runnable script.
 - [x] **(manual)** Protégé screenshots of inferred types on converted editions (`report/figures/protege/phase3_*.png`)
 - [ ] **M3 package ready** (ontology files, test individuals, books.ttl, script, write-up)
 
-## Phase 4 — Wikidata linking + GraphDB (M4)
-- [ ] 4.1 Export distinct authors; `03_link_wikidata.py` candidate QIDs via `wbsearchentities`
-- [ ] 4.2 Manual verification CSV (author_uri, qid, checked_by) for 30–50 authors
-- [ ] 4.3 `rdf/links_wikidata.ttl` (authors + languages)
-- [ ] 4.4 GraphDB repo `semantic-library` (OWL2-RL), import ontology → data → links
-- [ ] 4.5 Endpoint + visual-graph screenshots
+## Phase 4 — Wikidata linking + GraphDB (M4) — see `docs/phase-4-wikidata-graphdb.md`
+- [x] 4.1 `03_link_wikidata.py find`: 50 authors, candidate QIDs with evidence → `data/links/author_links.csv`
+- [x] 4.2 **(manual)** All 50 author matches reviewed and confirmed by Qurat (`data/links/author_links.csv`)
+- [x] 4.3 `rdf/links_wikidata.ttl`: 64 `owl:sameAs` links (50 authors + 14 languages)
+- [x] 4.4 GraphDB repo `semantic-library` (OWL2-RL): ontology → books → links imported (`scripts/setup_graphdb.py`), endpoint tested
+- [ ] 4.5 **(manual)** Endpoint + visual-graph screenshots
 
 ## Phase 5 — SPARQL for all 12 CQs (M4)
 - [ ] 5.1 Expected answers written first (from CSV)

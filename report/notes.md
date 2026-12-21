@@ -155,8 +155,8 @@ Validation output: `report/phase3_validation_pilot.txt`, `report/phase3_validati
   - all 100 ISBN nodes were classified by scheme.
 - **HermiT runtime grows faster than linear:** 50 rows 14 s, 100 rows 22 s, 200 rows 45 s,
   400 rows 227 s (Java 8). The full 800 took 33 min and PASSED: consistent, and all 10 derived classes match the CSV exactly (Short 188, Medium 461, Long 151, Compact 649, HighlyRated 398, Popular 525, Recommended 276, MultiAuthor 6, English 618, NonEnglish 182). 0 round-trip mismatches over 800 rows. The likely cause is the inverse-functional
-  properties plus the nominals (`value en`, `oneOf`). GraphDB's OWL2-RL rule engine (Phase 4) handles
-  the full data quickly.
+  properties plus the nominals (`value en`, `oneOf`). GraphDB's OWL2-RL
+  (Phase 4) is a weaker rule-based profile and does not replace this check.
 - **Decisions:**
   - ISBNs are read as text: 552 ISBN-10s start with 0, and 79 end in X.
   - Slugs are accent-folded. 小学館 is percent-encoded, not romanised.
@@ -174,3 +174,20 @@ Validation output: `report/phase3_validation_pilot.txt`, `report/phase3_validati
     618 < 1,000).
   - `phase3_audiobook_short.png`: The Old Man and the Sea (audiobook, 3 "pages") → English, Short.
     This is the known limitation.
+
+---
+
+## Phase 4 — Wikidata links + GraphDB (started 2026-12-22)
+
+Scripts: `scripts/03_link_wikidata.py` (find / build), `scripts/setup_graphdb.py`.
+Explainer: `docs/phase-4-wikidata-graphdb.md`.
+
+- **Author candidates:** 50 authors searched, 144 Wikidata candidates looked at. All 50 have exactly one
+  writer with at least one of our book titles on Wikidata. The list of matches was
+  reviewed and confirmed by Qurat on 2026-12-22, so all 50 are linked (64 links with the languages).
+- **Languages:** 14 of 14 linked by exact ISO 639 code.
+- **GraphDB:** version 12.0.0; repository `semantic-library` created with OWL2-RL and `owl:sameAs`
+  reasoning on. Imported 396 (ontology) + 26,457 (books) + 64 (links) triples: 26,915 distinct asserted,
+  50,127 with inference.
+- **Confirmed after import:** OWL2-RL infers EnglishEdition (618) and ISBN10/13Identifier (800 each),
+  but not the page, rating, multi-author and non-English classes. Decide in Phase 5 how CQ6-CQ8 get them (e.g. load HermiT's inferred types).

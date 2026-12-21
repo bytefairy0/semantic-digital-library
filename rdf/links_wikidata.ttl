@@ -1,0 +1,131 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<http://example.org/library/author/agatha-christie> owl:sameAs wd:Q35064 .
+
+<http://example.org/library/author/albert-camus> owl:sameAs wd:Q34670 .
+
+<http://example.org/library/author/anne-rice> owl:sameAs wd:Q184785 .
+
+<http://example.org/library/author/antoine-de-saint-exupery> owl:sameAs wd:Q2908 .
+
+<http://example.org/library/author/c-s-lewis> owl:sameAs wd:Q9204 .
+
+<http://example.org/library/author/carlos-ruiz-zafon> owl:sameAs wd:Q296752 .
+
+<http://example.org/library/author/charles-bukowski> owl:sameAs wd:Q76409 .
+
+<http://example.org/library/author/charles-dickens> owl:sameAs wd:Q5686 .
+
+<http://example.org/library/author/dan-brown> owl:sameAs wd:Q7345 .
+
+<http://example.org/library/author/dan-simmons> owl:sameAs wd:Q297538 .
+
+<http://example.org/library/author/douglas-adams> owl:sameAs wd:Q42 .
+
+<http://example.org/library/author/ernest-hemingway> owl:sameAs wd:Q23434 .
+
+<http://example.org/library/author/franz-kafka> owl:sameAs wd:Q905 .
+
+<http://example.org/library/author/fyodor-dostoyevsky> owl:sameAs wd:Q991 .
+
+<http://example.org/library/author/gabriel-garcia-marquez> owl:sameAs wd:Q5878 .
+
+<http://example.org/library/author/geoffrey-chaucer> owl:sameAs wd:Q5683 .
+
+<http://example.org/library/author/george-orwell> owl:sameAs wd:Q3335 .
+
+<http://example.org/library/author/haruki-murakami> owl:sameAs wd:Q134798 .
+
+<http://example.org/library/author/herman-melville> owl:sameAs wd:Q4985 .
+
+<http://example.org/library/author/hermann-hesse> owl:sameAs wd:Q25973 .
+
+<http://example.org/library/author/hirohiko-araki> owl:sameAs wd:Q719354 .
+
+<http://example.org/library/author/isabel-allende> owl:sameAs wd:Q83566 .
+
+<http://example.org/library/author/j-k-rowling> owl:sameAs wd:Q34660 .
+
+<http://example.org/library/author/j-r-r-tolkien> owl:sameAs wd:Q892 .
+
+<http://example.org/library/author/jane-austen> owl:sameAs wd:Q36322 .
+
+<http://example.org/library/author/jose-saramago> owl:sameAs wd:Q37060 .
+
+<http://example.org/library/author/juan-rulfo> owl:sameAs wd:Q200661 .
+
+<http://example.org/library/author/kurt-vonnegut-jr> owl:sameAs wd:Q49074 .
+
+<http://example.org/library/author/leo-tolstoy> owl:sameAs wd:Q7243 .
+
+<http://example.org/library/author/marguerite-duras> owl:sameAs wd:Q153248 .
+
+<http://example.org/library/author/mark-twain> owl:sameAs wd:Q7245 .
+
+<http://example.org/library/author/neil-gaiman> owl:sameAs wd:Q210059 .
+
+<http://example.org/library/author/p-g-wodehouse> owl:sameAs wd:Q207515 .
+
+<http://example.org/library/author/paulo-coelho> owl:sameAs wd:Q12881 .
+
+<http://example.org/library/author/peter-straub> owl:sameAs wd:Q364189 .
+
+<http://example.org/library/author/ricardo-piglia> owl:sameAs wd:Q583814 .
+
+<http://example.org/library/author/roald-dahl> owl:sameAs wd:Q25161 .
+
+<http://example.org/library/author/sophocles> owl:sameAs wd:Q7235 .
+
+<http://example.org/library/author/stephen-j-dubner> owl:sameAs wd:Q454515 .
+
+<http://example.org/library/author/stephen-king> owl:sameAs wd:Q39829 .
+
+<http://example.org/library/author/steven-d-levitt> owl:sameAs wd:Q730969 .
+
+<http://example.org/library/author/terry-pratchett> owl:sameAs wd:Q46248 .
+
+<http://example.org/library/author/toni-morrison> owl:sameAs wd:Q72334 .
+
+<http://example.org/library/author/tsugumi-ohba> owl:sameAs wd:Q558858 .
+
+<http://example.org/library/author/umberto-eco> owl:sameAs wd:Q12807 .
+
+<http://example.org/library/author/virginia-woolf> owl:sameAs wd:Q40909 .
+
+<http://example.org/library/author/vladimir-nabokov> owl:sameAs wd:Q36591 .
+
+<http://example.org/library/author/voltaire> owl:sameAs wd:Q9068 .
+
+<http://example.org/library/author/william-shakespeare> owl:sameAs wd:Q692 .
+
+<http://example.org/library/author/yumi-hotta> owl:sameAs wd:Q263303 .
+
+<http://example.org/library/language/ar> owl:sameAs wd:Q13955 .
+
+<http://example.org/library/language/de> owl:sameAs wd:Q188 .
+
+<http://example.org/library/language/en> owl:sameAs wd:Q1860 .
+
+<http://example.org/library/language/enm> owl:sameAs wd:Q36395 .
+
+<http://example.org/library/language/es> owl:sameAs wd:Q1321 .
+
+<http://example.org/library/language/fr> owl:sameAs wd:Q150 .
+
+<http://example.org/library/language/grc> owl:sameAs wd:Q35497 .
+
+<http://example.org/library/language/it> owl:sameAs wd:Q652 .
+
+<http://example.org/library/language/ja> owl:sameAs wd:Q5287 .
+
+<http://example.org/library/language/la> owl:sameAs wd:Q397 .
+
+<http://example.org/library/language/pt> owl:sameAs wd:Q5146 .
+
+<http://example.org/library/language/ru> owl:sameAs wd:Q7737 .
+
+<http://example.org/library/language/sv> owl:sameAs wd:Q9027 .
+
+<http://example.org/library/language/tr> owl:sameAs wd:Q256 .
+
