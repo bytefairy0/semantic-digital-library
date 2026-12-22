@@ -29,7 +29,7 @@ Source documents (read these when in doubt — they are the spec):
    It covers: what the phase does, why it matters for KRR, how to run it, the steps, the outputs, known
    limitations, and the viva angle. Keep it simple enough for the whole team to explain.
    Existing: `docs/phase-0-setup.md`, `docs/phase-1-data-preparation.md`, `docs/phase-2-ontology.md`, `phase-3-rdf-conversion.md`,
-   `phase-4-wikidata-graphdb.md`, `phase-5-sparql-queries.md`, `phase-6-reasoning-visualisation.md`.
+   `phase-4-wikidata-graphdb.md`, `phase-5-sparql-queries.md`, `phase-6-reasoning-visualisation.md`, `phase-7-streamlit-app.md`.
 
 ## Environment
 - Python venv: `.venv/` (Python 3.14). Activate with `source .venv/bin/activate`, or call `.venv/bin/python`.
@@ -49,7 +49,7 @@ scripts/             00_download.sh, 01_clean.py, build_ontology.py, check_ontol
                      04_queries.py, 05_reasoning.py, 06_charts.py
 rdf/                 books.ttl, links_wikidata.ttl, inferred_hermit.ttl, inferred_swrl.ttl
 queries/             cq01.rq ... cq12.rq  (question as a comment on line 1)
-app/                 app.py (Streamlit bonus)
+app/                 app.py (Streamlit bonus; theme in .streamlit/config.toml)
 report/              report notes, figures/ (screenshots, charts)
 ```
 

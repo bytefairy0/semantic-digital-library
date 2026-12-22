@@ -252,3 +252,16 @@ Explainer: `docs/phase-5-sparql-queries.md`. Queries: `queries/cq01–cq12.rq`.
   Spanish 91, French 48…), average rating of the 12 biggest publishers (Dover 4.10 … Simon &
   Schuster 3.84), derived-class sizes (all inferred).
 - **Screenshot to take (optional):** Protégé SWRLTab with the rule.
+
+## Phase 7 — Streamlit app (2026-12-22)
+- `app/app.py`, run with `.venv/bin/streamlit run app/app.py` → http://localhost:8501. Back end:
+  GraphDB, or local RDFLib automatically if GraphDB is down.
+- 5 tabs: Search (incl. inferred-class filter), Edition & reasoning (asserted / HermiT / OWL2-RL
+  classes with the reason), Authors & Wikidata (live federated facts + SWRL badge), the 12 CQs,
+  Overview.
+- **Tested in both modes:** rowling 17 → + Recommended 14 (CSV agrees), French 48, CQ6 6 rows; an
+  injection string matched 0 rows.
+- **Wikidata author card:** the first version took 40 s (OPTIONALs multiplied into a cross product).
+  One sub-select per fact brought it to 1.5 s.
+- **Screenshots:** `report/figures/app/`. Design: palette cream/mauve/peach/sage/brown, Cormorant
+  Garamond + Nunito Sans.

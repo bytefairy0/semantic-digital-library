@@ -69,6 +69,6 @@ Goal: `rdf/books.ttl` from a re-runnable script.
 - [ ] (optional, manual) Protégé SWRLTab screenshot → `report/figures/protege/phase6_swrl_rule.png`
 
 ## Phase 7 — Bonus app, report, viva (M4)
-- [ ] 7.1 Streamlit app (`app/app.py`) on GraphDB endpoint
+- [x] 7.1 Streamlit app (`app/app.py`) on GraphDB endpoint (+ local RDFLib fallback); 5 tabs, tested in both modes — see `docs/phase-7-streamlit-app.md`
 - [ ] 7.2 Final report (10 sections per workflow guide)
 - [ ] 7.3 Slides + demo rehearsal + viva prep (open world, sameAs, inference, federation)

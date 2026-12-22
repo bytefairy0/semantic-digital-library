@@ -1,0 +1,30 @@
+# Streamlit theme for app/app.py — palette: cream #FBEED2, mauve #AA817E, peach #FCCEAB,
+# sage #A19D70, brown #504027. Fonts: Cormorant Garamond (headings) + Nunito Sans (body), Google Fonts.
+[theme]
+base = "light"
+primaryColor = "#AA817E"
+backgroundColor = "#FBEED2"
+secondaryBackgroundColor = "#F8DFC2"
+textColor = "#504027"
+linkColor = "#8A5F5B"
+borderColor = "#E4C9A8"
+baseRadius = "0.75rem"
+font = "Nunito Sans:https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,300..800;1,6..12,400&display=swap"
+headingFont = "Cormorant Garamond:https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap"
+codeFont = "monospace"
+showSidebarBorder = false
+
+[theme.sidebar]
+backgroundColor = "#504027"
+secondaryBackgroundColor = "#655236"
+textColor = "#FBEED2"
+borderColor = "#6E5B3E"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
