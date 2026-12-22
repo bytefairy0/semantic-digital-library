@@ -1,0 +1,290 @@
+@prefix lib: <http://example.org/library#> .
+
+<http://example.org/library/author/agatha-christie> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/alain-de-botton> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/albert-camus> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/alex-kotlowitz> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/alexander-mccall-smith> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/antoine-de-saint-exupery> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/arthur-conan-doyle> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/arthur-golden> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/arturo-perez-reverte> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/augustine-of-hippo> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/barry-hughart> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/bill-bryson> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/bill-watterson> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/bob-woodward> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/brenda-joyce> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/c-s-lewis> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/carlos-ruiz-zafon> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/charles-baudelaire> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/charles-dickens> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/charles-todd> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/charlotte-bronte> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/chiho-saito> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/cynthia-rylant> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/dan-simmons> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/dante-alighieri> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/david-gemmell> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/david-r-george-iii> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/david-s-reynolds> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/david-weisman> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/deborah-spungen> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/devra-davis> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/donald-barthelme> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/donald-spoto> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/doreen-cronin> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/douglas-adams> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/e-b-white> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/edmond-rostand> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/emile-zola> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/ernest-hemingway> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/ernesto-sabato> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/frank-herbert> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/franz-kafka> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/frederick-k-goodwin> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/frederick-p-brooks-jr> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/friedrich-nietzsche> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/fyodor-dostoyevsky> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/gabriel-garcia-marquez> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/geoffrey-chaucer> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/george-orwell> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/grant-morrison> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/haruki-murakami> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/hayao-miyazaki> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/helene-greven-borde> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/henry-miller> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/herman-melville> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/hermann-hesse> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/hirohiko-araki> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/honore-de-balzac> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/howard-zinn> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/iain-m-banks> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/irvine-welsh> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/isaac-asimov> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/isaac-bashevis-singer> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/isabel-allende> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/j-k-rowling> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/j-r-r-tolkien> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/james-a-michener> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/jane-austen> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/jean-m-auel> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/jean-sasson> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/joanna-weaver> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/john-sandford> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/jorge-luis-borges> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/jose-saramago> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/joseph-campbell> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/juan-rulfo> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/julia-child> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/juliette-benzoni> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/junji-ito> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/kate-dicamillo> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/knut-hamsun> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/kurt-vonnegut-jr> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/kyoko-hikawa> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/l-a-banks> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/laurell-k-hamilton> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/leo-tolstoy> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/lewis-carroll> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/louise-desalvo> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/marcel-proust> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/mark-twain> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/maya-angelou> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/michael-connelly> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/michael-crichton> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/muhammad-yunus> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/neal-stephenson> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/neil-gaiman> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/nicholas-sparks> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/nikolai-gogol> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/noah-gordon> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/nora-roberts> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/orson-scott-card> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/oscar-wilde> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/p-g-wodehouse> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/pat-conroy> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/patrick-suskind> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/paul-bowles> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/peter-straub> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/philip-k-dick> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/philip-pullman> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/plato> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/reinaldo-arenas> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/ricardo-piglia> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/richard-dawkins> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/richard-m-weaver> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/roald-dahl> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/rohinton-mistry> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/ron-chernow> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/rose-a-zimbardo> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/roy-mckie> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/s-e-hinton> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/sam-shepard> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/sarah-susanka> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/satoru-kannagi> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/sigrid-undset> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/simone-de-beauvoir> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/sophocles> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/stephen-king> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/steven-c-hayes> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/stuart-gilbert> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/stuart-russell> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/susan-nanus> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/tamora-pierce> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/terry-pratchett> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/tite-kubo> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/toni-morrison> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/tsugumi-ohba> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/umberto-eco> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/virginia-woolf> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/vladimir-nabokov> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/voltaire> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/wilfred-owen> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/william-j-bennett> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/william-shakespeare> a lib:AcclaimedAuthor .
+
+<http://example.org/library/author/yumi-hotta> a lib:AcclaimedAuthor .
+

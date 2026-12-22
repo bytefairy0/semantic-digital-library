@@ -48,20 +48,25 @@ Goal: `rdf/books.ttl` from a re-runnable script.
 - [x] 4.2 **(manual)** All 50 author matches reviewed and confirmed by Qurat (`data/links/author_links.csv`)
 - [x] 4.3 `rdf/links_wikidata.ttl`: 64 `owl:sameAs` links (50 authors + 14 languages)
 - [x] 4.4 GraphDB repo `semantic-library` (OWL2-RL): ontology → books → links imported (`scripts/setup_graphdb.py`), endpoint tested
-- [ ] 4.5 **(manual)** Endpoint + visual-graph screenshots
+- [x] 4.5 **(manual)** Endpoint + visual-graph screenshots (`report/figures/graphdb/phase4_*.png`)
 
-## Phase 5 — SPARQL for all 12 CQs (M4)
-- [ ] 5.1 Expected answers written first (from CSV)
-- [ ] 5.2 `queries/cq01–cq05, cq09` local
-- [ ] 5.3 `cq06–cq08` reasoning (inferred on/off screenshots)
-- [ ] 5.4 `cq10–cq12` federated (Wikidata SERVICE)
-- [ ] 5.5 `04_queries.py` runs all via SPARQLWrapper/RDFLib; results table (CQ, file, expected, actual, pass/fail)
+## Phase 5 — SPARQL for all 12 CQs (M4) ✅ — see `docs/phase-5-sparql-queries.md`
+- [x] 5.0 `materialise_inferences.py`: HermiT → `rdf/inferred_hermit.ttl` (5,057 triples, all 10 classes match CSV); added to `setup_graphdb.py`
+- [x] 5.1 Expected answers computed independently (CSV for CQ1–9, direct Wikidata for CQ10–12)
+- [x] 5.2 `queries/cq01–cq05, cq09` local — PASS (RDFLib)
+- [x] 5.3 `cq06–cq08` reasoning — PASS (RDFLib)
+- [x] 5.3b Workbench screenshots (9, `report/figures/graphdb/phase5_*.png`), captured with `scripts/screenshots/capture_graphdb.mjs`
+- [x] 5.4 `cq10–cq12` federated written + syntax-checked; expected answers computed
+- [x] 5.4b GraphDB licence set, `setup_graphdb.py` + all 12 run on GraphDB; federated queries fixed (user agent, subquery pattern)
+- [x] 5.5 `04_queries.py` (GraphDB via SPARQLWrapper, or `--local` RDFLib) + results table
+- [x] 5.5b GraphDB run: **12/12 PASS** → `report/phase5_results.md`, `report/phase5_reasoning_evidence.md`
 
-## Phase 6 — Reasoning in Python + visualisation (M4)
-- [ ] 6.1 `05_reasoning.py` with owlready2 + HermiT: inferred members per class, before/after table
-- [ ] 6.2 Reasoning scenarios: classification, intersection, inverse-functional identity, inconsistency
-- [ ] 6.3 Bonus SWRL rule (AcclaimedAuthor)
-- [ ] 6.4 Charts (editions per language, avg rating per publisher) + ontology/data visualisations
+## Phase 6 — Reasoning in Python + visualisation (M4) ✅ — see `docs/phase-6-reasoning-visualisation.md`
+- [x] 6.1 `05_reasoning.py` with owlready2 + HermiT: all 800 editions consistent, members per class (10/10 match CSV), before/after table → `report/phase6_reasoning.md`
+- [x] 6.2 Reasoning scenarios: classification, intersection, inverse-functional identity, open world, 2 inconsistencies (with culprit diagnosis) — all PASS
+- [x] 6.3 Bonus SWRL rule (AcclaimedAuthor, `ontology/rules_swrl.owl`): 144 authors, matches CSV
+- [x] 6.4 Charts from SPARQL (`scripts/06_charts.py` → `report/figures/charts/`); ontology/data visuals already in `report/figures/`
+- [ ] (optional, manual) Protégé SWRLTab screenshot → `report/figures/protege/phase6_swrl_rule.png`
 
 ## Phase 7 — Bonus app, report, viva (M4)
 - [ ] 7.1 Streamlit app (`app/app.py`) on GraphDB endpoint

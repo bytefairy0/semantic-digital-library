@@ -1,0 +1,17 @@
+# CQ5: Which editions have the highest average rating among those with at least 1,000 ratings?
+# Type: local (nested rating node, numeric filter, ranking). Top 10; ties broken by rating count, then ID.
+PREFIX lib: <http://example.org/library#>
+PREFIX schema: <https://schema.org/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?edition ?title ?rating ?ratings WHERE {
+  ?edition a lib:BookEdition ;
+           dcterms:title ?title ;
+           lib:goodreadsId ?id ;
+           lib:hasRatingSummary ?summary .
+  ?summary schema:ratingValue ?rating ;
+           schema:ratingCount ?ratings .
+  FILTER(?ratings >= 1000)
+}
+ORDER BY DESC(?rating) DESC(?ratings) xsd:integer(?id)
+LIMIT 10

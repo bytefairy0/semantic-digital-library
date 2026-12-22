@@ -21,3 +21,6 @@ data/raw/*.csv
 
 .claude/
 
+
+# Java crash logs (e.g. GraphDB Desktop)
+hs_err_pid*.log

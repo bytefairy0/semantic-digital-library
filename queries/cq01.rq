@@ -1,0 +1,16 @@
+# CQ1: Which book editions are listed for a specified author?
+# Type: local. Parameter: author name (here "J.K. Rowling").
+PREFIX lib: <http://example.org/library#>
+PREFIX schema: <https://schema.org/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?edition ?title ?language ?pages WHERE {
+  ?author schema:name ?name .
+  FILTER(STR(?name) = "J.K. Rowling")
+  FILTER(STRSTARTS(STR(?author), "http://example.org/library/"))   # skip owl:sameAs aliases (Wikidata IRIs)
+  ?edition schema:author ?author ;
+           dcterms:title ?title ;
+           schema:inLanguage/lib:languageCode ?language ;
+           schema:numberOfPages ?pages .
+}
+ORDER BY ?title

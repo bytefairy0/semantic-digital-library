@@ -1,0 +1,115 @@
+edition,title,name,born
+http://example.org/library/edition/28865,Le Petit Prince,Antoine de Saint-Exupéry,1900
+http://example.org/library/edition/8848,Le Petit Prince,Antoine de Saint-Exupéry,1900
+http://example.org/library/edition/19100,1984,George Orwell,1903
+http://example.org/library/edition/5477,1984,George Orwell,1903
+http://example.org/library/edition/5472,Animal Farm / 1984,George Orwell,1903
+http://example.org/library/edition/9639,Essays,George Orwell,1903
+http://example.org/library/edition/9646,Homage to Catalonia,George Orwell,1903
+http://example.org/library/edition/5471,Nineteen Eighty-Four,George Orwell,1903
+http://example.org/library/edition/5478,Nineteen Eighty-Four,George Orwell,1903
+http://example.org/library/edition/43394,Orwell in Spain: The Full Text of Homage to Catalonia with Associated Articles Reviews and Letters from the Complete Works of George Orwell,George Orwell,1903
+http://example.org/library/edition/30557,Shooting an Elephant,George Orwell,1903
+http://example.org/library/edition/9652,The Orwell Reader: Fiction Essays and Reportage,George Orwell,1903
+http://example.org/library/edition/9644,Why I Write,George Orwell,1903
+http://example.org/library/edition/15698,Caligula,Albert Camus,1913
+http://example.org/library/edition/11993,Camus at Combat: Writing 1944-1947,Albert Camus,1913
+http://example.org/library/edition/27776,La caída,Albert Camus,1913
+http://example.org/library/edition/15714,Le mythe de Sisyphe,Albert Camus,1913
+http://example.org/library/edition/15683,Lyrical and Critical Essays,Albert Camus,1913
+http://example.org/library/edition/15704,Notebooks 1935-1951,Albert Camus,1913
+http://example.org/library/edition/11995,Resistance Rebellion and Death: Essays,Albert Camus,1913
+http://example.org/library/edition/11991,The Fall,Albert Camus,1913
+http://example.org/library/edition/11988,The Plague The Fall Exile and the Kingdom and Selected Essays,Albert Camus,1913
+http://example.org/library/edition/11990,The Rebel,Albert Camus,1913
+http://example.org/library/edition/6667,Boy: Tales of Childhood (Roald Dahl's Autobiography #1),Roald Dahl,1916
+http://example.org/library/edition/6310,Charlie and the Chocolate Factory (Charlie Bucket #1),Roald Dahl,1916
+http://example.org/library/edition/6690,Danny the Champion of the World,Roald Dahl,1916
+http://example.org/library/edition/6332,Dirty Beasts,Roald Dahl,1916
+http://example.org/library/edition/45568,El Superzorro,Roald Dahl,1916
+http://example.org/library/edition/6693,Fantastic Mr. Fox,Roald Dahl,1916
+http://example.org/library/edition/6678,Going Solo (Roald Dahl's Autobiography #2),Roald Dahl,1916
+http://example.org/library/edition/6689,James and the Giant Peach,Roald Dahl,1916
+http://example.org/library/edition/44521,Kiss Kiss,Roald Dahl,1916
+http://example.org/library/edition/39988,Matilda,Roald Dahl,1916
+http://example.org/library/edition/11071,Relatos de lo inesperado,Roald Dahl,1916
+http://example.org/library/edition/6671,The Wonderful Story of Henry Sugar and Six More,Roald Dahl,1916
+http://example.org/library/edition/38664,Pedro Páramo,Juan Rulfo,1917
+http://example.org/library/edition/38667,Pedro Páramo,Juan Rulfo,1917
+http://example.org/library/edition/38670,Pedro Páramo,Juan Rulfo,1917
+http://example.org/library/edition/38665,Pedro Páramo / El Llano en llamas,Juan Rulfo,1917
+http://example.org/library/edition/2526,Blindness,José Saramago,1922
+http://example.org/library/edition/2543,Las intermitencias de la muerte,José Saramago,1922
+http://example.org/library/edition/2527,The Gospel According to Jesus Christ,José Saramago,1922
+http://example.org/library/edition/28859,The Gospel According to Jesus Christ,José Saramago,1922
+http://example.org/library/edition/2536,The Year of the Death of Ricardo Reis,José Saramago,1922
+http://example.org/library/edition/4979,A Man Without a Country,Kurt Vonnegut Jr.,1922
+http://example.org/library/edition/9605,Cat's Cradle/God Bless You Mr. Rosewater/Breakfast of Champions,Kurt Vonnegut Jr.,1922
+http://example.org/library/edition/9592,Mother Night,Kurt Vonnegut Jr.,1922
+http://example.org/library/edition/4981,Slaughterhouse-Five,Kurt Vonnegut Jr.,1922
+http://example.org/library/edition/763,Cien años de soledad,Gabriel García Márquez,1927
+http://example.org/library/edition/759,Collected Stories,Gabriel García Márquez,1927
+http://example.org/library/edition/22176,Doce cuentos peregrinos,Gabriel García Márquez,1927
+http://example.org/library/edition/5215,One Hundred Years of Solitude,Gabriel García Márquez,1927
+http://example.org/library/edition/22175,Strange Pilgrims,Gabriel García Márquez,1927
+http://example.org/library/edition/37405,Playing in the Dark: Whiteness and the Literary Imagination,Toni Morrison,1931
+http://example.org/library/edition/11334,Song of Solomon,Toni Morrison,1931
+http://example.org/library/edition/5216,Song of Solomon,Toni Morrison,1931
+http://example.org/library/edition/11337,The Bluest Eye,Toni Morrison,1931
+http://example.org/library/edition/5219,The Bluest Eye,Toni Morrison,1931
+http://example.org/library/edition/10518,A Theory of Semiotics,Umberto Eco,1932
+http://example.org/library/edition/10495,El nombre de la rosa,Umberto Eco,1932
+http://example.org/library/edition/23080,Le Nom de la rose,Umberto Eco,1932
+http://example.org/library/edition/10490,Postscript to the Name of the Rose,Umberto Eco,1932
+http://example.org/library/edition/2519,The Name of the Rose (Everyman's Library (Cloth)),Umberto Eco,1932
+http://example.org/library/edition/10528,The Role of the Reader: Explorations in the Semiotics of Texts,Umberto Eco,1932
+http://example.org/library/edition/1643,El último lector,Ricardo Piglia,1941
+http://example.org/library/edition/1642,Formas breves,Ricardo Piglia,1941
+http://example.org/library/edition/3301,La casa de los espíritus,Isabel Allende,1942
+http://example.org/library/edition/9288,La casa de los espíritus,Isabel Allende,1942
+http://example.org/library/edition/9327,The House of the Spirits,Isabel Allende,1942
+http://example.org/library/edition/10607,Black House (The Talisman #2),Peter Straub,1943
+http://example.org/library/edition/13444,The Talisman,Peter Straub,1943
+http://example.org/library/edition/5415,'Salem's Lot,Stephen King,1947
+http://example.org/library/edition/10607,Black House (The Talisman #2),Stephen King,1947
+http://example.org/library/edition/39662,Different Seasons,Stephen King,1947
+http://example.org/library/edition/11608,El umbral de la noche,Stephen King,1947
+http://example.org/library/edition/11594,La Torre Oscura VII - Tomo 2 of 2 (La Torre Oscura #7),Stephen King,1947
+http://example.org/library/edition/10614,Misery,Stephen King,1947
+http://example.org/library/edition/10620,Misery,Stephen King,1947
+http://example.org/library/edition/5094,The Drawing of the Three (The Dark Tower #2),Stephen King,1947
+http://example.org/library/edition/11566,The Green Mile,Stephen King,1947
+http://example.org/library/edition/11588,The Shining,Stephen King,1947
+http://example.org/library/edition/12682,The Shining,Stephen King,1947
+http://example.org/library/edition/5412,The Stand: Das letzte Gefecht,Stephen King,1947
+http://example.org/library/edition/13444,The Talisman,Stephen King,1947
+http://example.org/library/edition/34084,The Waste Lands (The Dark Tower #3),Stephen King,1947
+http://example.org/library/edition/4978,Wolves of the Calla (The Dark Tower #5),Stephen King,1947
+http://example.org/library/edition/3966,Die Hyperion-Gesänge,Dan Simmons,1948
+http://example.org/library/edition/3938,Hyperion (Los Cantos de Hyperion #1),Dan Simmons,1948
+http://example.org/library/edition/34501,A Hat Full of Sky (Discworld #32; Tiffany Aching #2),Terry Pratchett,1948
+http://example.org/library/edition/12071,Buenos Presagios: las buenas y ajustadas profecías de Agnes La Chalada,Terry Pratchett,1948
+http://example.org/library/edition/34541,Carpe Jugulum (Discworld #23; Witches #6),Terry Pratchett,1948
+http://example.org/library/edition/34507,Equal Rites (Discworld #3; Witches #1),Terry Pratchett,1948
+http://example.org/library/edition/12070,Good Omens: The Nice and Accurate Prophecies of Agnes Nutter Witch,Terry Pratchett,1948
+http://example.org/library/edition/34532,Hogfather (Discworld #20; Death #4),Terry Pratchett,1948
+http://example.org/library/edition/34529,Lords and Ladies (Discworld #14; Witches #4),Terry Pratchett,1948
+http://example.org/library/edition/34509,Nanny Ogg's Cookbook,Terry Pratchett,1948
+http://example.org/library/edition/34517,Reaper Man (Discworld #11; Death #2),Terry Pratchett,1948
+http://example.org/library/edition/34484,Small Gods (Discworld #13),Terry Pratchett,1948
+http://example.org/library/edition/34534,The Amazing Maurice and His Educated Rodents (Discworld #28),Terry Pratchett,1948
+http://example.org/library/edition/34497,The Color of Magic (Discworld #1; Rincewind #1),Terry Pratchett,1948
+http://example.org/library/edition/34498,The Truth (Discworld #25; Industrial Revolution #2),Terry Pratchett,1948
+http://example.org/library/edition/34492,Wintersmith (Discworld #35; Tiffany Aching #3),Terry Pratchett,1948
+http://example.org/library/edition/2442,Witches Abroad (Discworld #12; Witches #3),Terry Pratchett,1948
+http://example.org/library/edition/34504,Wyrd Sisters (Discworld #6; Witches #2),Terry Pratchett,1948
+http://example.org/library/edition/17800,Dance Dance Dance,Haruki Murakami,1949
+http://example.org/library/edition/45314,Kafka on the Shore,Haruki Murakami,1949
+http://example.org/library/edition/4929,Kafka on the Shore,Haruki Murakami,1949
+http://example.org/library/edition/9987,Naokos Lächeln,Haruki Murakami,1949
+http://example.org/library/edition/11297,Norwegian Wood,Haruki Murakami,1949
+http://example.org/library/edition/17804,Vintage Murakami,Haruki Murakami,1949
+http://example.org/library/edition/2885,DEATH NOTE デスノート 1,Tsugumi Ohba,1950
+http://example.org/library/edition/2887,Death Note Vol. 3: 激走 (Death Note #3),Tsugumi Ohba,1950
+http://example.org/library/edition/13616,Death Note Vol. 4: Love (Death Note #4),Tsugumi Ohba,1950
+http://example.org/library/edition/2886,Death Note Vol. 4: 恋心 (Death Note #4),Tsugumi Ohba,1950

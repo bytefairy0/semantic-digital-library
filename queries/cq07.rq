@@ -1,0 +1,13 @@
+# CQ7: Which editions are inferred to be long or compact books based on page count?
+# Type: reasoning. LongEdition (>= 500 pages); CompactEdition ≡ ShortEdition or MediumEdition (< 500).
+PREFIX lib: <http://example.org/library#>
+PREFIX schema: <https://schema.org/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?category (COUNT(DISTINCT ?edition) AS ?editions) (MIN(?pages) AS ?minPages) (MAX(?pages) AS ?maxPages) WHERE {
+  VALUES ?category { lib:LongEdition lib:CompactEdition }
+  ?edition a ?category ;
+           schema:numberOfPages ?pages .
+}
+GROUP BY ?category
+ORDER BY ?category

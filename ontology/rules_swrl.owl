@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+>
+  <rdf:Description rdf:nodeID="N3aa9ac13a07d4a2c87661f683ac50503">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://example.org/library#HighlyRatedEdition"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne6764cecaa0f4c9bb4bad3111ac6f644">
+    <rdf:first rdf:nodeID="N86c574e1fc734ea2acccb0cd4b985397"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N86c574e1fc734ea2acccb0cd4b985397">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="https://schema.org/author"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#e"/>
+    <swrl:argument2 rdf:resource="urn:swrl:var#a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9679e1680c7d4a14b21c3555171d173e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://example.org/library#AcclaimedAuthor"/>
+    <swrl:argument1 rdf:resource="urn:swrl:var#a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7d1e46a6d1f5489b840aef7ac8bd1ace">
+    <rdf:first rdf:nodeID="N9679e1680c7d4a14b21c3555171d173e"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library/rules">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://example.org/library"/>
+    <rdfs:label xml:lang="en">Semantic Digital Library - SWRL rules</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/library#AcclaimedAuthor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/library#Author"/>
+    <rdfs:label xml:lang="en">Acclaimed author</rdfs:label>
+    <rdfs:comment xml:lang="en">An author of at least one highly rated edition (average rating &gt;= 4.0). Filled by a SWRL rule.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8419ddd206304199baa05267db6102cd">
+    <rdf:first rdf:nodeID="N3aa9ac13a07d4a2c87661f683ac50503"/>
+    <rdf:rest rdf:nodeID="Ne6764cecaa0f4c9bb4bad3111ac6f644"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl:var#e">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbf8956188cdd441987812386faa77f4c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <rdfs:label xml:lang="en">AcclaimedAuthor rule</rdfs:label>
+    <swrl:body rdf:nodeID="N8419ddd206304199baa05267db6102cd"/>
+    <swrl:head rdf:nodeID="N7d1e46a6d1f5489b840aef7ac8bd1ace"/>
+  </rdf:Description>
+</rdf:RDF>

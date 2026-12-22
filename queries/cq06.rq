@@ -1,0 +1,14 @@
+# CQ6: Which editions have at least two verified distinct authors?
+# Type: reasoning. lib:MultiAuthorEdition ≡ BookEdition and (schema:author min 2 Author) - inferred by HermiT.
+PREFIX lib: <http://example.org/library#>
+PREFIX schema: <https://schema.org/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?edition ?title (GROUP_CONCAT(DISTINCT STR(?name); separator=" / ") AS ?authors) WHERE {
+  ?edition a lib:MultiAuthorEdition ;
+           dcterms:title ?title ;
+           schema:author ?author .
+  ?author schema:name ?name .
+}
+GROUP BY ?edition ?title
+ORDER BY ?title

@@ -1,0 +1,39 @@
+# CQ10: Which editions are written by authors with a specified country of citizenship?
+# Type: federated (Wikidata wdt:P27). Parameter: country = wd:Q145 (United Kingdom).
+# Pattern: (1) inner SELECT gets our 50 verified Wikidata IRIs, (2) only those go to Wikidata in SERVICE,
+# (3) the editions are joined back outside. Steps 1-2 are wrapped in their own subquery and the country is
+# compared outside SERVICE: otherwise GraphDB's optimiser sends "?wd wdt:P27 wd:Q145" to Wikidata before
+# binding ?wd (= every UK citizen on Wikidata) and the query times out.
+PREFIX lib: <http://example.org/library#>
+PREFIX schema: <https://schema.org/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?edition ?title ?name WHERE {
+  {
+    SELECT DISTINCT ?author ?name WHERE {
+      {
+        # 1) our graph: verified authors and their Wikidata IRIs (50 rows)
+        SELECT DISTINCT ?author ?name ?wd WHERE {
+          ?author a lib:Author ;
+                  schema:name ?name ;
+                  owl:sameAs ?wd .
+          FILTER(STRSTARTS(STR(?author), "http://example.org/library/"))
+          FILTER(STRSTARTS(STR(?wd), "http://www.wikidata.org/entity/"))
+        }
+      }
+      # 2) Wikidata: their citizenships, keep the UK ones
+      SERVICE <https://query.wikidata.org/sparql> {
+        ?wd wdt:P27 ?country .
+      }
+      FILTER(?country = wd:Q145)
+    }
+  }
+  # 3) back in our graph: their editions
+  ?edition schema:author ?author ;
+           dcterms:title ?title .
+}
+ORDER BY ?name ?title

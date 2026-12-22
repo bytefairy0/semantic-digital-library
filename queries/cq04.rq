@@ -1,0 +1,13 @@
+# CQ4: Which editions were published in a specified date range?
+# Type: local (typed xsd:dateTime comparison). Parameters: 2000-01-01 to 2000-12-31.
+PREFIX lib: <http://example.org/library#>
+PREFIX schema: <https://schema.org/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?edition ?title ?date WHERE {
+  ?edition a lib:BookEdition ;
+           dcterms:title ?title ;
+           schema:datePublished ?date .
+  FILTER(?date >= "2000-01-01T00:00:00"^^xsd:dateTime && ?date < "2001-01-01T00:00:00"^^xsd:dateTime)
+}
+ORDER BY ?date ?title

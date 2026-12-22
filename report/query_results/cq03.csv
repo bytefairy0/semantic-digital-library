@@ -1,0 +1,59 @@
+author,name,publishers,editions
+http://example.org/library/author/stephen-king,Stephen King,18,26
+http://example.org/library/author/mark-twain,Mark Twain,14,16
+http://example.org/library/author/george-orwell,George Orwell,13,13
+http://example.org/library/author/herman-melville,Herman Melville,13,15
+http://example.org/library/author/neil-gaiman,Neil Gaiman,12,18
+http://example.org/library/author/terry-pratchett,Terry Pratchett,12,18
+http://example.org/library/author/c-s-lewis,C.S. Lewis,11,24
+http://example.org/library/author/douglas-adams,Douglas Adams,11,15
+http://example.org/library/author/fyodor-dostoyevsky,Fyodor Dostoyevsky,11,15
+http://example.org/library/author/jane-austen,Jane Austen,11,16
+http://example.org/library/author/leo-tolstoy,Leo Tolstoy,11,15
+http://example.org/library/author/umberto-eco,Umberto Eco,11,15
+http://example.org/library/author/gabriel-garcia-marquez,Gabriel García Márquez,10,20
+http://example.org/library/author/j-k-rowling,J.K. Rowling,10,17
+http://example.org/library/author/william-shakespeare,William Shakespeare,10,19
+http://example.org/library/author/albert-camus,Albert Camus,9,19
+http://example.org/library/author/isabel-allende,Isabel Allende,9,16
+http://example.org/library/author/vladimir-nabokov,Vladimir Nabokov,9,15
+http://example.org/library/author/charles-dickens,Charles Dickens,8,15
+http://example.org/library/author/franz-kafka,Franz Kafka,8,15
+http://example.org/library/author/j-r-r-tolkien,J.R.R. Tolkien,8,15
+http://example.org/library/author/kurt-vonnegut-jr,Kurt Vonnegut Jr.,8,15
+http://example.org/library/author/roald-dahl,Roald Dahl,8,18
+http://example.org/library/author/agatha-christie,Agatha Christie,7,15
+http://example.org/library/author/ernest-hemingway,Ernest Hemingway,7,14
+http://example.org/library/author/jose-saramago,José Saramago,7,15
+http://example.org/library/author/haruki-murakami,Haruki Murakami,6,15
+http://example.org/library/author/toni-morrison,Toni Morrison,6,15
+http://example.org/library/author/virginia-woolf,Virginia Woolf,6,15
+http://example.org/library/author/paulo-coelho,Paulo Coelho,5,13
+http://example.org/library/author/anne-rice,Anne Rice,4,5
+http://example.org/library/author/juan-rulfo,Juan Rulfo,4,4
+http://example.org/library/author/voltaire,Voltaire,4,4
+http://example.org/library/author/carlos-ruiz-zafon,Carlos Ruiz Zafón,3,3
+http://example.org/library/author/geoffrey-chaucer,Geoffrey Chaucer,3,3
+http://example.org/library/author/hermann-hesse,Hermann Hesse,3,4
+http://example.org/library/author/marguerite-duras,Marguerite Duras,3,3
+http://example.org/library/author/p-g-wodehouse,P.G. Wodehouse,3,3
+http://example.org/library/author/sophocles,Sophocles,3,3
+http://example.org/library/author/tsugumi-ohba,Tsugumi Ohba,3,4
+http://example.org/library/author/antoine-de-saint-exupery,Antoine de Saint-Exupéry,2,2
+http://example.org/library/author/charles-bukowski,Charles Bukowski,2,2
+http://example.org/library/author/dan-brown,Dan Brown,2,4
+http://example.org/library/author/dan-simmons,Dan Simmons,2,2
+http://example.org/library/author/daniel-defoe,Daniel Defoe,2,2
+http://example.org/library/author/emily-bronte,Emily Brontë,2,2
+http://example.org/library/author/francine-pascal,Francine Pascal,2,2
+http://example.org/library/author/frank-herbert,Frank Herbert,2,2
+http://example.org/library/author/george-bernard-shaw,George Bernard Shaw,2,2
+http://example.org/library/author/laurell-k-hamilton,Laurell K. Hamilton,2,2
+http://example.org/library/author/patrick-suskind,Patrick Süskind,2,2
+http://example.org/library/author/peter-straub,Peter Straub,2,2
+http://example.org/library/author/piers-anthony,Piers Anthony,2,2
+http://example.org/library/author/rosa-montero,Rosa Montero,2,2
+http://example.org/library/author/sam-shepard,Sam Shepard,2,2
+http://example.org/library/author/stephen-j-dubner,Stephen J. Dubner,2,2
+http://example.org/library/author/steven-d-levitt,Steven D. Levitt,2,2
+http://example.org/library/author/yumi-hotta,Yumi Hotta,2,6

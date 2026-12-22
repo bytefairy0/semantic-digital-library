@@ -191,3 +191,64 @@ Explainer: `docs/phase-4-wikidata-graphdb.md`.
   50,127 with inference.
 - **Confirmed after import:** OWL2-RL infers EnglishEdition (618) and ISBN10/13Identifier (800 each),
   but not the page, rating, multi-author and non-English classes. Decide in Phase 5 how CQ6-CQ8 get them (e.g. load HermiT's inferred types).
+
+---
+
+## Phase 5 — SPARQL competency questions (2026-12-22)
+
+Explainer: `docs/phase-5-sparql-queries.md`. Queries: `queries/cq01–cq12.rq`.
+
+- **HermiT materialisation** (`scripts/materialise_inferences.py`):
+  - batches of 100 editions, 58 s in total (a single full run took about 33 min);
+  - all 10 derived classes match the CSV exactly;
+  - output `rdf/inferred_hermit.ttl` has 5,057 triples and is loaded as GraphDB graph
+    `…/graph/hermit-inferences`.
+- **Expected answers:**
+  - CQ1 17 · CQ2 11 · CQ3 58 · CQ4 31 · CQ5 an ordered top-10 · CQ6 6 · CQ7 Long 151 / Compact 649 ·
+    CQ8 276 · CQ9 10.
+  - CQ10 169 editions (11 UK authors) · CQ11 38 authors with 394 awards · CQ12 112 editions
+    (22 authors born 1900–1950). These come from a direct Wikidata query on 2026-12-22.
+- **Local run** (RDFLib, `report/phase5_results_local.md`): CQ1–CQ9 all PASS.
+- **Decision:** federation runs through GraphDB. RDFLib's SERVICE makes one request per row with a
+  generic user agent, and Wikidata returns HTTP 502.
+- **Still to do:**
+  - set the GraphDB licence on this laptop;
+  - run `setup_graphdb.py` and `04_queries.py`;
+  - take the Workbench screenshots (CQ1, CQ5, CQ8 with and without HermiT, EnglishEdition with
+    inference on/off, CQ10–12).
+- **GraphDB run (2026-12-22): all 12 CQs PASS** (`report/phase5_results.md`). Federated queries
+  take 5–12 s.
+- **Fixes needed for federation:**
+  - Wikidata rejects Java's default user agent, so GraphDB is started with
+    `JAVA_TOOL_OPTIONS=-Dhttp.agent=…` (`scripts/start_graphdb.sh`).
+  - Each federated query sends only our 50 verified Wikidata IRIs, through an inner subquery. A fixed
+    value inside SERVICE (`wdt:P27 wd:Q145`) made GraphDB query all UK citizens first, which timed out.
+- **Reasoning evidence** (`report/phase5_reasoning_evidence.md`):
+  - derived classes have 0 asserted members, and HermiT gives 6–649 each;
+  - OWL2-RL, inference OFF → ON: schema:Book 0 → 800, schema:Person 0 → 336,
+    lib:authoredEdition 0 → 336.
+- **Workbench screenshots** (`report/figures/graphdb/phase5_*.png`, taken automatically with headless
+  Chrome):
+  - CQ1 (17 rows) and CQ5 (top 10);
+  - CQ8: 276 rows, and 0 asserted in the books graph;
+  - schema:Book with inference ON (800) and OFF (0);
+  - CQ10 (171 rows), CQ11 (38 authors), CQ12 (114 rows).
+
+## Phase 6 — Reasoning in Python + visualisation (2026-12-22)
+- **`05_reasoning.py`** (`report/phase6_reasoning.md`, OVERALL PASS, ~1.5 min):
+  - all 800 editions consistent (8 HermiT batches);
+  - every derived class: 0 asserted → 6–649 inferred, 10/10 match the CSV;
+  - 3,454 inferred class memberships in total (`report/phase6_class_members.csv`).
+- **Before/after table:** 6 real editions, each asserted only as BookEdition; HermiT adds 3–6
+  classes (HP6 → Long/HighlyRated/Popular/Recommended/English; Anna Karenina → HighlyRated, not
+  Recommended, only 474 ratings).
+- **Scenarios (all PASS):** S1 650 p. → Long; S2 4.3★ × 5,000 → Recommended, × 500 → not;
+  S3 shared ISBN-13 → copy inherits pages → Long; S4 open world with/without AllDifferent;
+  S5 copied ISBN-13 in real data → inconsistent, culprits found: edition/5 + edition/13;
+  S6 6-page book asserted Long → inconsistent (disjoint classes).
+- **SWRL (bonus):** `HighlyRatedEdition(?e) ∧ schema:author(?e,?a) → AcclaimedAuthor(?a)` →
+  144 of 286 authors (CSV: 144). Rule file `ontology/rules_swrl.owl` (opens in Protégé).
+- **Charts** (`report/figures/charts/`, from SPARQL): editions per language (English 618,
+  Spanish 91, French 48…), average rating of the 12 biggest publishers (Dover 4.10 … Simon &
+  Schuster 3.84), derived-class sizes (all inferred).
+- **Screenshot to take (optional):** Protégé SWRLTab with the rule.

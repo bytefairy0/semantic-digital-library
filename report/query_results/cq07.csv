@@ -1,0 +1,3 @@
+category,editions,minPages,maxPages
+http://example.org/library#CompactEdition,649,2,499
+http://example.org/library#LongEdition,151,502,3342

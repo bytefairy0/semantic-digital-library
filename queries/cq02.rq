@@ -1,0 +1,17 @@
+# CQ2: Which editions are published by a specified publisher and available in a specified language?
+# Type: local. Parameters: publisher name (here "Gallimard"), language code (here "fr").
+PREFIX lib: <http://example.org/library#>
+PREFIX schema: <https://schema.org/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?edition ?title ?date WHERE {
+  ?publisher schema:name ?pname .
+  FILTER(STR(?pname) = "Gallimard")
+  ?language lib:languageCode ?code .
+  FILTER(STR(?code) = "fr")
+  ?edition schema:publisher ?publisher ;
+           schema:inLanguage ?language ;
+           dcterms:title ?title ;
+           schema:datePublished ?date .
+}
+ORDER BY ?date

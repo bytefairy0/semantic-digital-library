@@ -1,0 +1,35 @@
+# CQ12: Which highly rated editions are written by authors with known birth dates in a specified period?
+# Type: federated + reasoning. HighlyRatedEdition (inferred, rating >= 4.0); Wikidata wdt:P569 birth date.
+# Parameter: authors born 1900-1950 (inclusive). Same 3-step pattern as CQ10.
+PREFIX lib: <http://example.org/library#>
+PREFIX schema: <https://schema.org/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?edition ?title ?name (MIN(?year) AS ?born) WHERE {   # MIN: some authors have 2 birth dates on Wikidata
+  {
+    # 1) our graph first: our verified authors and their Wikidata IRIs (50 rows)
+    SELECT DISTINCT ?author ?name ?wd WHERE {
+      ?author a lib:Author ;
+              schema:name ?name ;
+              owl:sameAs ?wd .
+      FILTER(STRSTARTS(STR(?author), "http://example.org/library/"))
+      FILTER(STRSTARTS(STR(?wd), "http://www.wikidata.org/entity/"))
+    }
+  }
+  # 2) Wikidata: birth dates, filtered to the period
+  SERVICE <https://query.wikidata.org/sparql> {
+    ?wd wdt:P569 ?birth .
+  }
+  BIND(YEAR(?birth) AS ?year)
+  FILTER(?year >= 1900 && ?year <= 1950)
+  # 3) back in our graph: their editions that the reasoner classified as HighlyRatedEdition
+  ?edition a lib:HighlyRatedEdition ;
+           schema:author ?author ;
+           dcterms:title ?title .
+}
+GROUP BY ?edition ?title ?name
+ORDER BY ?born ?name ?title

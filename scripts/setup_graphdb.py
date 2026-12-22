@@ -21,6 +21,9 @@ FILES = [  # order matters: ontology, then data, then links
     ("ontology", "ontology/library.owl", "application/rdf+xml"),
     ("books", "rdf/books.ttl", "text/turtle"),
     ("wikidata-links", "rdf/links_wikidata.ttl", "text/turtle"),
+    # Phase 5: classes HermiT infers but OWL2-RL cannot (Short/Long/Recommended/MultiAuthor/NonEnglish...).
+    # Produced by scripts/materialise_inferences.py; kept in its own graph so it is clearly "inferred".
+    ("hermit-inferences", "rdf/inferred_hermit.ttl", "text/turtle"),
 ]
 PREFIXES = """PREFIX lib: <http://example.org/library#>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>

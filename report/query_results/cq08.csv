@@ -1,0 +1,277 @@
+edition,title,rating,ratings
+http://example.org/library/edition/24812,The Complete Calvin and Hobbes,4.82,32213
+http://example.org/library/edition/8,Harry Potter Boxed Set Books 1-5 (Harry Potter #1-5),4.78,41428
+http://example.org/library/edition/10,Harry Potter Collection (Harry Potter #1-6),4.73,28242
+http://example.org/library/edition/30,J.R.R. Tolkien 4-Book Boxed Set: The Hobbit and The Lord of the Rings,4.59,101233
+http://example.org/library/edition/23720,Nausicaä of the Valley of the Wind Vol. 4 (Nausicaä of the Valley of the Wind #4),4.59,1956
+http://example.org/library/edition/1,Harry Potter and the Half-Blood Prince (Harry Potter #6),4.57,2095690
+http://example.org/library/edition/15872,Harry Potter y el misterio del príncipe (Harry Potter #6),4.57,5104
+http://example.org/library/edition/2005,Harry Potter and the Half-Blood Prince (Harry Potter #6),4.57,1213
+http://example.org/library/edition/5,Harry Potter and the Prisoner of Azkaban (Harry Potter #3),4.56,2339585
+http://example.org/library/edition/43509,Harry Potter and the Goblet of Fire (Harry Potter #4),4.56,18754
+http://example.org/library/edition/4256,Harry Potter and the Prisoner of Azkaban (Harry Potter #3),4.56,3141
+http://example.org/library/edition/14905,The Complete Novels,4.55,21633
+http://example.org/library/edition/25101,Season of Mists (The Sandman #4),4.54,50951
+http://example.org/library/edition/28850,The Return of the King (The Lord of the Rings #3),4.53,3529
+http://example.org/library/edition/25104,The Wake (The Sandman #10),4.52,37038
+http://example.org/library/edition/2,Harry Potter and the Order of the Phoenix (Harry Potter #5),4.49,2153167
+http://example.org/library/edition/15876,Harry Potter y la Orden del Fénix (Harry Potter #5),4.49,5637
+http://example.org/library/edition/25106,Fables & Reflections (The Sandman #6),4.45,40736
+http://example.org/library/edition/15241,The Two Towers (The Lord of the Rings #2),4.44,593467
+http://example.org/library/edition/11566,The Green Mile,4.44,207869
+http://example.org/library/edition/25099,The Doll's House (The Sandman #2),4.44,63599
+http://example.org/library/edition/25102,A Game of You (The Sandman #5),4.43,43065
+http://example.org/library/edition/15881,Harry Potter and the Chamber of Secrets (Harry Potter #2),4.42,2293963
+http://example.org/library/edition/4,Harry Potter and the Chamber of Secrets (Harry Potter #2),4.42,6333
+http://example.org/library/edition/41909,Harry Potter ve Sırlar Odası (Harry Potter #2),4.42,1000
+http://example.org/library/edition/2002,Harry Potter Schoolbooks Box Set: Two Classic Books from the Library of Hogwarts School of Witchcraft and Wizardry,4.4,11515
+http://example.org/library/edition/13616,Death Note Vol. 4: Love (Death Note #4),4.39,21653
+http://example.org/library/edition/13,The Ultimate Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy #1-5),4.38,249558
+http://example.org/library/edition/12,The Ultimate Hitchhiker's Guide: Five Complete Novels and One Story (Hitchhiker's Guide to the Galaxy #1-5),4.38,3628
+http://example.org/library/edition/18,The Ultimate Hitchhiker's Guide (Hitchhiker's Guide to the Galaxy #1-5),4.38,2877
+http://example.org/library/edition/37186,The Miraculous Journey of Edward Tulane,4.37,66426
+http://example.org/library/edition/34,The Fellowship of the Ring (The Lord of the Rings #1),4.36,2128944
+http://example.org/library/edition/2883,Bleach Volume 12,4.36,8948
+http://example.org/library/edition/44011,Shield of Thunder (Troy #2),4.36,7356
+http://example.org/library/edition/39662,Different Seasons,4.35,127648
+http://example.org/library/edition/22904,The Complete Stories,4.35,20028
+http://example.org/library/edition/42040,Love Poems and Sonnets,4.34,5808
+http://example.org/library/edition/13727,Bleach Volume 16,4.34,5763
+http://example.org/library/edition/42051,The Complete Sonnets and Poems,4.34,5487
+http://example.org/library/edition/6273,The Collected Poems of Wilfred Owen,4.34,3151
+http://example.org/library/edition/32500,The Harry Bosch Novels Volume 1: The Black Echo / The Black Ice / The Concrete Blonde (Harry Bosch #1-3),4.34,2023
+http://example.org/library/edition/8148,Lectures on Literature,4.34,1606
+http://example.org/library/edition/11138,Mere Christianity,4.32,240060
+http://example.org/library/edition/4934,The Brothers Karamazov,4.32,191531
+http://example.org/library/edition/18035,Right Ho Jeeves (Jeeves #6),4.32,8193
+http://example.org/library/edition/11137,Mere Christianity,4.32,7665
+http://example.org/library/edition/4935,The Brothers Karamazov,4.32,1673
+http://example.org/library/edition/18518,The Diary of Virginia Woolf Volume One: 1915-1919,4.32,1281
+http://example.org/library/edition/39988,Matilda,4.31,541914
+http://example.org/library/edition/28865,Le Petit Prince,4.31,3045
+http://example.org/library/edition/34501,A Hat Full of Sky (Discworld #32; Tiffany Aching #2),4.3,51562
+http://example.org/library/edition/8146,The Stories of Vladimir Nabokov,4.3,5889
+http://example.org/library/edition/34484,Small Gods (Discworld #13),4.29,83353
+http://example.org/library/edition/4625,The Complete Short Stories of Ernest Hemingway,4.29,30081
+http://example.org/library/edition/28859,The Gospel According to Jesus Christ,4.29,13919
+http://example.org/library/edition/15177,Bridge of Birds (The Chronicles of Master Li and Number Ten Ox #1),4.29,9010
+http://example.org/library/edition/38665,Pedro Páramo / El Llano en llamas,4.29,5103
+http://example.org/library/edition/5472,Animal Farm / 1984,4.28,146659
+http://example.org/library/edition/17267,The Great Divorce,4.28,87527
+http://example.org/library/edition/34517,Reaper Man (Discworld #11; Death #2),4.28,63287
+http://example.org/library/edition/2968,The Complete Short Stories of Mark Twain,4.28,5710
+http://example.org/library/edition/7606,The Annotated Lolita,4.28,2965
+http://example.org/library/edition/5907,The Hobbit or There and Back Again,4.27,2530894
+http://example.org/library/edition/34498,The Truth (Discworld #25; Industrial Revolution #2),4.27,43964
+http://example.org/library/edition/41918,There are No Children Here: The Story of Two Boys Growing Up in the Other America,4.27,12092
+http://example.org/library/edition/25154,Uzumaki: Spiral Into Horror Vol. 3,4.27,6790
+http://example.org/library/edition/8712,Margaret Atwood: The Handmaid's Tale,4.27,2122
+http://example.org/library/edition/43961,The Letters of Vita Sackville-West and Virginia Woolf,4.27,1133
+http://example.org/library/edition/16299,And Then There Were None,4.26,625767
+http://example.org/library/edition/37304,Winter Prey (Lucas Davenport #5),4.26,35806
+http://example.org/library/edition/9529,The Shadow of the Wind (The Cemetery of Forgotten Books #1),4.26,6726
+http://example.org/library/edition/14948,A Writer's Diary,4.26,3345
+http://example.org/library/edition/12852,The Best Short Stories,4.26,2711
+http://example.org/library/edition/1888,Pride and Prejudice,4.26,2399
+http://example.org/library/edition/1889,Pride & Prejudice,4.26,1821
+http://example.org/library/edition/14945,Moments of Being: A Collection of Autobiographical Writing,4.26,1729
+http://example.org/library/edition/1893,Pride and Prejudice,4.26,1628
+http://example.org/library/edition/1891,Pride and Prejudice,4.26,1146
+http://example.org/library/edition/11136,The Chronicles of Narnia (The Chronicles of Narnia #1-7),4.26,1131
+http://example.org/library/edition/42038,Shakespeare's Sonnets,4.25,70617
+http://example.org/library/edition/21315,Diary of a Spider,4.25,8134
+http://example.org/library/edition/7331,Letters from Father Christmas,4.25,7043
+http://example.org/library/edition/12070,Good Omens: The Nice and Accurate Prophecies of Agnes Nutter Witch,4.25,5036
+http://example.org/library/edition/23754,Preludes & Nocturnes (The Sandman #1),4.24,171841
+http://example.org/library/edition/34084,The Waste Lands (The Dark Tower #3),4.24,145740
+http://example.org/library/edition/16328,The Murder of Roger Ackroyd (Hercule Poirot #4),4.24,103149
+http://example.org/library/edition/25100,Dream Country (The Sandman #3),4.24,84421
+http://example.org/library/edition/34492,Wintersmith (Discworld #35; Tiffany Aching #3),4.24,42146
+http://example.org/library/edition/37405,Playing in the Dark: Whiteness and the Literary Imagination,4.24,3738
+http://example.org/library/edition/18061,Uncle Fred in the Springtime (Blandings Castle #6),4.24,1703
+http://example.org/library/edition/25772,From the Age of Discovery to a World at War (America: The Last Best Hope #1),4.24,1069
+http://example.org/library/edition/5094,The Drawing of the Three (The Dark Tower #2),4.23,173022
+http://example.org/library/edition/34532,Hogfather (Discworld #20; Death #4),4.23,60162
+http://example.org/library/edition/17686,Diaries 1910-1923,4.23,2090
+http://example.org/library/edition/9327,The House of the Spirits,4.23,1021
+http://example.org/library/edition/11588,The Shining,4.22,978535
+http://example.org/library/edition/29581,Foundation and Empire (Foundation #2),4.22,126226
+http://example.org/library/edition/11149,The Screwtape Letters,4.22,116834
+http://example.org/library/edition/9592,Mother Night,4.22,64096
+http://example.org/library/edition/2442,Witches Abroad (Discworld #12; Witches #3),4.22,58408
+http://example.org/library/edition/14,The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy #1),4.22,4930
+http://example.org/library/edition/8706,The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy #1),4.22,3115
+http://example.org/library/edition/17707,The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy #1),4.22,2796
+http://example.org/library/edition/12682,The Shining,4.22,1316
+http://example.org/library/edition/16,The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy #1),4.22,1266
+http://example.org/library/edition/7144,Crime and Punishment,4.21,483122
+http://example.org/library/edition/12013,Excession (Culture #5),4.21,20051
+http://example.org/library/edition/19104,The Overcoat and Other Short Stories,4.21,8944
+http://example.org/library/edition/28348,Crime and Punishment,4.21,7343
+http://example.org/library/edition/17879,Crime and Punishment,4.21,6950
+http://example.org/library/edition/37813,Letters from the Earth: Uncensored Writings,4.21,6568
+http://example.org/library/edition/7138,Crime and Punishment,4.21,2041
+http://example.org/library/edition/8694,Life the Universe and Everything (Hitchhiker's Guide to the Galaxy #3),4.2,166574
+http://example.org/library/edition/17881,Notes from Underground & The Double,4.2,4706
+http://example.org/library/edition/43440,Forty Stories,4.2,2496
+http://example.org/library/edition/11995,Resistance Rebellion and Death: Essays,4.2,2448
+http://example.org/library/edition/3733,Redburn / White-Jacket / Moby-Dick,4.2,1031
+http://example.org/library/edition/16791,Death: The High Cost of Living,4.19,38276
+http://example.org/library/edition/759,Collected Stories,4.19,6375
+http://example.org/library/edition/30626,Letters to Children,4.19,1634
+http://example.org/library/edition/4978,Wolves of the Calla (The Dark Tower #5),4.18,127168
+http://example.org/library/edition/12505,The Idiot,4.18,94133
+http://example.org/library/edition/17876,Notes from Underground White Nights The Dream of a Ridiculous Man and Selections from The House of the Dead,4.18,71824
+http://example.org/library/edition/42631,Having a Mary Heart in a Martha World: Finding Intimacy with God in the Busyness of Life,4.18,14711
+http://example.org/library/edition/5471,Nineteen Eighty-Four,4.18,9910
+http://example.org/library/edition/2711,The Riverside Chaucer,4.18,7760
+http://example.org/library/edition/12142,Seven Plays,4.18,4967
+http://example.org/library/edition/12854,The Idiot,4.18,2710
+http://example.org/library/edition/5477,1984,4.18,1322
+http://example.org/library/edition/18753,The World's Last Night: And Other Essays,4.18,1097
+http://example.org/library/edition/14497,Neverwhere (London Below #1),4.17,345122
+http://example.org/library/edition/16304,Murder on the Orient Express (Hercule Poirot #10),4.17,145660
+http://example.org/library/edition/5084,My Life in France,4.17,69153
+http://example.org/library/edition/34529,Lords and Ladies (Discworld #14; Witches #4),4.17,53721
+http://example.org/library/edition/27543,Artificial Intelligence: A Modern Approach,4.17,2689
+http://example.org/library/edition/13368,James Joyce's Ulysses,4.17,1991
+http://example.org/library/edition/10614,Misery,4.16,429510
+http://example.org/library/edition/25932,Lost Illusions (La Comédie Humaine),4.16,6422
+http://example.org/library/edition/5698,The Double and The Gambler,4.16,2486
+http://example.org/library/edition/2155,Jane Austen's Letters,4.16,2278
+http://example.org/library/edition/28948,Gimpel the Fool and Other Stories,4.16,1715
+http://example.org/library/edition/18840,The Common Reader,4.16,1136
+http://example.org/library/edition/13829,Terrier (Beka Cooper #1),4.15,56973
+http://example.org/library/edition/16729,Beach Music,4.15,38496
+http://example.org/library/edition/7805,Pale Fire,4.15,32544
+http://example.org/library/edition/11990,The Rebel,4.15,9227
+http://example.org/library/edition/12187,Ada or Ardor: A Family Chronicle,4.15,7927
+http://example.org/library/edition/2327,The Letters of J.R.R. Tolkien,4.15,4689
+http://example.org/library/edition/29083,Snow,4.15,4383
+http://example.org/library/edition/2156,Persuasion,4.14,441462
+http://example.org/library/edition/4929,Kafka on the Shore,4.14,225397
+http://example.org/library/edition/18521,A Room of One's Own,4.14,80536
+http://example.org/library/edition/34541,Carpe Jugulum (Discworld #23; Witches #6),4.14,41899
+http://example.org/library/edition/30633,The Four Loves,4.14,34681
+http://example.org/library/edition/5338,A Christmas Carol and Other Christmas Writings,4.14,30393
+http://example.org/library/edition/9646,Homage to Catalonia,4.14,30358
+http://example.org/library/edition/6671,The Wonderful Story of Henry Sugar and Six More,4.14,15116
+http://example.org/library/edition/31693,Persuasion,4.14,5236
+http://example.org/library/edition/39302,The Hunted (Vampire Huntress #3),4.14,2732
+http://example.org/library/edition/45314,Kafka on the Shore,4.14,1989
+http://example.org/library/edition/37546,Persuasion,4.14,1532
+http://example.org/library/edition/6310,Charlie and the Chocolate Factory (Charlie Bucket #1),4.13,558799
+http://example.org/library/edition/34504,Wyrd Sisters (Discworld #6; Witches #2),4.13,72785
+http://example.org/library/edition/42641,Resurrection,4.13,11468
+http://example.org/library/edition/658,The Kingdom of God Is Within You,4.13,2403
+http://example.org/library/edition/13444,The Talisman,4.13,1259
+http://example.org/library/edition/30273,The Lunatic Cafe (Anita Blake Vampire Hunter #4),4.12,64036
+http://example.org/library/edition/42953,Alaska,4.12,9330
+http://example.org/library/edition/30557,Shooting an Elephant,4.12,7029
+http://example.org/library/edition/2519,The Name of the Rose (Everyman's Library (Cloth)),4.12,1338
+http://example.org/library/edition/4407,American Gods (American Gods #1),4.11,383045
+http://example.org/library/edition/656,War and Peace,4.11,211671
+http://example.org/library/edition/8921,The Hound of the Baskervilles,4.11,191128
+http://example.org/library/edition/2526,Blindness,4.11,107455
+http://example.org/library/edition/16634,The Glass Bead Game,4.11,24967
+http://example.org/library/edition/26055,The MacGregors: Alan & Grant (The MacGregors #3-4),4.11,9423
+http://example.org/library/edition/655,The Death of Ivan Ilych And Other Stories,4.11,7300
+http://example.org/library/edition/27516,The Brethren: Inside the Supreme Court,4.11,3841
+http://example.org/library/edition/18241,War and Peace,4.11,1228
+http://example.org/library/edition/22374,Batman: Arkham Asylum - A Serious House on Serious Earth,4.1,51984
+http://example.org/library/edition/6667,Boy: Tales of Childhood (Roald Dahl's Autobiography #1),4.1,45253
+http://example.org/library/edition/44521,Kiss Kiss,4.1,5961
+http://example.org/library/edition/10055,And I Don't Want to Live This Life: A Mother's Story of Her Daughter's Murder,4.1,4746
+http://example.org/library/edition/8698,So Long and Thanks for All the Fish (Hitchhiker's Guide to the Galaxy #4),4.09,93997
+http://example.org/library/edition/22590,Ubik,4.09,63422
+http://example.org/library/edition/23955,Trainspotting,4.09,59077
+http://example.org/library/edition/6690,Danny the Champion of the World,4.09,46753
+http://example.org/library/edition/27533,Banker to the Poor: Micro-Lending and the Battle Against World Poverty,4.09,7776
+http://example.org/library/edition/18132,The Voyage of the “Dawn Treader” (The Chronicles of Narnia #3),4.09,2977
+http://example.org/library/edition/19390,Philosophical Dictionary,4.09,1394
+http://example.org/library/edition/16793,Stardust,4.08,283274
+http://example.org/library/edition/2767,A People's History of the United States,4.08,167321
+http://example.org/library/edition/24580,The Adventures of Tom Sawyer and Adventures of Huckleberry Finn,4.08,33489
+http://example.org/library/edition/6678,Going Solo (Roald Dahl's Autobiography #2),4.08,17327
+http://example.org/library/edition/15698,Caligula,4.08,6059
+http://example.org/library/edition/23603,Tales from the Perilous Realm,4.08,3242
+http://example.org/library/edition/7527,The Blind Watchmaker,4.08,1093
+http://example.org/library/edition/4981,Slaughterhouse-Five,4.07,1001671
+http://example.org/library/edition/4979,A Man Without a Country,4.07,34339
+http://example.org/library/edition/31244,Our Mutual Friend,4.07,22294
+http://example.org/library/edition/40289,The Abyss,4.07,17911
+http://example.org/library/edition/37553,Sense and Sensibility,4.07,6853
+http://example.org/library/edition/16131,The House of Morgan: An American Banking Dynasty and the Rise of Modern Finance,4.07,5110
+http://example.org/library/edition/5215,One Hundred Years of Solitude,4.07,3437
+http://example.org/library/edition/10420,Not So Big House,4.07,1327
+http://example.org/library/edition/41885,Sense and Sensibility,4.07,1278
+http://example.org/library/edition/37558,Sense and Sensibility,4.07,1189
+http://example.org/library/edition/17061,Coraline,4.06,403622
+http://example.org/library/edition/11334,Song of Solomon,4.06,73894
+http://example.org/library/edition/357,The Long Dark Tea-Time of the Soul (Dirk Gently #2),4.06,67803
+http://example.org/library/edition/15638,Cyrano de Bergerac,4.06,62116
+http://example.org/library/edition/28417,La Bête humaine,4.06,6293
+http://example.org/library/edition/5216,Song of Solomon,4.06,1730
+http://example.org/library/edition/13365,A Lady At Last (deWarenne Dynasty #7),4.06,1549
+http://example.org/library/edition/38686,Alice in Wonderland / Hunting of the Snark,4.06,1404
+http://example.org/library/edition/16331,Murder at the Vicarage (Miss Marple #1),4.05,121099
+http://example.org/library/edition/152,Anna Karenina,4.05,109420
+http://example.org/library/edition/6693,Fantastic Mr. Fox,4.05,83723
+http://example.org/library/edition/34534,The Amazing Maurice and His Educated Rodents (Discworld #28),4.05,29309
+http://example.org/library/edition/32585,Hunger,4.05,28153
+http://example.org/library/edition/151,Anna Karenina,4.05,16643
+http://example.org/library/edition/17877,The House of the Dead,4.05,11252
+http://example.org/library/edition/155,Anna Karenina,4.05,9564
+http://example.org/library/edition/13629,The Mythical Man-Month: Essays on Software Engineering,4.05,9395
+http://example.org/library/edition/5328,A Christmas Carol,4.05,6671
+http://example.org/library/edition/8244,Old Town in the Green Groves: Laura Ingalls Wilder's Lost Little House Years,4.05,4799
+http://example.org/library/edition/5327,A Christmas Carol,4.05,4359
+http://example.org/library/edition/153,Anna Karenina,4.05,2904
+http://example.org/library/edition/2971,The Autobiography of Mark Twain,4.05,2871
+http://example.org/library/edition/5685,Anna Karenina,4.05,2415
+http://example.org/library/edition/25348,Get Out of Your Mind and Into Your Life: The New Acceptance and Commitment Therapy,4.05,1506
+http://example.org/library/edition/38667,Pedro Páramo,4.05,1386
+http://example.org/library/edition/26237,Revolutionary Girl Utena Vol. 3: To Sprout,4.05,1153
+http://example.org/library/edition/4631,A Moveable Feast,4.04,82993
+http://example.org/library/edition/11991,The Fall,4.04,53697
+http://example.org/library/edition/16790,Smoke and Mirrors: Short Fiction and Illusions,4.04,53464
+http://example.org/library/edition/17800,Dance Dance Dance,4.04,50169
+http://example.org/library/edition/5296,An Ideal Husband,4.04,32946
+http://example.org/library/edition/16315,Crooked House,4.04,24849
+http://example.org/library/edition/17688,The Metamorphosis In the Penal Colony and Other Stories: The Great Short Works of Franz Kafka,4.04,13846
+http://example.org/library/edition/20238,A Fearsome Doubt (Inspector Ian Rutledge #6),4.04,2815
+http://example.org/library/edition/11297,Norwegian Wood,4.03,248676
+http://example.org/library/edition/11337,The Bluest Eye,4.03,132233
+http://example.org/library/edition/34507,Equal Rites (Discworld #3; Witches #1),4.03,110062
+http://example.org/library/edition/7723,The Metamorphosis and Other Stories,4.03,38114
+http://example.org/library/edition/22175,Strange Pilgrims,4.03,6952
+http://example.org/library/edition/9644,Why I Write,4.03,6389
+http://example.org/library/edition/5219,The Bluest Eye,4.03,3420
+http://example.org/library/edition/22176,Doce cuentos peregrinos,4.03,3205
+http://example.org/library/edition/7724,The Metamorphosis and Other Stories,4.03,2474
+http://example.org/library/edition/9987,Naokos Lächeln,4.03,1254
+http://example.org/library/edition/1420,Hamlet,4.02,609271
+http://example.org/library/edition/7677,Jurassic Park (Jurassic Park #1),4.02,451443
+http://example.org/library/edition/19164,Purgatorio (La Divina Commedia #2),4.02,15675
+http://example.org/library/edition/2896,Das Parfum. Die Geschichte eines Mörders,4.02,9674
+http://example.org/library/edition/337,El perfume: Historia de un asesino,4.02,4136
+http://example.org/library/edition/2536,The Year of the Death of Ricardo Reis,4.02,3826
+http://example.org/library/edition/23640,Understanding The Lord of the Rings: The Best of Tolkien Criticism,4.02,2067
+http://example.org/library/edition/18850,On Being Ill,4.02,1083
+http://example.org/library/edition/5415,'Salem's Lot,4.02,1039
+http://example.org/library/edition/6689,James and the Giant Peach,4.01,328542
+http://example.org/library/edition/31242,Bleak House,4.01,80104
+http://example.org/library/edition/16322,The A.B.C. Murders (Hercule Poirot #13),4.01,69806
+http://example.org/library/edition/10607,Black House (The Talisman #2),4.01,46428
+http://example.org/library/edition/23419,The Consolations of Philosophy,4.01,13499
+http://example.org/library/edition/6332,Dirty Beasts,4.01,4075
+http://example.org/library/edition/5342,The Life of Our Lord: Written for His Children During the Years 1846 to 1849,4.01,1729
+http://example.org/library/edition/1984,Bleak House,4.01,1235
+http://example.org/library/edition/10518,A Theory of Semiotics,4.01,1035
+http://example.org/library/edition/6969,Emma,4.0,549271
+http://example.org/library/edition/34497,The Color of Magic (Discworld #1; Rincewind #1),4.0,239617
+http://example.org/library/edition/16788,Fragile Things: Short Fictions and Wonders,4.0,45473
+http://example.org/library/edition/34509,Nanny Ogg's Cookbook,4.0,5517
+http://example.org/library/edition/6851,Mayada Daughter of Iraq: One Woman's Survival Under Saddam Hussein,4.0,4208
+http://example.org/library/edition/2543,Las intermitencias de la muerte,4.0,2862
+http://example.org/library/edition/8147,The Gift,4.0,2334

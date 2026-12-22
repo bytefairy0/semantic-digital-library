@@ -1,0 +1,15 @@
+# CQ3: Which authors have editions associated with more than one publisher?
+# Type: local (aggregation).
+PREFIX lib: <http://example.org/library#>
+PREFIX schema: <https://schema.org/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?author ?name (COUNT(DISTINCT ?publisher) AS ?publishers) (COUNT(DISTINCT ?edition) AS ?editions) WHERE {
+  ?edition schema:author ?author ;
+           schema:publisher ?publisher .
+  ?author schema:name ?name .
+  FILTER(STRSTARTS(STR(?author), "http://example.org/library/"))
+}
+GROUP BY ?author ?name
+HAVING (COUNT(DISTINCT ?publisher) > 1)
+ORDER BY DESC(?publishers) ?name

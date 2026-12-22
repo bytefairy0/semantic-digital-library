@@ -5,4 +5,5 @@ SPARQLWrapper>=2.0
 requests>=2.31
 kaggle>=1.6
 streamlit>=1.40
+matplotlib>=3.8
 jupyter

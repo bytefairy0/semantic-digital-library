@@ -1,0 +1,16 @@
+# CQ9: Which editions share an author with a selected edition and are available in the same language?
+# Type: local (graph navigation). Parameter: selected edition = edition/1 (Harry Potter and the Half-Blood Prince, en).
+PREFIX lib: <http://example.org/library#>
+PREFIX schema: <https://schema.org/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?other ?title WHERE {
+  BIND(<http://example.org/library/edition/1> AS ?selected)
+  ?selected schema:author ?author ;
+            schema:inLanguage ?language .
+  ?other schema:author ?author ;
+         schema:inLanguage ?language ;
+         dcterms:title ?title .
+  FILTER(?other != ?selected)
+}
+ORDER BY ?title

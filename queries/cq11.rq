@@ -1,0 +1,29 @@
+# CQ11: Which authors in the graph have received awards, and what are those awards?
+# Type: federated (Wikidata wdt:P166 "award received"). Only verified owl:sameAs links are used.
+# The inner SELECT runs first on our graph, so only our verified Wikidata IRIs are sent to Wikidata.
+PREFIX lib: <http://example.org/library#>
+PREFIX schema: <https://schema.org/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?name (COUNT(DISTINCT ?award) AS ?awards) (GROUP_CONCAT(DISTINCT ?awardLabel; separator=" | ") AS ?awardNames) WHERE {
+  {
+    SELECT DISTINCT ?name ?wd WHERE {
+      ?author a lib:Author ;
+              schema:name ?name ;
+              owl:sameAs ?wd .
+      FILTER(STRSTARTS(STR(?author), "http://example.org/library/"))
+      FILTER(STRSTARTS(STR(?wd), "http://www.wikidata.org/entity/"))
+    }
+  }
+  SERVICE <https://query.wikidata.org/sparql> {
+    ?wd wdt:P166 ?award .
+    ?award rdfs:label ?awardLabel .
+    FILTER(LANG(?awardLabel) = "en")
+  }
+}
+GROUP BY ?name
+ORDER BY DESC(?awards) ?name

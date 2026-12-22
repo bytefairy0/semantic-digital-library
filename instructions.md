@@ -28,7 +28,8 @@ Source documents (read these when in doubt — they are the spec):
 6. **Every phase gets an explainer doc** at `docs/phase-<N>-<name>.md`, written when the phase finishes.
    It covers: what the phase does, why it matters for KRR, how to run it, the steps, the outputs, known
    limitations, and the viva angle. Keep it simple enough for the whole team to explain.
-   Existing: `docs/phase-0-setup.md`, `docs/phase-1-data-preparation.md`, `docs/phase-2-ontology.md`.
+   Existing: `docs/phase-0-setup.md`, `docs/phase-1-data-preparation.md`, `docs/phase-2-ontology.md`, `phase-3-rdf-conversion.md`,
+   `phase-4-wikidata-graphdb.md`, `phase-5-sparql-queries.md`, `phase-6-reasoning-visualisation.md`.
 
 ## Environment
 - Python venv: `.venv/` (Python 3.14). Activate with `source .venv/bin/activate`, or call `.venv/bin/python`.
@@ -42,10 +43,11 @@ Source documents (read these when in doubt — they are the spec):
 ```
 data/raw/            books.csv from Kaggle (not committed)
 data/clean/          books_clean.csv (+ pilot_50.csv)
-ontology/            library.owl (no individuals), library_with_data.owl, test_individuals.owl
-scripts/             00_download.sh, 01_clean.py, build_ontology.py, check_ontology.py, draw_diagrams.py, 02_convert_to_rdf.py, 03_link_wikidata.py,
-                     04_queries.py, 05_reasoning.py
-rdf/                 books.ttl, links_wikidata.ttl
+ontology/            library.owl (no individuals), library_with_data.owl, test_individuals.owl, rules_swrl.owl
+scripts/             00_download.sh, 01_clean.py, build_ontology.py, check_ontology.py, draw_diagrams.py, 02_convert_to_rdf.py, check_rdf.py, setup_graphdb.py,
+                     materialise_inferences.py, 03_link_wikidata.py,
+                     04_queries.py, 05_reasoning.py, 06_charts.py
+rdf/                 books.ttl, links_wikidata.ttl, inferred_hermit.ttl, inferred_swrl.ttl
 queries/             cq01.rq ... cq12.rq  (question as a comment on line 1)
 app/                 app.py (Streamlit bonus)
 report/              report notes, figures/ (screenshots, charts)
